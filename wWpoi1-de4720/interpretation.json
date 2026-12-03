@@ -1,0 +1,162 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:49:21Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de4720": {
+    "summary": "Chapter on the additions to Esther. Whitaker receives as canonical all that is in the Hebrew (the first ten chapters) and disputes only the last seven Greek chapters that Trent requires to be received with the book. He dismisses the familiar arguments (church reading, patristic citation) and answers the argument from Josephus with Lyra and Sixtus of Siena: Josephus himself may have composed this material, which later entered the Vulgate, and Josephus accepted only prophetically authored books. Then four proofs that a prophet did not write the chapters: they repeat the narrative in another language; they contain many contradictions with the canonical text (the date of the eunuchs' plot, Mordecai's reward, the cause of Haman's anger, the king's reception of Esther, Haman as Macedonian rather than Agagite, a plot to transfer Persia to the Macedonians, and an anachronistic Ptolemy and Cleopatra), against which Bellarmine's harmonizations fail; they were never in Hebrew and Jerome obelized them; and even the Catholic Sixtus of Siena, after Trent, declares them spurious.",
+    "claims": [
+      "Everything in the Hebrew Esther is canonical; the seven added Greek chapters are not.",
+      "Josephus' use of the material does not make it canonical, and it may originate with Josephus.",
+      "The additions repeat the narrative in another language and so are not by the author of the book.",
+      "The additions contradict the canonical narrative in many places, which shows they are spurious.",
+      "The additions were never in Hebrew, and Jerome marked them as apocryphal.",
+      "Even Sixtus of Siena, after Trent, held the additions to Esther to be apocryphal."
+    ],
+    "concepts": [
+      "additions to Esther",
+      "Hebrew original",
+      "internal contradiction",
+      "anachronism",
+      "Josephus",
+      "Jerome's obelus",
+      "Bellarmine",
+      "Sixtus of Siena",
+      "Nicholas of Lyra"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de4720-d1e109",
+        "wWpoi1-de4720-d1e146",
+        "wWpoi1-de4720-d1e194",
+        "wWpoi1-de4720-d1e214",
+        "wWpoi1-de4720-d1e436"
+      ]
+    }
+  },
+  "wWpoi1-de4720-d1e109": {
+    "summary": "A paragraph combining a garbled chapter rubric ('CAPUTTIII Se nefieram cul& agobi Tesserae') with the chapter's opening text. Whitaker states that Protestants receive all of Esther that is in Hebrew, i.e. canonical, the first ten chapters, and dispute only the last seven chapters, which are of foreign origin. The Papists want them joined to the rest with equal authority because Trent commands books to be received with their parts. Their arguments are those already used for Baruch (church reading, patristic citation) plus Josephus' reference to two letters of Ahasuerus found only in the added chapters.",
+    "claims": [
+      "All of Esther that exists in Hebrew is canonical and undisputed.",
+      "The dispute concerns only the seven added chapters.",
+      "The Papists defend these chapters chiefly by Trent's decree, church reading, patristic citation and Josephus."
+    ],
+    "concepts": [
+      "additions to Esther",
+      "Hebrew original",
+      "Council of Trent",
+      "Josephus",
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4720-Hd1e106",
+        "wWpoi1-de4438-d1e149"
+      ]
+    }
+  },
+  "wWpoi1-de4720-d1e146": {
+    "summary": "Answers the argument from Josephus. Even if Josephus used material from these chapters to embellish his history, it does not follow that he judged them canonical. Quoting Lyra, Whitaker suggests that these chapters are not in the Hebrew nor canonical, but seem to have been composed by Josephus and others and later inserted into the Vulgate; insertion into the Vulgate does not mean reception into canonical authority. Sixtus of Siena follows Lyra. Moreover, Josephus' judgment on the canon was the same as Jerome's, admitting only books written by prophets, and Whitaker will show that no prophet wrote these chapters.",
+    "claims": [
+      "Josephus' use of material does not show that he regarded it as canonical.",
+      "The additions to Esther may derive from Josephus and other writers and were later inserted into the Vulgate.",
+      "Insertion into the Vulgate does not confer canonical authority.",
+      "Josephus, like Jerome, admitted as canonical only books written by prophets."
+    ],
+    "concepts": [
+      "Josephus",
+      "Nicholas of Lyra",
+      "Vulgate",
+      "prophetic authorship",
+      "additions to Esther"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4720-d1e109",
+        "wWpoi1-de3230-d1e497"
+      ]
+    }
+  },
+  "wWpoi1-de4720-d1e194": {
+    "summary": "First proof that the added chapters are not prophetic: they narrate again what the first chapters already narrated, and such repetition shows that the whole was not written by one author, who would have had no reason to tell the same events twice, nor to write the second part in a different language. If another author wrote them and he was a prophet, he would have written in Hebrew. The learned ascribe the book to Ezra, Joachim the priest or Mordecai.",
+    "claims": [
+      "The repetition of the same narrative shows that the additions are by a different author.",
+      "A prophet would have written in Hebrew, not Greek."
+    ],
+    "concepts": [
+      "additions to Esther",
+      "authorship",
+      "narrative repetition",
+      "Hebrew original"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4720-d1e146"
+      ]
+    }
+  },
+  "wWpoi1-de4720-d1e214": {
+    "summary": "Second and third proofs. Second, the added chapters contain many discrepancies and irreconcilable statements: (1) Mordecai's dream and discovery of the eunuchs' plot are dated to Ahasuerus' second year, while canonical ch. 2 puts the plot in the seventh; Bellarmine's separation of dream and plot is refuted by the text, which puts them a day apart; (2) mention of Ptolemy and Cleopatra shows composition long after Mordecai, and Bellarmine's hypothesis of a fuller later history translated by Lysimachus fails, since Lysimachus translated a 'letter of Purim' and the extant text is shorter, not fuller; the Vulgate's Latin version was one Jerome judged unreliable; (3) Mordecai is said to have been rewarded at once, against ch. 6, and Bellarmine's reading cannot be squared with Haman's plotting thereafter; (4) Haman's anger is attributed to the eunuchs' punishment, against ch. 3; (5) the king looks on Esther in fury, against ch. 5; (6) Haman is called a Macedonian, against his Agagite descent; (7) Haman is said to plot to transfer the Persian kingdom to the Macedonians, impossible at that date and contrary to the true history. These contradictions overthrow the chapters' authority, and the Reformed churches rightly do not read them. Third, they were not written in Hebrew: Jerome marked them with an obelus, and the claim that a Hebrew original perished is baseless.",
+    "claims": [
+      "The added chapters of Esther contradict the canonical chapters in numerous places.",
+      "Bellarmine's harmonizations are contrary to the text itself.",
+      "The reference to Ptolemy and Cleopatra shows the additions were composed long after Mordecai.",
+      "Such irreconcilable contradictions overthrow the authority of the added chapters.",
+      "The added chapters were not written in Hebrew; Jerome marked them as apocryphal with an obelus.",
+      "The conjecture of a lost Hebrew original is groundless."
+    ],
+    "concepts": [
+      "additions to Esther",
+      "internal contradiction",
+      "anachronism",
+      "harmonization",
+      "Bellarmine",
+      "Jerome's obelus",
+      "Hebrew original",
+      "Lysimachus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4720-d1e194",
+        "wWpoi1-de4720-d1e146"
+      ]
+    }
+  },
+  "wWpoi1-de4720-d1e436": {
+    "summary": "Fourth proof: the Catholic Sixtus of Siena, writing after Trent, declares these chapters apocryphal and calls them spurious insertions, which he would not have done unless compelled by truth, since he otherwise strives to defend the apocrypha; he even says these patches delayed the reception of Esther among Christians and cast suspicion on its canonical parts. The Jesuits reprove Sixtus but do not refute him; Whitaker leaves them to their quarrel.",
+    "claims": [
+      "Sixtus of Siena, a Catholic writing after Trent, held the additions to Esther to be apocryphal and supposititious.",
+      "The additions caused suspicion to fall even on the canonical book of Esther.",
+      "Sixtus' testimony is weighty because it goes against his own interest."
+    ],
+    "concepts": [
+      "Sixtus of Siena",
+      "additions to Esther",
+      "Council of Trent",
+      "testimony against interest",
+      "Jesuits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4720-d1e214"
+      ]
+    }
+  }
+}

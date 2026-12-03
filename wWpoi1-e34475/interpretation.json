@@ -1,0 +1,100 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:25Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e34475": {
+    "summary": "Chapter 3 sets out and criticises the Catholic divisions of tradition. By author, Bellarmine (following Perez de Ayala) distinguishes divine, apostolic and ecclesiastical traditions; Whitaker objects that the matter and form of sacraments are in Scripture, that Bellarmine's proof from 1 Corinthians 11:23 fails, and that Catholics disagree about whether Lent is divine, apostolic or ecclesiastical. He then attacks Bellarmine's and Trent's claims about the authority of traditions, especially Trent's demand for equal reverence without distinguishing kinds, and reviews Bellarmine's division by matter (faith and morals, perpetual and temporary, universal and particular, necessary and free), arguing that his examples are either scriptural or not matters of faith.",
+    "claims": [
+      "Catholic writers divide traditions by author into divine, apostolic and ecclesiastical, and by matter into several kinds.",
+      "Their examples of divine and apostolic traditions either are in Scripture or are uncertain even among Catholics.",
+      "Trent wrongly demands equal reverence for unwritten traditions and Scripture without saying which traditions are meant.",
+      "Bellarmine's examples of traditions of faith (perpetual virginity, four Gospels) are either proved from Scripture or not articles of faith."
+    ],
+    "concepts": [
+      "kinds of tradition",
+      "divine, apostolic and ecclesiastical traditions",
+      "Council of Trent",
+      "sacraments",
+      "Lent"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e34475-d1e109",
+        "wWpoi1-e34475-d1e120",
+        "wWpoi1-e34475-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-e34475-d1e109": {
+    "summary": "Garbled chapter heading ('Caput tertium. Quomodo Papistae Traditiones partiantur') encoded as a paragraph; it announces the chapter on how the Catholics divide traditions.",
+    "claims": [],
+    "concepts": [
+      "kinds of tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e34475-d1e120": {
+    "summary": "First part of the chapter: the division of traditions by their authors. Whitaker dismisses Lindanus as crude and examines Bellarmine, who (like Perez de Ayala's three sources: divine authority, apostolic teaching, the power of bishops and especially Roman ones) divides traditions into divine, apostolic and ecclesiastical. Divine traditions are those Christ instituted but did not write, such as the matter and form of the sacraments; Whitaker asks how this can be certain and replies that the whole essence of the sacraments is delivered in Scripture, and that Bellarmine's inference from 1 Corinthians 11:23 (Paul received from the Lord what he delivered) fails, since what Paul delivered he also wrote in that very place. Apostolic traditions are those prescribed by the apostles but not written, such as Lent and the ember days; Whitaker notes Bellarmine's inconsistency (he later ascribes the fourth fast to Callixtus) and the disagreement among Catholics, some making Lent divine from Christ's example (the Rheims annotators, Alfonso de Castro), Hosius ecclesiastical. Ecclesiastical traditions are customs that gained the force of law by consent; Bellarmine gives no example.",
+    "claims": [
+      "The matter and form of the sacraments are delivered in Scripture, not by unwritten divine tradition.",
+      "1 Corinthians 11:23 does not show that unwritten rites came from the Lord, since what Paul delivered he also wrote down.",
+      "Catholic authors contradict one another about whether Lent is divine, apostolic or ecclesiastical, which shows the uncertainty of such traditions.",
+      "If Lent is grounded in Christ's example in Scripture, it is not an unwritten tradition."
+    ],
+    "concepts": [
+      "divine traditions",
+      "apostolic traditions",
+      "ecclesiastical traditions",
+      "sacraments",
+      "Lent",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e244",
+        "wWpoi1-e34321-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e34475-d1e244": {
+    "summary": "Second part: the authority of traditions and their division by matter. Bellarmine holds that divine and apostolic unwritten traditions have equal authority with Scripture because God's word is authoritative as coming from God, not as written; Whitaker grants the principle but demands proof that these traditions really came from Christ or the apostles. Ecclesiastical traditions have the authority of written church constitutions, yet Trent (session 4) commands equal reverence for traditions and Scripture without distinguishing which, a vagueness Whitaker exploits. He then reviews Bellarmine's division by matter: traditions of faith (Mary's perpetual virginity, which the Fathers prove from Scripture and Basil says does not touch faith; the four Gospels, which the books themselves attest) and of morals (sign of the cross, feasts); perpetual and temporary (the latter, legal ceremonies kept for a time, are in fact written, as Timothy's circumcision and the apostolic decree show, and follow from the law of charity); universal and particular (Easter and Pentecost versus the Roman Saturday fast); necessary and free (Easter on Sunday versus holy water). A transition announces the rules for discerning true traditions.",
+    "claims": [
+      "God's word has authority because it comes from God, not because it is written, but this proves nothing unless the traditions are shown to come from God or the apostles.",
+      "Trent's demand for equal reverence toward unwritten traditions and Scripture fails to distinguish divine from ecclesiastical traditions.",
+      "Mary's perpetual virginity is argued by the Fathers from Scripture and, per Basil, does not belong to faith.",
+      "That there are four Gospels rests on the books themselves, not only on unwritten tradition.",
+      "The temporary legal observances of the apostolic church are written in Scripture and follow from the law of charity."
+    ],
+    "concepts": [
+      "authority of tradition",
+      "Council of Trent",
+      "perpetual virginity of Mary",
+      "canon of the Gospels",
+      "law of charity",
+      "adiaphora"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e120"
+      ]
+    }
+  }
+}

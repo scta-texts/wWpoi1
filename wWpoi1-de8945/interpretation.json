@@ -1,0 +1,225 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de8945": {
+    "summary": "Chapter 7 answers the arguments by which the Papists (chiefly Bellarmine, also Cano) try to prove the Vulgate authentic. Whitaker states the core of the controversy, then refutes six arguments: the church's thousand-year use since Gregory (the church is wider than the Latin, can err in renderings without ceasing to be church, had many versions and no decree before Trent); patristic praise (praise of a version is not authenticity; the Fathers set the sources above it); the analogy with Hebrews and Greeks having authentic Scripture in their tongue (no translation is authentic; why then not every vernacular?); bishops' ignorance of the languages at councils; the uncertainty of the unlearned; and the discord of heretics' versions. He ends with Cano's appeal to the scholastics, showing how Aquinas built doctrines on Vulgate mistranslations (Cant. 2:4, Rom 13:1).",
+    "claims": [
+      "Only the Hebrew OT and Greek NT are authentic and inspired Scripture.",
+      "Long use, patristic praise and conciliar convenience do not make a translation authentic.",
+      "Every translation is to be tested by the sources and corrected where it disagrees.",
+      "Scholastic theologians drew doctrines from Vulgate mistranslations."
+    ],
+    "concepts": [
+      "editio authentica",
+      "Vulgata",
+      "authoritas Ecclesiae",
+      "translatio",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de8945-d1e109",
+        "wWpoi1-de8945-d1e118",
+        "wWpoi1-de8945-d1e142",
+        "wWpoi1-de8945-d1e233",
+        "wWpoi1-de8945-d1e299",
+        "wWpoi1-de8945-d1e388",
+        "wWpoi1-de8945-d1e436",
+        "wWpoi1-de8945-d1e482",
+        "wWpoi1-de8945-d1e513"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e109": {
+    "summary": "Chapter title encoded as a paragraph: 'Chapter 7: [answers to the arguments of the Papists], by which they try to prove the vulgate Latin edition authentic'. Most of it is garbled into pseudo-Greek by the OCR.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e118": {
+    "summary": "States the heart of the controversy: the Papists place authentic Scripture in the Latin Vulgate, Whitaker's side in the Hebrew OT and Greek NT, which alone are authentic and inspired. He will first refute the adversaries' arguments, then give his own; Bellarmine has summed up the many Catholic writings and is taken as the main opponent. The drop initial is lost ('Einceps' for 'Deinceps').",
+    "claims": [
+      "The authentic and inspired Scripture is the Hebrew OT and Greek NT, not the Latin version."
+    ],
+    "concepts": [
+      "editio authentica",
+      "inspiratio",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e142": {
+    "summary": "Bellarmine's first argument (also Trent's and Cano's): for about a thousand years since Gregory the whole Latin church used this edition; it is absurd that the church, 'pillar and ground of truth' (1 Tim 3), lacked the genuine Scripture and venerated a translator's errors as God's word. Replies: (1) the whole church was not Latin; the Greek and other churches existed. (2) The church can err in rendering some places without ceasing to be the church; the Vulgate preserves the foundations of faith in many places, but Rome both defends a faulty version as authentic and contaminates even its sound places with its expositions. (3) If an authentic Latin version were necessary, it would have been so before Gregory, yet there were many versions and no decree until Trent. (4) Use of this one edition after Gregory is not proven: Isidore prefers Jerome's among others; Bede, Gildas and others quote differently. (5) 1 Tim 3 will be explained later.",
+    "claims": [
+      "The Latin church is not the whole church.",
+      "The church can err in translating some passages without ceasing to be the true church.",
+      "The Vulgate preserves the foundations of faith in many places.",
+      "Before Trent no decree made any Latin version authentic.",
+      "Other versions remained in use after Gregory."
+    ],
+    "concepts": [
+      "Ecclesia columna veritatis",
+      "usus Ecclesiae",
+      "Vulgata",
+      "infallibilitas Ecclesiae",
+      "fundamenta fidei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e233": {
+    "summary": "Second argument: the testimony of the Fathers, who praised and followed this version (whether Itala or Jerome's), even Greeks translating Jerome into Greek. Replies: praise does not make a version authentic or superior to the sources; the Fathers always set the sources above it, Jerome himself submitted his version to them, and Augustine praised the Septuagint, which the Papists now do not esteem. Isidore prefers Jerome's version to other versions, not to the sources. Further, it is not established that the Vulgate is the Itala or Jerome's; some think it Latin from Aquila, Symmachus or Theodotion, and it is not purely Jerome's.",
+    "claims": [
+      "Patristic praise of a translation does not make it authentic.",
+      "The Fathers always preferred the original sources to any translation.",
+      "It is not certain that the Vulgate is either the Itala or Jerome's version."
+    ],
+    "concepts": [
+      "testimonia Patrum",
+      "Vulgata",
+      "fontes",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e142"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e299": {
+    "summary": "Third argument: Hebrews and Greeks had authentic Scripture in their own tongue (the Greeks the Septuagint), so the Latin church should too. Replies: (1) the Septuagint was never authentic in the sense the Papists claim for the Vulgate (Augustine would correct it from the sources); no translation ever was or can be authentic: translations are always referred to the sources, received if they agree and corrected if not; only what prophets and apostles wrote by inspiration is autopiston and authentic. If the Septuagint was once authentic, when did it cease? (2) It does not follow: God had Scripture written in Hebrew and Greek, so the Latin church needs an authentic version no more than the French, Italian or Armenian; if every church had its authentic version, versions that disagree would all be authentic; and the Greeks may claim their own. (3) Their church is not truly 'Latin', since it no longer speaks Latin.",
+    "claims": [
+      "No translation is or can be authentic in itself.",
+      "Translations must be referred to the original sources, received if they agree and corrected if they disagree.",
+      "Only Scripture written by inspired prophets and apostles is authentic.",
+      "The Latin church has no more claim to an authentic version than any vernacular church."
+    ],
+    "concepts": [
+      "editio authentica",
+      "translatio",
+      "inspiratio",
+      "autopistia Scripturae",
+      "Septuaginta"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e233"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e388": {
+    "summary": "Fourth argument: in general councils few or none may know Hebrew or Greek (Rufinus on Rimini and 'homoousios'), so the church needs an authentic Scripture it understands. Replies: (1) the ignorance of prelates is no argument against the authority of the sources; (2) every general council had some who understood the originals, and not all who understand Scripture need the languages; the true church has always had linguists; (3) at Rimini there were Greek bishops who knew Greek; they rejected 'homoousios' through suspicion, which can befall linguists too.",
+    "claims": [
+      "The ignorance of bishops is no argument against the authority of the original texts.",
+      "Understanding Scripture does not require that everyone know the original languages.",
+      "The rejection of homoousios at Rimini was not due to ignorance of Greek."
+    ],
+    "concepts": [
+      "concilia generalia",
+      "linguae originales",
+      "homoousios",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e299"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e436": {
+    "summary": "Fifth argument: otherwise those ignorant of Hebrew and Greek would always doubt whether they read true Scripture. Bellarmine omitted it in a later edition. Replies: the church should prevent arbitrary new versions and secure faithful ones; the unlearned, though they cannot judge every rendering, recognise and approve the doctrine, taught by the Holy Spirit; and the argument favours the Latin no more than any version, for the Papists allow vernaculars, so readers of the Rheims English could never be sure either.",
+    "claims": [
+      "The unlearned recognise true doctrine by the teaching of the Holy Spirit even without judging each rendering.",
+      "The church should ensure faithful translations.",
+      "The argument would equally undermine the vernacular versions the Papists allow."
+    ],
+    "concepts": [
+      "testimonium Spiritus Sancti",
+      "certitudo fidei",
+      "versiones vernaculae",
+      "indocti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e388"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e482": {
+    "summary": "Last argument: heretics who despise the old edition produce discordant editions (Luther allegedly said councils would be needed because of conflicting interpretations). Replies: the conclusion does not follow; the Protestants do not approve discordant versions; they hold only the Hebrew OT and Greek NT authentic and accept or reject translations as they agree; the Luther saying rests on the slanderous Cochlaeus and is of no weight.",
+    "claims": [
+      "The discord of other versions does not make the Vulgate authentic.",
+      "Translations are approved if they agree with the sources and rejected if they disagree."
+    ],
+    "concepts": [
+      "versiones",
+      "haeretici",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de8945-d1e513": {
+    "summary": "Treats Cano's further arguments, which Bellarmine dropped, especially that the scholastics followed the Vulgate alone and inquisitors convict heretics from it. Whitaker answers that the scholastics drew many absurd conclusions from it: Aquinas repeatedly proves an order in charity from Cant. 2:4 'ordinavit in me charitatem', true in itself but not proved by a mistranslation ('his banner over me is love'); and from Rom 13:1 'quae a Deo sunt, ordinata sunt' (ST I-II q.102 a.1) he argues that all things from God, including ceremonial precepts, are well ordered, though the Vulgate drops 'powers', misplaces the comma and reads 'ordinata' for 'ordinatae'. Thus the scholastics abuse the Vulgate's errors to confirm their inventions.",
+    "claims": [
+      "The scholastics' reliance on the Vulgate led them to absurd conclusions.",
+      "Aquinas's proof of an order of charity from Cant. 2:4 rests on a mistranslation.",
+      "Rom 13:1 in the Vulgate is corruptly translated, and Aquinas builds on that corruption."
+    ],
+    "concepts": [
+      "theologia scholastica",
+      "Vulgata",
+      "ordo charitatis",
+      "translatio",
+      "argumentum ex Scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8945-d1e118"
+      ]
+    }
+  }
+}

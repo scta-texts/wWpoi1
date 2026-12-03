@@ -1,0 +1,150 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:02:53Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de6848": {
+    "summary": "Chapter on the Old Testament apocrypha that the Papists themselves admit to be apocryphal: 3 and 4 Esdras, 3 and 4 Maccabees, the Prayer of Manasseh, Psalm 151, the Greek appendix to Job and the preface to Lamentations, all conceded apocryphal because they are not in Hebrew and no council or pope has canonized them. Whitaker uses them polemically. The Apostolic Canons (attributed to the pope Clement) list 3 Maccabees. 4 Esdras contains fables (Enoch and Leviathan; souls of the just kept in storehouses; Ezra's restoration of the lost Scriptures) contrary to sound doctrine. Genebrard, John and René Benoist count 3-4 Esdras canonical on the very grounds (patristic citation, liturgical reading) Bellarmine uses for Tobit and Wisdom, so that argument either proves too much or nothing. The Prayer of Manasseh contains a doubtful statement that the patriarchs did not sin. He concludes that the same arguments apply to the books the Reformed reject, and that apocrypha bound with canonical books in the Latin Bible gradually came to be taken as canonical.",
+    "claims": [
+      "Several Old Testament writings are admitted by both sides to be apocryphal because they are not in Hebrew and no council has canonized them.",
+      "Fourth Esdras contains fables contrary to sound doctrine.",
+      "The arguments from patristic citation and liturgical reading would equally make 3-4 Esdras canonical, which the Jesuits deny, so these arguments prove nothing.",
+      "The arguments against the admitted apocrypha apply equally to the books the Reformed reject.",
+      "Apocryphal books gained authority by being bound in one volume with canonical books."
+    ],
+    "concepts": [
+      "admitted apocrypha",
+      "3 and 4 Esdras",
+      "Prayer of Manasseh",
+      "Psalm 151",
+      "Hebrew original",
+      "liturgical use",
+      "argument that proves too much",
+      "Genebrard",
+      "growth of authority by association"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de6848-d1e109",
+        "wWpoi1-de6848-d1e116",
+        "wWpoi1-de6848-d1e250",
+        "wWpoi1-de6848-d1e259",
+        "wWpoi1-de6848-d1e276"
+      ]
+    }
+  },
+  "wWpoi1-de6848-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPUIII Zubcefsalaa').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6848-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de6848-d1e116": {
+    "summary": "Having concluded that the books the Papists defend are truly apocryphal, Whitaker briefly lists the Old Testament apocrypha that the Papists also reject: 3 and 4 Esdras, 3 and 4 Maccabees (3 Maccabees in some Bibles, 4 mentioned by Athanasius), the Prayer of Manasseh, Psalm 151, the Greek appendix to Job and a preface to Lamentations, admitted apocryphal because not in Hebrew and not canonized by any council or pope; yet 3 Maccabees is in the Apostolic Canons attributed to the pope Clement, which the Papists cannot explain. 4 Esdras tells fables of the monsters Enoch and Leviathan, and teaches that the souls of the just are kept in underground storehouses until the number of the just is complete, and that the sacred books lost in the captivity were rewritten by Ezra in forty days, which would make Scripture Chaldee, not Hebrew. Yet Genebrard calls both books of Esdras canonical, against reason, the common opinion and Trent, on the same grounds Bellarmine used for Tobit and Wisdom (patristic citation; lessons read on Pentecost Tuesday and martyrs' feasts); so either that argument proves nothing or 3-4 Esdras are canonical, which the Jesuits deny. John Benoist and René Benoist made the same error. Finally, the Prayer of Manasseh, though pious, says God did not appoint repentance for the just Abraham, Isaac and Jacob who did not sin, which can be defended only comparatively, since they too sinned and needed repentance.",
+    "claims": [
+      "Writings not in Hebrew and canonized by no council or pope are admitted by both sides to be apocryphal.",
+      "The Apostolic Canons' inclusion of 3 Maccabees embarrasses those who appeal to them.",
+      "Fourth Esdras contains fables and doctrines contrary to sound teaching.",
+      "Scripture was not lost in the captivity and rewritten by Ezra.",
+      "If patristic citation and liturgical reading proved canonicity, 3-4 Esdras would be canonical, so the argument fails.",
+      "The patriarchs sinned and needed repentance, so the Prayer of Manasseh speaks loosely at best."
+    ],
+    "concepts": [
+      "admitted apocrypha",
+      "4 Esdras",
+      "3 Maccabees",
+      "Apostolic Canons",
+      "Prayer of Manasseh",
+      "liturgical use",
+      "patristic citation",
+      "Genebrard",
+      "Bellarmine",
+      "repentance",
+      "preservation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4438-d1e149",
+        "wWpoi1-de5347-d1e116",
+        "wWpoi1-de6215-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de6848-d1e250": {
+    "summary": "Psalm 151, giving thanks after the victory over Goliath, is found in Greek but not Hebrew copies; Apollinaris included it in his metaphrase, but it has always been held apocryphal.",
+    "claims": [
+      "Psalm 151 is found only in Greek and has always been held apocryphal."
+    ],
+    "concepts": [
+      "Psalm 151",
+      "Hebrew original",
+      "admitted apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6848-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de6848-d1e259": {
+    "summary": "The appendix to Job is rejected by Jerome because it was translated from Syriac and not found in Hebrew, and because it makes Job fourth from Esau, though he came from the line of Uz son of Nahor (Hebrew Questions on Genesis); elsewhere (to Evagrius) Jerome derives him from Esau but notes the Hebrews think otherwise.",
+    "claims": [
+      "The Greek appendix to Job is apocryphal because it is not in Hebrew and conflicts with Job's genealogy."
+    ],
+    "concepts": [
+      "appendix to Job",
+      "Jerome",
+      "Hebrew original",
+      "genealogy",
+      "admitted apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6848-d1e250"
+      ]
+    }
+  },
+  "wWpoi1-de6848-d1e276": {
+    "summary": "Concludes that the Papists admit all these to be apocryphal and could add those the Reformed reject, since the arguments against them are no less valid. So not everything in their Latin Bibles is canonical; apocrypha bound in one volume with the canonical books gradually gained credit and authority until they were held canonical.",
+    "claims": [
+      "The arguments against the admitted apocrypha are equally valid against the books the Reformed reject.",
+      "Not everything in the Latin Vulgate is canonical.",
+      "Apocryphal books gained authority by being bound together with canonical books."
+    ],
+    "concepts": [
+      "admitted apocrypha",
+      "Vulgate",
+      "growth of authority by association",
+      "consistency of argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6848-d1e116",
+        "wWpoi1-de5347-d1e116"
+      ]
+    }
+  }
+}

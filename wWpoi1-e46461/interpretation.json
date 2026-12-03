@@ -1,0 +1,497 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:12:22Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e46461": {
+    "summary": "Chapter 17, the last of the quaestio and of the first Controversia, gives the final argument for the perfection of Scripture: the testimony of the Fathers. Whitaker takes up the passages Bellarmine (De verbo Dei 4.11) tried to explain away and shows that each supports the Protestant position. Irenaeus says the apostles first preached and then wrote the gospel as the foundation and pillar of faith. Against Bellarmine's gloss that only what is necessary for all was written, Whitaker argues that faith is one for bishops and laity alike (Ephesians 4:5), and he rejects Bellarmine's proofs from Acts 2, 1 Thessalonians 3, the schools, Acts 20, 1 Corinthians 2 and 2 Timothy 2. The other witnesses follow: Origen, who says our interpretations have no credit without Scripture; Constantine at Nicaea, who said the inspired books teach what to think of divine things; Athanasius, for whom Scripture suffices for all instruction; Basil, who calls it unbelief to add anything not written; Chrysostom (Scripture as the exact rule, and 'flee to the mountains', meaning the Scriptures, in the Opus imperfectum); Epiphanius; Cyril, or Origen on Leviticus, for whom every word pertaining to God is to be sought in the two Testaments; Theophilus of Alexandria; Apollinaris against Montanus; Tertullian ('I adore the fullness of Scripture'); Cyprian against Stephen ('whence is this tradition?'); Jerome; and Augustine at length. Whitaker answers Bellarmine's closing claims (that tradition has twice the testimonies, that the Protestant witnesses argue only by consequence, and that the Fathers never attacked traditions) with four rules for reading patristic praise of tradition. He then adds a further catena from Origen, Chrysostom, Jerome, Ambrose, Augustine, Vincent of Lérins, Theodoret, John of Damascus, Hugh of St Victor, Scotus, Aquinas, Antoninus and Driedo, and closes the controversy on Scripture.",
+    "claims": [
+      "The Fathers consistently teach that Scripture is full and sufficient and that nothing is to be received in religion beyond it.",
+      "Faith is one and the same for bishops and laity, so whatever is necessary for salvation is necessary for all, and all of it is written.",
+      "Bellarmine's restrictive glosses on the patristic texts (applying them to particular doctrines, abstruse questions, apocrypha, or teachings contrary to Scripture) do not hold, since the statements are general.",
+      "Patristic appeals to tradition concern written doctrine, free customs, errors of the Fathers, or practices Rome itself has abandoned.",
+      "Even medieval and Catholic authors (Hugh of St Victor, Scotus, Aquinas, Antoninus, Driedo) affirm that Scripture contains the necessary doctrine."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "sufficiency of Scripture",
+      "perfection of Scripture",
+      "unwritten traditions",
+      "one faith",
+      "rule of faith",
+      "Bellarmine",
+      "Fathers"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e46461-d1e109",
+        "wWpoi1-e46461-d1e116",
+        "wWpoi1-e46461-d1e149",
+        "wWpoi1-e46461-d1e313",
+        "wWpoi1-e46461-d1e366",
+        "wWpoi1-e46461-d1e423",
+        "wWpoi1-e46461-d1e540",
+        "wWpoi1-e46461-d1e653",
+        "wWpoi1-e46461-d1e788",
+        "wWpoi1-e46461-d1e853",
+        "wWpoi1-e46461-d1e1000",
+        "wWpoi1-e46461-d1e1178",
+        "wWpoi1-e46461-d1e1194",
+        "wWpoi1-e46461-d1e1257",
+        "wWpoi1-e46461-d1e1273",
+        "wWpoi1-e46461-d1e1315",
+        "wWpoi1-e46461-d1e1425",
+        "wWpoi1-e46461-d1e1538",
+        "wWpoi1-e46461-d1e2015"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e109": {
+    "summary": "Chapter heading encoded as a paragraph, announcing the testimonies of the Fathers. The OCR reads 'CAPUTTTTIII Testimonia Patram' (for 'Caput decimum septimum. Testimonia Patrum').",
+    "claims": [],
+    "concepts": [
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e116": {
+    "summary": "Whitaker introduces his last argument, the testimony of the Fathers. He cites them not to confirm a doubtful matter but to illustrate a certain truth and to silence opponents who claim the Fathers as their own. Almost every Father supports the Protestant side, and the testimonies could be arranged by theme: the perfection of Scripture, the grounding of all faith in Scripture, and the Fathers' errors and disagreements about traditions. He will instead take the passages Bellarmine himself lists and tries to refute (lib. 4 cap. 11) and show that they confirm the Protestant position.",
+    "claims": [
+      "The Fathers are cited to illustrate an already certain truth, not to establish a doubtful one.",
+      "Nearly all the Fathers support the sufficiency of Scripture.",
+      "The very testimonies Bellarmine tries to explain away confirm the Protestant view."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "method of argument",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e149": {
+    "summary": "First testimony, Irenaeus 3.1: we know the plan of salvation only through those by whom the gospel came to us, which they first preached and afterwards, by God's will, delivered in the Scriptures to be the foundation and pillar of our faith. Whitaker notes that the apostles preached the whole gospel orally and then wrote that same gospel. Bellarmine replies that they wrote all that was preached publicly and necessary for all, but not everything, since only the Creed, the Decalogue and some sacraments are necessary for all. Whitaker answers that this distinction has no scriptural ground: there is one faith for bishop and layman alike (Ephesians 4:5, with Aquinas, Cajetan and Catharinus). Anyone who explicitly understands and assents to the articles and commandments cannot perish. Bellarmine's proof from Acts 2:41 (three thousand baptized in one day, who could not have learned everything) is 'Jesuitical': that event was extraordinary, and 'persevering in the apostles' doctrine' means continuing in known doctrine, not learning new doctrine.",
+    "claims": [
+      "The apostles preached the whole gospel and then wrote that same gospel as the foundation of faith.",
+      "There is one faith for all Christians, bishops and laity alike, so the same things are necessary for all.",
+      "Whoever understands and assents to the articles of faith and the commandments has all that is necessary for salvation.",
+      "Acts 2:41 does not show that some necessary doctrines are not necessary for all; 'persevering' means continuing in known doctrine."
+    ],
+    "concepts": [
+      "Irenaeus",
+      "apostolic preaching and writing",
+      "one faith",
+      "explicit faith",
+      "necessary doctrine",
+      "laity and clergy",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e313": {
+    "summary": "Whitaker answers an objection: is different knowledge required of bishop and layman? The knowledge necessary for salvation is the same, greater in degree in the bishop, who must teach, but not different in kind. He notes an inconsistency in Bellarmine, who says the converts knew all necessary things before baptism yet afterwards learned the Christian mysteries, which are also necessary. On Bellarmine's appeal to 1 Thessalonians 3:10 (Paul wanting to supply what was lacking in their faith): if those things were necessary, the converts should not have been baptized without them, which Bellarmine himself admits for adults; if not necessary, Paul would not have been so eager to come. Paul came to teach more surely what they had learned and to confirm their faith, not to bring a new faith. The last line of the paragraph is unreadable OCR ('non vinovam fidemeradetetoi, aiuit calidia omomnoi oo milo eniis').",
+    "claims": [
+      "The knowledge necessary to salvation is the same in bishop and layman, differing only in degree.",
+      "Bellarmine contradicts himself in saying the converts knew everything necessary yet afterwards learned necessary mysteries.",
+      "Paul's wish to supply what was lacking in the Thessalonians' faith was to confirm, not to add new doctrine."
+    ],
+    "concepts": [
+      "degrees of knowledge",
+      "bishop and layman",
+      "1 Thessalonians 3:10",
+      "necessary doctrine",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e149"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e366": {
+    "summary": "Bellarmine's second answer is that the apostles preached to all what is simply necessary, but some things only to prelates. Whitaker calls this false and heretical: Tertullian names it the heretics' view that the apostles did not deliver all things to all, and Paul anathematizes any gospel beyond what he preached and what the people received (Galatians 1:8–9). The opponents are inconsistent: their proof-texts for tradition (1 Corinthians 11:2; 2 Thessalonians 2:15) are addressed to the whole people, so those traditions were preached to the people and therefore, by Irenaeus and Bellarmine's own concession, written. Bellarmine is forced to admit that everything necessary for all is written, so traditions are not necessary simply or for all.",
+    "claims": [
+      "To hold that the apostles taught some things only to prelates is the heretics' position (Tertullian).",
+      "Paul preached the whole gospel to the people (Galatians 1:8–9).",
+      "The traditions of 1 Corinthians 11:2 and 2 Thessalonians 2:15 were delivered to the people, and so they were written.",
+      "Bellarmine's concession that all things necessary for all are written implies that traditions are not necessary."
+    ],
+    "concepts": [
+      "secret tradition",
+      "apostolic preaching",
+      "Galatians 1:8",
+      "1 Corinthians 11:2",
+      "2 Thessalonians 2:15",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e149"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e423": {
+    "summary": "Whitaker answers Bellarmine's five reasons that the same things are not necessary for all. (1) Different things are taught in the schools and from the pulpit: the manner differs, the matter does not. (2) Paul taught the Ephesian presbyters apart (Acts 20), but only what he had taught all. (3) 'We speak wisdom among the perfect' (1 Corinthians 2:6) was abused by the heretics in the same way (Irenaeus 3.2). (4) 2 Timothy 2:2 has been answered before. (5) Irenaeus 4.43, where the apostles left the charism of truth to their successors, refers to what was preached and also written (3.1). Irenaeus' testimony therefore stands; as a bishop speaking of the gospel that reached 'us', he includes what bishops need. Elsewhere Irenaeus calls Scripture perfect (2.47), rejects secret traditions (3.2–3), says the precepts of the perfect life are the same in both Testaments (4.28), and urges feeding on the Lord's Scriptures as on the trees of paradise (5.20). As Erasmus notes, he fought heretics only with Scripture. The Greek of the Erasmus quotation and the end of the paradise passage are garbled.",
+    "claims": [
+      "School and pulpit teach the same things in different manners.",
+      "Paul's private teaching of the presbyters repeated what he taught all.",
+      "The appeal to 'wisdom among the perfect' for secret doctrine is a heretical abuse noted by Irenaeus.",
+      "The charism of truth the apostles passed to their successors was contained in their writings.",
+      "Irenaeus elsewhere calls Scripture perfect, rejects secret traditions and fights heretics with Scripture alone."
+    ],
+    "concepts": [
+      "Irenaeus",
+      "school and pulpit",
+      "Acts 20",
+      "1 Corinthians 2:6",
+      "apostolic succession",
+      "perfection of Scripture",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e149",
+        "wWpoi1-e46461-d1e366"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e540": {
+    "summary": "Second testimony, Origen, who attacks traditions in many places. In homily 1 on Jeremiah he says that our interpretations have no credit without the testimony of Scripture, and that every word should be established by witnesses from the Old and New Testaments, or from Gospel, Prophet and Apostle. Bellarmine restricts this to very abstruse questions. Whitaker replies that matters of tradition said to belong to prelates are no easier than what is openly proposed to the people, and that Origen speaks of all questions. On Romans 3 Origen says that if Paul did not trust his own authority without the Law and the Prophets, much less may we. On Matthew (homily 25) Scripture is the temple that sanctifies the gold of meaning, and no sense outside it is holy. On Genesis (homilies 10 and 3) the soul should draw daily from the wells of Scripture, and the circumcised man speaks doctrine fortified by evangelical and apostolic rules. Bellarmine answers none of these.",
+    "claims": [
+      "Origen holds that no interpretation or doctrine has credit without the testimony of Scripture.",
+      "Origen's rule applies to all questions, not only abstruse ones.",
+      "Only meaning contained in Scripture is holy, as gold is sanctified by the temple.",
+      "Bellarmine leaves most of Origen's testimonies unanswered."
+    ],
+    "concepts": [
+      "Origen",
+      "testimony of Scripture",
+      "interpretation",
+      "temple and gold",
+      "sufficiency of Scripture",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e653": {
+    "summary": "Third testimony, Constantine at Nicaea (Theodoret 1.7): the evangelical and apostolic books and the prophets teach us plainly what to think of divine things, so controversies should be settled from the inspired words. Bellarmine objects (1) that Constantine was a great emperor, not a great doctor. Whitaker answers that he was pious, learned and very useful to the Church, and that no bishop then or later objected to his words; John of Antioch at Ephesus said the same, praised by Cyril. (2) Bellarmine says that dogmas about the divine nature can be proved from Scripture but that its true sense depends on unwritten tradition. Whitaker replies that 'περὶ τοῦ θείου' means divine matters generally, as Cassiodorus and Bellarmine's own translator render it, against Harding's narrower reading. Making Scripture's sense depend on the Church's tradition subjects Scripture to the Church, since Scripture is its sense. (3) That the Arians were not refuted from Scripture is false, as Theodoret, Socrates (1.6, on the Alexandrian synod) and Athanasius show. The Greek quotations are badly garbled.",
+    "claims": [
+      "Constantine at Nicaea directed that controversies be settled from the inspired Scriptures, and no Father objected.",
+      "'Divine things' covers all matters of faith and religion, not only the divine nature.",
+      "To make Scripture's true sense depend on unwritten tradition subjects Scripture to the Church.",
+      "The Arians were refuted and condemned from Scripture."
+    ],
+    "concepts": [
+      "Constantine",
+      "Council of Nicaea",
+      "settlement of controversies",
+      "interpretation of Scripture",
+      "Arianism",
+      "authority of the Church",
+      "Bellarmine",
+      "Harding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e788": {
+    "summary": "Fourth testimony, Athanasius, Contra gentes: the Scriptures suffice for all instruction in truth. Bellarmine says Chemnitz added 'all'; Whitaker grants this but says the sense is unchanged. Bellarmine says Athanasius speaks only of two dogmas (against idols, and Christ's two natures); Whitaker replies that the statement is general. Bellarmine grants sufficiency only with the Fathers' explanation; Whitaker notes that by this he means unwritten traditions, and that the Fathers' interpretations are not simply necessary, since Scripture was understood before there were any and Athanasius himself calls its truth clearer than the sun, commending the Fathers only because of the perverse. Athanasius also says we are led to faith by hearing the Scriptures (Contra Arianos 3; cf. Romans 10:17), and his Synopsis calls the canonical books the anchor and support of faith.",
+    "claims": [
+      "Athanasius teaches that Scripture suffices for instruction in all truth.",
+      "His statement is general, not limited to the two dogmas he treats.",
+      "Patristic interpretation is not simply necessary to understand Scripture, whose truth is clear.",
+      "Faith rests on Scripture, the anchor and support of faith, not on traditions."
+    ],
+    "concepts": [
+      "Athanasius",
+      "sufficiency of Scripture",
+      "clarity of Scripture",
+      "patristic interpretation",
+      "Chemnitz",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e853": {
+    "summary": "Fifth testimony, Basil, De confessione fidei: it is a manifest charge of unbelief and arrogance either to reject anything written or to introduce anything not written. Bellarmine restricts this to inventions contrary to Scripture. Whitaker sets out the context: Basil follows Christ, who spoke only what the Father gave him, and the Spirit, who speaks nothing of himself; he cites 'my sheep hear my voice' and the prohibition against adding to a confirmed testament (Galatians 3:15), and concludes that every voice foreign to the Lord's doctrine is to be fled. So all dogmas of faith are in Scripture. Bellarmine says Basil admits using unwritten words against heretics; Whitaker answers that he used unscriptural terms (such as homoousios), not unwritten dogmas, terms whose sense is implanted in Scripture. In Epistle 89 (to Eustathius), on the formula three hypostases and one Godhead, Basil refuses to make custom the rule of right doctrine and appeals to the inspired Scripture as arbiter. Bellarmine's reply that this concerns only particular customs fails. The Greek is badly garbled.",
+    "claims": [
+      "Basil condemns both rejecting what is written and introducing what is not written.",
+      "All dogmas of faith are found in Scripture; whatever is foreign to it is to be fled.",
+      "Basil used unscriptural terms, not unscriptural doctrines.",
+      "Basil makes Scripture, not custom, the arbiter of doctrine."
+    ],
+    "concepts": [
+      "Basil of Caesarea",
+      "prohibition of addition",
+      "unwritten words",
+      "homoousios",
+      "custom",
+      "rule of doctrine",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1000": {
+    "summary": "Sixth testimony, Chrysostom: Scripture is needed because many corrupt doctrine (homily 11 on Matthew); Scripture does not let its hearer err, so we should follow its canon exactly (homily 13 on Genesis); all necessary things are manifest in Scripture (on 2 Thessalonians). Bellarmine asks only 'what of it?', and Whitaker draws the consequences: if Scripture was written against corruption and error and is the rule to which all must be referred, all necessary things are written. In the Opus imperfectum (homily 49), 'let those in Judea flee to the mountains' means that in the time of heresy Christians must flee to the Scriptures, since heretics have churches, bishops and sacraments too and only Scripture shows the true Church. Bellarmine says the author was a heretic; Whitaker grants it may be Maximinus the Arian but says the sentence agrees with Augustine (De pastoribus 12). On Psalm 95, nothing should be said without the witness of Scripture, and Bellarmine's restriction to 'our own inventions' fails. On 2 Corinthians (homily 13), we count money ourselves, so we should test doctrine by Scripture, the most exact balance and rule. Bellarmine's reply that this concerns only riches and poverty is inept.",
+    "claims": [
+      "Chrysostom teaches that Scripture does not let its hearer err and is the exact canon to be followed.",
+      "If Scripture was written against corruption and error, all necessary things are written.",
+      "In times of heresy the true Church can be known only through the Scriptures.",
+      "Nothing should be taught without Scripture's witness; Scripture is the most exact rule for testing all doctrine."
+    ],
+    "concepts": [
+      "John Chrysostom",
+      "Opus imperfectum in Matthaeum",
+      "marks of the Church",
+      "rule of faith",
+      "testing doctrine",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1178": {
+    "summary": "Seventh testimony, Epiphanius. Bellarmine cites heresy 61, but heresy 69 is clearer: Epiphanius titled his book Ancoratus because he gathered God's doctrine from the whole of Scripture as an anchor, so Scripture is the anchor of faith; and Christ is called the cornerstone because he built for us the Old and New Testaments.",
+    "claims": [
+      "Epiphanius regards Scripture as the anchor of faith."
+    ],
+    "concepts": [
+      "Epiphanius",
+      "Ancoratus",
+      "anchor of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1194": {
+    "summary": "Eighth testimony, Cyril, De fide ad reginas: we must follow the divine letters and in no way depart from their prescription. Bellarmine says this forbids only new dogmas contrary to Scripture. Whitaker answers that Cyril calls us back to Scripture as perfect, and elsewhere (on John, book 12) says that what was written suffices for morals and dogma for salvation. In the homily on Leviticus (5) attributed to Cyril, the 'two days' are the two Testaments, in which every word pertaining to God may be sought, and anything left over is to be given to the fire, with no third scripture admitted. Bellarmine says the homily is Origen's, not Cyril's, and condemns only a third pseudo-divine scripture. Whitaker replies that authorship matters little, the allegory aside the sentence is sound, and it plainly says everything pertaining to God is in the two Testaments, so unwritten traditions do not pertain to God.",
+    "claims": [
+      "Cyril calls us to follow Scripture's prescription as perfect and sufficient for faith and morals.",
+      "Every word pertaining to God is to be sought in the two Testaments; what is not there does not pertain to God.",
+      "Whether the Leviticus homily is Cyril's or Origen's, its statement stands."
+    ],
+    "concepts": [
+      "Cyril of Alexandria",
+      "Origen",
+      "two Testaments",
+      "third scripture",
+      "sufficiency of Scripture",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1257": {
+    "summary": "Ninth testimony, Theophilus of Alexandria, in a Paschal letter: it is of a diabolical spirit to think anything divine outside the authority of the sacred Scriptures. Bellarmine restricts this to apocryphal books. Whitaker answers that the words are plain: nothing outside Scripture is divine, traditions are outside Scripture, so they are not divine.",
+    "claims": [
+      "Nothing outside Scripture is to be held divine, so unwritten traditions are not divine."
+    ],
+    "concepts": [
+      "Theophilus of Alexandria",
+      "divine authority",
+      "apocrypha",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1273": {
+    "summary": "Tenth testimony, an anonymous anti-Montanist writer (called Apollinaris) in Eusebius 5.15/16, who hesitated to write against Montanus lest he seem to add to the word of the gospel. Bellarmine says (1) the words are missing in some copies: Whitaker says they are in the Greek and in Christopherson's and Musculus' versions, and copies lacking them are corrupt; (2) the writer does not say 'written' word: but he feared to add to the word of the New Testament, and one cannot add to unwritten doctrine by writing; (3) he meant only contrary doctrine: but he could easily avoid writing anything contrary, and he feared his book being taken as an addition to the canon, as Montanus had added. He concludes that nothing may be added to or taken from the Old and New Testaments, so their doctrine is perfect.",
+    "claims": [
+      "The anti-Montanist writer feared even to seem to add to the written New Testament.",
+      "Nothing can be added to or taken from Scripture, so its doctrine is perfect."
+    ],
+    "concepts": [
+      "Apollinaris",
+      "Montanism",
+      "canon",
+      "prohibition of addition",
+      "Eusebius",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1315": {
+    "summary": "Eleventh testimony, Tertullian, first of the Latin Fathers. Against Hermogenes he writes: 'I adore the fullness of Scripture'; let Hermogenes show that it is written that all things were made from underlying matter, or fear the woe on those who add or take away. Whitaker draws two points: Scripture is full and perfect, and the woe (Revelation 22:18, misprinted '24. 18') falls on anyone who adds what is not written, not only what is contrary. Against Bellarmine's restriction to the single dogma of creation from nothing, he argues that Tertullian argues negatively from Scripture's authority, which has force only if all is written. Other texts follow. De praescriptione: we may introduce nothing of our own; the apostles delivered Christ's discipline faithfully to all nations, all things to all. De resurrectione: heretics are 'lucifugae Scripturarum' (as the papists are), and if they are forced to rest their questions on Scripture alone they cannot stand. De carne Christi: 'I do not accept what you bring from outside Scripture.'",
+    "claims": [
+      "Tertullian affirms the fullness of Scripture.",
+      "The woe of Revelation 22:18 falls on those who add anything unwritten, not only what is contrary.",
+      "Arguing negatively from Scripture's silence presupposes that all necessary doctrine is written.",
+      "The apostles delivered all of Christ's teaching to all, not secretly to a few.",
+      "Heretics shun the light of Scripture and cannot stand if confined to it."
+    ],
+    "concepts": [
+      "Tertullian",
+      "fullness of Scripture",
+      "argument from silence",
+      "prohibition of addition",
+      "Hermogenes",
+      "heretics",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1425": {
+    "summary": "Twelfth testimony, Cyprian's letter to Pompeius against Stephen on rebaptism: 'Whence is this tradition?', whether from the Lord's and the gospel's authority or from the apostles' commands and letters, since God commands that what is written be done (Joshua 1:8; Matthew 28:20). Whitaker draws two points: every evangelical and apostolic tradition is to be sought in the Gospels, Acts or Epistles, and whatever cannot be found there is to be rejected. Bellarmine replies (1) that Cyprian was then in error: Whitaker answers that his major premise was true, that the unwritten is not to be received, and only his minor premise was false. (2) Augustine refutes the letter (De baptismo 5.23): only its conclusion, while he praises Cyprian's 'let us return to the fountain' (5.26). (3) Cyprian condemns only this tradition: he condemns all traditions not confirmed from Scripture, and in Epistle 63 (to Caecilius) he says Christ alone is to be heard and the Lord's tradition, meaning Scripture, followed.",
+    "claims": [
+      "Cyprian teaches that every apostolic tradition must be found in the Gospels, Acts or Epistles, and what is not found there rejected.",
+      "Cyprian's error on rebaptism lay in a false minor premise, not in his principle.",
+      "Augustine approved Cyprian's principle of returning to the fountain of Scripture.",
+      "The Lord's tradition that we must follow is Scripture."
+    ],
+    "concepts": [
+      "Cyprian",
+      "rebaptism controversy",
+      "Stephen of Rome",
+      "Lord's tradition",
+      "return to the fountain",
+      "Augustine",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e1538": {
+    "summary": "Thirteenth, Jerome, and then Augustine, the last of Bellarmine's list. Jerome: without the authority of Scripture, chatter has no credit (on Titus 1); what lacks scriptural authority is despised as easily as it is asserted (on Matthew 23, about Zechariah son of Barachiah); the sword of God strikes what is devised as apostolic tradition without Scripture, including fasts and observances (on Haggai 1); and 'the Lord shall recount in the scripture of the peoples' (Psalm 86, authorship doubted) cuts off all later authority. Each of Bellarmine's restrictions is rejected. Augustine: all that concerns faith and morals is found in what is plain in Scripture (De doctrina christiana 2.9); where Scripture is silent we must suspend judgment (De peccatorum meritis 2); 'whether of Christ or his Church or anything of faith and life … beyond what you received in the Scriptures, let him be anathema' (Contra litteras Petiliani 3.6); and the further texts in De civitate Dei 19.18, On 1 John, Epistle 163, De pastoribus, Confessions 6.5, De bono viduitatis 1 and Contra Maximinum 3.14 (neither Nicaea nor Rimini, but Scripture). Bellarmine's answer that Augustine only prefers Scripture when it is available is shown to be futile. Whitaker then answers Bellarmine's closing claims. Truth is not decided by the number of testimonies, and the Protestants could double theirs. Patristic praise of tradition is to be read by four rules: 'tradition' sometimes means written doctrine; most traditions were free customs; the Fathers sometimes erred; and the papists have abandoned many of them. Fathers who call Scripture perfect thereby reject traditions. Several references are corrupted ('28. lib. de Doctr. Christ.', 'Lib. 55. de Baptism.').",
+    "claims": [
+      "Jerome holds that what lacks the authority of Scripture is to be rejected, even when presented as apostolic tradition.",
+      "Augustine teaches that all that pertains to faith and morals is plainly in Scripture.",
+      "Where Scripture is not clear, judgment must be suspended; what is necessary to salvation is clearly in Scripture.",
+      "Augustine appeals from councils to Scripture, so he rejects traditions all the more.",
+      "Patristic appeals to tradition concern written doctrine, free customs, errors, or practices Rome has dropped.",
+      "Fathers who call Scripture perfect and sufficient thereby reject unwritten traditions."
+    ],
+    "concepts": [
+      "Jerome",
+      "Augustine",
+      "authority of Scripture",
+      "suspension of judgment",
+      "councils",
+      "interpretation of the Fathers",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e46461-d1e2015": {
+    "summary": "Because Bellarmine reproaches him with few testimonies, Whitaker adds more. Origen (on Romans 16): discernment is to be had from Scripture alone. Chrysostom (on John 10): the Scriptures are the door that keeps out heretics, and whoever climbs in another way is a thief; (on Colossians 9) expect no other teacher, ignorance of Scripture is the cause of all evils. Jerome (to Ctesiphon): all must be asserted from the Scriptures, in which God speaks daily; (on Micah 1) the Church has not gone out of the bounds of Scripture. Ambrose (on Luke 16): the crumbs from the Lord's table are dogmas of faith, read by Aquinas' Catena as drawn from Scripture; (De fide 1.4) 'let us ask the Scriptures'. Augustine (Epistle 112; De natura et gratia 61): only the canonical Scriptures command unhesitating assent, while other witnesses are to be weighed, so Scripture and tradition are not of equal authority. Vincent of Lérins: the canon of Scripture is sufficient for all things. Theodoret: 'I dare not say what Scripture is silent on.' John of Damascus: we seek nothing beyond the law, prophets, apostles and evangelists. Hugh of St Victor: all sacraments are contained in Scripture, and the Fathers only explain it. Scotus: Scripture contains the doctrine necessary for the wayfarer. Aquinas: Scripture makes the man of God perfect. Antoninus (with Gregory): God speaks once in Scripture, so copiously that nothing further is needed. Driedo: Scripture is an instrument that instructs what to believe, hope and do. Whitaker then closes the controversy on Scripture and turns from errors touching Christ's prophetic office to those touching his royal office.",
+    "claims": [
+      "Patristic writers from Origen to John of Damascus teach that Scripture alone is sufficient and alone commands unhesitating assent.",
+      "Scripture and unwritten tradition do not have equal authority.",
+      "Medieval and Catholic theologians (Hugh of St Victor, Scotus, Aquinas, Antoninus, Driedo) also affirm Scripture's sufficiency.",
+      "The controversy on Scripture concerns Christ's prophetic office; the next concerns his royal office."
+    ],
+    "concepts": [
+      "patristic catena",
+      "sufficiency of Scripture",
+      "canonical authority",
+      "Vincent of Lérins",
+      "scholastic testimony",
+      "prophetic office of Christ",
+      "royal office of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e46461-d1e116",
+        "wWpoi1-e46461-d1e1538"
+      ]
+    }
+  }
+}

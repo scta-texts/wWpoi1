@@ -1,0 +1,116 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:49:21Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de4438": {
+    "summary": "Chapter beginning the particular examination of the apocryphal writings, starting with those reckoned as parts of canonical books, and first with Baruch. Whitaker sets out Bellarmine's four arguments (2 Maccabees cites Baruch; Florence and Trent list it; the Church reads lessons from it; many Fathers cite it as canonical) and answers each: an apocryphal book cannot authenticate another; those councils have no authority for Protestants; church reading is for moral edification, not confirmation of faith; and the Fathers also cited books all admit to be apocryphal (the Shepherd, 3 Esdras), calling them 'Scripture' only in a common sense, as the Catholic Driedo concedes. Cano admits Baruch is not so firmly placed in the canon that denying it is heresy, so it yields no certain truth of faith. Finally, Baruch cannot be by Jeremiah or Baruch because it was written in Greek, as Jerome and its un-Hebraic style show; hence it is apocryphal.",
+    "claims": [
+      "Baruch is apocryphal.",
+      "An apocryphal book cannot confirm the authority of another apocryphal book.",
+      "Church reading of a book does not make it canonical, since the Church has long read non-canonical books for moral instruction.",
+      "Patristic citation of a book as 'Scripture' does not establish its canonicity.",
+      "A book that may be denied without heresy cannot yield certain truths of faith and is therefore not canonical.",
+      "Baruch was written in Greek and therefore not by Jeremiah or his scribe Baruch."
+    ],
+    "concepts": [
+      "Baruch",
+      "particular examination of books",
+      "patristic citation",
+      "church reading",
+      "Hebrew original",
+      "Greek composition",
+      "Bellarmine",
+      "Melchior Cano",
+      "Driedo",
+      "certain truths of faith"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de4438-d1e109",
+        "wWpoi1-de4438-d1e114",
+        "wWpoi1-de4438-d1e149"
+      ]
+    }
+  },
+  "wWpoi1-de4438-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph, reduced by OCR to 'CAPTTTI'.",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4438-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de4438-d1e114": {
+    "summary": "Opens the particular examination of the apocryphal writings, beginning with those counted as parts of canonical books and first with the so-called Prophecy of Baruch. Whitaker lists Bellarmine's four arguments for its canonicity: 2 Macc. 2 cites its last chapter; Florence and Trent list it; the Church takes lessons from it in its annual offices; and many Fathers cite it as canonical. He judges them light and promises brief replies to each. The paragraph begins with an OCR residue of the chapter rubric ('CAPUTI R').",
+    "claims": [
+      "Bellarmine argues for Baruch's canonicity from 2 Maccabees, the councils, liturgical use, and patristic citation.",
+      "These arguments are light and need only brief answers."
+    ],
+    "concepts": [
+      "Baruch",
+      "Bellarmine",
+      "liturgical use",
+      "patristic citation",
+      "particular examination of books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e118",
+        "wWpoi1-de4438-d1e149"
+      ]
+    }
+  },
+  "wWpoi1-de4438-d1e149": {
+    "summary": "Answers Bellarmine's four arguments. (1) 2 Maccabees is itself apocryphal, and one apocryphal book cannot confirm another. (2) Florence and Trent were papist and antichristian; Protestants are not bound by them. (3) Church reading does not prove canonicity, since the Church read non-canonical books for moral instruction (Jerome), and Roman custom carries little weight. (4) Fathers did cite Baruch and some thought it part of Jeremiah; Whitaker grants it is the most dignified of the apocrypha, but the Fathers erred and they also cited the Shepherd (Irenaeus) and 3 Esdras (Athanasius, Cyprian, Augustine, Ambrose), which Papists admit is apocryphal. To the reply that the Fathers called Baruch sacred and canonical, he answers that they used such terms in a common sense, as the Catholic Driedo explicitly says of Baruch and 3-4 Esdras. Cano concedes Baruch is not so firmly placed in the canon that denying it is heresy, from which Whitaker infers it yields no firm truth of faith and is therefore apocryphal. On Aquinas' view that one may cite truth from an apocryphal book (Jude citing Enoch), he allows citing apocryphal as well as profane writers (Paul citing Menander, Aratus, Epimenides) but doubts Jude cited an apocryphon, since he calls it prophecy. Finally, the book was not written by Baruch or Jeremiah, because it was composed in Greek (Jerome; its un-Hebraic style; the un-Hebraic 'seven generations' in the Letter of Jeremiah, noted by Junius); so it is apocryphal.",
+    "claims": [
+      "Second Maccabees is apocryphal and cannot confirm Baruch.",
+      "The councils of Florence and Trent do not bind Protestants.",
+      "Liturgical reading does not make a book canonical.",
+      "Baruch is the most dignified of the apocrypha but still apocryphal.",
+      "The Fathers also cited books admitted to be apocryphal, so their citation proves nothing.",
+      "The Fathers called such books 'Scripture' only in a general sense, as Driedo concedes.",
+      "Since Cano admits Baruch can be denied without heresy, it cannot ground certain truths of faith and is apocryphal.",
+      "Citing an apocryphal or profane author for a truth is legitimate, but does not make the source canonical.",
+      "Baruch was written in Greek and so is not by Baruch or Jeremiah."
+    ],
+    "concepts": [
+      "Baruch",
+      "2 Maccabees",
+      "liturgical use",
+      "patristic citation",
+      "3 Esdras",
+      "Shepherd of Hermas",
+      "Driedo",
+      "Melchior Cano",
+      "heresy",
+      "Greek composition",
+      "Letter of Jeremiah",
+      "Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4438-d1e114",
+        "wWpoi1-de3230-d1e497",
+        "wWpoi1-de2895-d1e218"
+      ]
+    }
+  }
+}

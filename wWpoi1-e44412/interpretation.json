@@ -1,0 +1,446 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:08:32Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e44412": {
+    "summary": "Chapter 15 adds seventeen further scriptural arguments for the sufficiency of Scripture which Bellarmine left untouched, each cast as a short syllogism. The law of the Lord is perfect and makes the simple wise (Psalm 19); Luke wrote so that Theophilus might have certainty of what he had heard (Luke 1); 'they have Moses and the prophets, let them hear them' (Luke 16), meaning them alone; Christ expounded from all the Scriptures what the prophets had spoken (Luke 24); 'search the Scriptures' (John 5:39); Luke's Gospel records all that Jesus did and taught (Acts 1:1); Paul and Apollos argued only from the Scriptures (Acts 17, 18); Paul believed all that is written in the law and the prophets and said nothing beyond them (Acts 24, 26), yet declared the whole counsel of God; the gospel was promised in the holy Scriptures (Romans 1:2); faith comes by hearing the written word (Romans 10:17); what was written was written for our learning (Romans 15:4); the Church is built on the foundation of the prophets and apostles (Ephesians 2:20); the prophetic word is our only lamp (2 Peter 1:19); the apostles wrote what they saw and heard so that our joy might be full (1 John 1:4); and Scripture is God's Testament, which contains the testator's full will and may not be added to (Galatians 3:15).",
+    "claims": [
+      "The law of the Lord, meaning the Old Testament doctrine, is perfect and gives wisdom; the doctrine of both Testaments is more perfect still.",
+      "Written doctrine gives a certainty that oral teaching does not.",
+      "Moses and the prophets alone are to be heard for salvation, so Scripture contains all saving doctrine.",
+      "The apostles, like the prophets, committed to writing the substance of what they taught.",
+      "Paul taught nothing beyond Moses and the prophets, yet declared the whole counsel of God.",
+      "Faith comes from hearing the written word of God.",
+      "The Church rests on the written doctrine of prophets and apostles.",
+      "Scripture is the only light given us in this life.",
+      "As God's Testament, Scripture contains his full will, to which nothing may be added."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "perfection of Scripture",
+      "Moses and the prophets",
+      "certainty",
+      "Scripture as Testament",
+      "foundation of the apostles and prophets",
+      "word of God"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e44412-d1e109",
+        "wWpoi1-e44412-d1e120",
+        "wWpoi1-e44412-d1e183",
+        "wWpoi1-e44412-d1e225",
+        "wWpoi1-e44412-d1e339",
+        "wWpoi1-e44412-d1e387",
+        "wWpoi1-e44412-d1e426",
+        "wWpoi1-e44412-d1e478",
+        "wWpoi1-e44412-d1e517",
+        "wWpoi1-e44412-d1e533",
+        "wWpoi1-e44412-d1e573",
+        "wWpoi1-e44412-d1e619",
+        "wWpoi1-e44412-d1e667",
+        "wWpoi1-e44412-d1e726",
+        "wWpoi1-e44412-d1e765",
+        "wWpoi1-e44412-d1e833",
+        "wWpoi1-e44412-d1e878",
+        "wWpoi1-e44412-d1e902"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e109": {
+    "summary": "Garbled chapter heading encoded as a paragraph ('… [testimonia Scripturae] explicantur, de quibus nihil Bellarminus respondit'), announcing further scriptural testimonies to which Bellarmine gave no answer.",
+    "claims": [],
+    "concepts": [
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e120": {
+    "summary": "Whitaker adds texts Bellarmine did not touch, as though he thought Protestants had no more. First, Psalm 19:8: 'the law of the Lord is perfect, giving wisdom to the simple'. 'Law' here means the Old Testament or its doctrine, as the rabbis (David Kimchi) saw and as Scripture uses the word (Romans 3:19, John 15:25; even the gospel is called a law, Romans 3:27). Two attributes show its perfection: temimah, rendered 'entire' or 'perfect' (Tremellius, Bucer, Vatablus, Pagninus, Arias Montanus, Calvin), not 'immaculate' as the Vulgate has it, which the Defender of the Censure abuses; and it makes the simple wise, wisdom being the highest knowledge. Argument: if the Old Testament doctrine was so perfect as to make its students wise in every part of true wisdom, the doctrine of both Testaments is much more so.",
+    "claims": [
+      "'Law' in Psalm 19 means the doctrine of the Old Testament.",
+      "The Hebrew temimah means entire or perfect, not merely immaculate.",
+      "The law makes the simple wise, and wisdom is the highest knowledge.",
+      "If the Old Testament was perfect, both Testaments together are all the more so."
+    ],
+    "concepts": [
+      "Psalm 19",
+      "perfection of Scripture",
+      "law",
+      "Hebrew philology",
+      "wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e183"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e183": {
+    "summary": "Second text, Luke 1:3–4: Luke wrote in order to Theophilus, already instructed, that he might know the certainty (asphaleia) of what he had heard. So outside Scripture there is no such certainty. Arguments: we must have certain knowledge of all necessary things; Theophilus needed what he had learned to be written for certainty; so all necessary things were written. And if Theophilus, who heard the apostles, needed written teaching, much more do we and the churches of later ages.",
+    "claims": [
+      "Written teaching provides a certainty that oral teaching lacks.",
+      "We must have certain knowledge of all necessary things, so all necessary things were written.",
+      "If those who heard the apostles needed writing, later generations need it more."
+    ],
+    "concepts": [
+      "Luke 1:1–4",
+      "certainty",
+      "written and oral teaching",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e225": {
+    "summary": "Third text, Luke 16:29: 'they have Moses and the prophets, let them hear them', meaning the whole Old Testament, which therefore contains perfect doctrine. Stapleton objects that hearing them is not hearing them alone, or the New Testament would be superfluous. Whitaker answers that Abraham means them alone: their doctrine is opposed to all revelations and visions, and it answers the rich man's wish that his brothers learn how to escape torment; those not content with Scripture will not be persuaded even by one risen from the dead; 'hear them' implies 'them only', as 'hear him' (Matthew 17:5, so Cyprian) and 'him only shall you serve' (Matthew 4:10 interpreting Deuteronomy). On the New Testament: it was not yet written; traditions and Scripture are not comparable; and the gospel explains Moses and the prophets, not like human commentaries but as inspired and authoritative. Lyra says Moses taught what to do, the prophets what to believe, and these suffice for salvation; Jansenius says all we must know about the future life can be learned from Scripture, which excludes purgatory and limbo, held as traditions. Argument: those who wish to know what is necessary for salvation are sent to Scripture, so Scripture contains all saving doctrine.",
+    "claims": [
+      "Abraham's reply means that Moses and the prophets alone are to be heard for salvation.",
+      "Those who will not be content with Scripture will not be persuaded by any other teaching.",
+      "'Hear them' implies hearing them only, as with 'hear him' and 'serve him only'.",
+      "The New Testament explains Moses and the prophets with inspired authority, unlike traditions.",
+      "Lyra and Jansenius concede that Scripture suffices for salvation and for knowledge of the future life.",
+      "Purgatory and limbo, being held by tradition, need not be believed."
+    ],
+    "concepts": [
+      "Luke 16:29",
+      "Moses and the prophets",
+      "sola scriptura",
+      "purgatory",
+      "limbo",
+      "Lyra",
+      "Jansenius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e339"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e339": {
+    "summary": "Fourth text, Luke 24:25, 27: Christ rebukes the disciples for being slow to believe all the prophets spoke and, beginning from Moses and all the prophets, expounds in all the Scriptures the things concerning himself. Argument: if all the prophets spoke is found in Scripture, so is all the apostles spoke, since the same reason, Spirit and purpose that led the prophets to write all they said led the apostles to write the substance of their doctrine. This refutes the idea of unwritten prophetic traditions and, by parity, of apostolic ones; if the old Church had everything in Scripture, so does the Christian Church, or God provided better for the Jews than for us.",
+    "claims": [
+      "Everything the prophets spoke is found in Scripture.",
+      "The apostles, led by the same Spirit and purpose as the prophets, wrote the substance of what they taught.",
+      "There were no unwritten prophetic traditions, and so by parity no unwritten apostolic traditions.",
+      "God did not provide better for the Jews than for the Christian Church."
+    ],
+    "concepts": [
+      "Luke 24:27",
+      "prophets and apostles",
+      "argument from parity",
+      "unwritten traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e225"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e387": {
+    "summary": "Fifth text, John 5:39: 'search the Scriptures, for in them you think you have eternal life'. The Jews read but misunderstood Scripture; Christ urges diligent searching and does not reprove their belief that life is in Scripture; Psalms 119:2 and 1 pronounce blessed those who search and meditate on God's law. Argument: if by searching Scripture we can find all that is required for salvation, all necessary things are written; and if the Old Testament yielded this fruit, much more now with the New.",
+    "claims": [
+      "Christ approves the belief that eternal life is found in the Scriptures.",
+      "Everything required for salvation can be found by searching Scripture.",
+      "With the New Testament added, Scripture yields salvation even more surely."
+    ],
+    "concepts": [
+      "John 5:39",
+      "searching the Scriptures",
+      "eternal life",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34200-d1e127"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e426": {
+    "summary": "Sixth text, Acts 1:1: Luke's first book treated of all that Jesus began to do and teach; what we must know of Christ consists of his words and deeds, so all necessary things about him are written. To the objection that Luke omitted much in Matthew (the magi, Herod) and John says not all could be written, and that the other Gospels would then be superfluous, Whitaker answers that one Gospel alone would suffice if we had only it, yet the others are not superfluous: God willed several witnesses for greater certainty, and that what one writes obscurely another writes clearly, for fuller instruction. Luke wrote not absolutely everything but the chief and necessary things (as the Rheims annotators also say). So if all chief and necessary things are in one or several evangelists, much more in the whole of Scripture.",
+    "claims": [
+      "What we must know of Christ consists in his words and deeds, which Luke recorded.",
+      "A single Gospel would suffice if we had no other, yet the others are not superfluous.",
+      "God gave several Gospels for greater certainty and clearer instruction.",
+      "If one Gospel contains all chief and necessary things, the whole of Scripture does so a fortiori."
+    ],
+    "concepts": [
+      "Acts 1:1",
+      "plurality of Gospels",
+      "sufficiency of Scripture",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e183"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e478": {
+    "summary": "Seventh text, Acts 17:2–3: Paul reasoned from the Scriptures for three sabbaths, proving that Christ had to suffer and that Jesus is the Christ. Argument: if Paul in teaching the gospel and refuting the Jews used only scriptural testimonies, all testimonies needed to confirm the gospel or refute heresies can be drawn from Scripture; had another been necessary, he would have used it. The Bereans are praised for examining Paul's doctrine by Scripture (17:11), and we must do likewise; and no heretics are harder to refute than the Jews.",
+    "claims": [
+      "Paul confirmed his whole doctrine from Scripture alone.",
+      "Everything needed to confirm the gospel and refute heresies can be drawn from Scripture.",
+      "Doctrine, even an apostle's, is to be tested by Scripture, as the Bereans did."
+    ],
+    "concepts": [
+      "Acts 17",
+      "Bereans",
+      "scriptural proof",
+      "refutation of heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e517"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e517": {
+    "summary": "Eighth text, Acts 18:24, 28: Apollos, mighty in the Scriptures, powerfully refuted the Jews from them. The argument parallels the previous one: if Apollos used only Scripture to refute the Jews and confirm the gospel, then the gospel can be confirmed and heresies refuted from Scripture alone.",
+    "claims": [
+      "The gospel can be confirmed and heresies refuted from Scripture alone, as Apollos did."
+    ],
+    "concepts": [
+      "Acts 18",
+      "Apollos",
+      "scriptural proof",
+      "refutation of heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e478"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e533": {
+    "summary": "Ninth text, Acts 24:14: before the governor Paul professes to believe all that is written in the law and the prophets, as proof of his faith and piety. Hence all that is to be believed is contained in Moses and the prophets; the whole worship of God consists in believing what they taught, and if anything else were necessary Paul's proof of his piety would have been inadequate. God willed nothing to be received by faith except what Scripture delivers, and whoever believes what is in Scripture is truly faithful in all things.",
+    "claims": [
+      "Everything to be believed is contained in the law and the prophets.",
+      "Paul's profession of faith in what is written would be inadequate if anything else were necessary.",
+      "Whoever believes what Scripture contains is fully faithful."
+    ],
+    "concepts": [
+      "Acts 24:14",
+      "rule of faith",
+      "law and prophets",
+      "worship of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e573"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e573": {
+    "summary": "Tenth text, Acts 26:22: Paul testified to small and great, saying nothing beyond what the prophets and Moses foretold. So in preaching the gospel Paul spoke no word outside the law and the prophets; since he preached the whole gospel, having declared the whole counsel of God (Acts 20:27), everything necessary for preaching the gospel is in Scripture. Further: if Paul taught nothing outside Scripture, no one may now teach anything outside it, for who may presume what an apostle could not or should not do?",
+    "claims": [
+      "Paul said nothing beyond what Moses and the prophets foretold.",
+      "Paul preached the whole counsel of God from Scripture, so all necessary for the gospel is in Scripture.",
+      "If an apostle taught nothing beyond Scripture, no one now may do so."
+    ],
+    "concepts": [
+      "Acts 26:22",
+      "whole counsel of God",
+      "limits of teaching authority",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e533"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e619": {
+    "summary": "Eleventh text, Romans 1:2: the gospel Paul preached was promised beforehand through the prophets 'in the holy Scriptures', words that exclude the Catholic suggestion that the prophets promised it only orally. Argument: if the gospel Paul preached was promised in Scripture and he preached the whole gospel (he was appointed to preach the whole, not a part, and no one can say what part he omitted), the whole gospel was promised in Scripture and can be found there. Chrysostom says the prophets not only spoke but wrote, and also prefigured in deeds (Isaac's sacrifice, the bronze serpent, Moses' raised hands, the Passover lamb); Romans 16:26 says the gospel is made known through the prophetic Scriptures.",
+    "claims": [
+      "The gospel was promised in the prophets' written Scriptures, not only orally.",
+      "Paul preached the whole gospel, which was promised in Scripture and can be found there.",
+      "According to Chrysostom the prophets wrote what they spoke and prefigured it in types."
+    ],
+    "concepts": [
+      "Romans 1:2",
+      "promise and fulfilment",
+      "prophetic Scriptures",
+      "typology",
+      "Chrysostom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e573"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e667": {
+    "summary": "Twelfth text, Romans 10:17: faith comes by hearing, and hearing by the word (rhema) of God. Argument: if faith is conceived by hearing God's word, all necessary for faith is in God's word. To the objection that the whole word of God is not written, Whitaker shows that 'word of God' here means Scripture: 'the word of the Lord endures forever; this is the word preached to you' (1 Peter 1:25); not one jot of the law, meaning written doctrine, will pass (Matthew 5:18); Christ's words will not pass away (Matthew 24:35), and his necessary words are all written; 'this is the word of faith we preach' (Romans 10:8); the whole gospel is promised in the prophetic and declared in the apostolic Scriptures. So faith is born from hearing the written word. Basil confirms this: whatever is outside the inspired Scriptures is not of faith and is sin, faith being by hearing and hearing by God's word.",
+    "claims": [
+      "Faith is begotten by hearing the word of God.",
+      "The 'word of God' from which faith comes is the written word.",
+      "Christ's necessary words are all written.",
+      "Basil teaches that whatever is outside inspired Scripture is not of faith and is sin."
+    ],
+    "concepts": [
+      "Romans 10:17",
+      "word of God",
+      "faith from hearing",
+      "Basil",
+      "written word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e385"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e726": {
+    "summary": "Thirteenth text, Romans 15:4: whatever was written before was written for our learning, that through patience and comfort of the Scriptures we might have hope. This shows the Old Testament's usefulness: no part is empty or fruitless. Argument: if the Lord willed so much to be written for our instruction, he willed all necessary things to be written; otherwise he would not have repeated the same things so often while omitting necessary ones; and he added the New Testament for still clearer doctrine. Further, if hope is born of Scripture, so is faith, on which hope rests; so all necessary things can be had from Scripture.",
+    "claims": [
+      "Everything written in Scripture was written for our instruction.",
+      "God, having had so much written for our instruction, would not have left necessary things unwritten.",
+      "If hope is born of Scripture, so is the faith on which it rests."
+    ],
+    "concepts": [
+      "Romans 15:4",
+      "purpose of Scripture",
+      "hope",
+      "faith",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e249"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e765": {
+    "summary": "Fourteenth text, Ephesians 2:19–20: built on the foundation of the apostles and prophets, Christ the cornerstone. All, including Aquinas and Cajetan, agree the foundation is the doctrine of the prophets and apostles (Cajetan: we are built on Christ through it). Aquinas explains that Paul names both because both doctrines are necessary to salvation and they agree: what the prophets foretold, the apostles preached as done. Whitaker infers: the prophets foretold all necessary things, so the apostles preached them all; and since the prophets wrote what they preached (Chrysostom), and what the prophets foretold and wrote the apostles preached and wrote as accomplished, all necessary things are in the prophetic and apostolic Scriptures, foretold in the one, fulfilled in the other. Again: the Church rests only on the prophets' written doctrine (no unwritten prophetic doctrine can be produced), so also only on the apostles' written doctrine.",
+    "claims": [
+      "The foundation of the Church is the doctrine of the prophets and apostles.",
+      "What the prophets foretold the apostles preached as fulfilled.",
+      "The prophets wrote what they preached, so all necessary things are in the prophetic and apostolic Scriptures.",
+      "Since the Church rests only on the written doctrine of the prophets, it rests only on the written doctrine of the apostles."
+    ],
+    "concepts": [
+      "Ephesians 2:20",
+      "foundation of the Church",
+      "prophets and apostles",
+      "promise and fulfilment",
+      "Aquinas",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e619",
+        "wWpoi1-e44412-d1e339"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e833": {
+    "summary": "Fifteenth text, 2 Peter 1:19: we have the more sure prophetic word, to which we do well to attend as to a lamp in a dark place until the day dawns and the morning star rises in our hearts. This life is compared to a dark place, the life to come to day, when Christ enlightens us fully; Peter urges us to keep our eyes on this lamp meanwhile. Argument: if no other light is shown us in this dark life but Scripture, we must rest in Scripture alone and turn wholly to it. The minor holds because the lamp is the prophetic word, that is, Scripture (Cajetan and all agree), logos often meaning a book or Scripture (Acts 1:1, Luke 3:4, Acts 13:27).",
+    "claims": [
+      "In this life the only light given us is the prophetic word of Scripture.",
+      "We must therefore rest in Scripture alone.",
+      "The 'prophetic word' of 2 Peter 1:19 is Holy Scripture."
+    ],
+    "concepts": [
+      "2 Peter 1:19",
+      "lamp",
+      "prophetic word",
+      "sola scriptura",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e878": {
+    "summary": "Sixteenth text, 1 John 1:4: 'these things we write to you that your joy may be full'. John speaks of announcing the word of life they saw and heard, and adds that they also write it, speaking for the other sacred writers too. So whatever the apostles saw and heard they announced, and whatever they announced they wrote; they announced all necessary things, as Catholics admit, so they wrote all necessary things. And since full joy comes from Scripture, Scripture is perfect.",
+    "claims": [
+      "The apostles wrote what they announced, and they announced all necessary things.",
+      "Full joy is received from Scripture, so Scripture is perfect."
+    ],
+    "concepts": [
+      "1 John 1:4",
+      "apostolic writing",
+      "fullness of joy",
+      "perfection of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e44412-d1e765"
+      ]
+    }
+  },
+  "wWpoi1-e44412-d1e902": {
+    "summary": "Last testimony, from the title of the Scriptures: the books are called the Old and New Testaments, the prophetic books forming the Old (2 Corinthians 3:14, the veil in reading the Old Testament). Argument: a testament declares the testator's full will, and no one may annul or add to even a man's testament (Galatians 3:15); so if these books are God's Testament, they contain his full will, and no one may add to or take from it, or seek God's will elsewhere. That they are God's Testament no one disputes, and Christ confirmed the covenant they explain with his blood.",
+    "claims": [
+      "The Scriptures are rightly called the Old and New Testaments.",
+      "A testament contains the testator's full will and may not be added to.",
+      "As God's Testament, Scripture contains his full will, and his will is not to be sought elsewhere."
+    ],
+    "concepts": [
+      "testament",
+      "covenant",
+      "Galatians 3:15",
+      "will of God",
+      "prohibition of addition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e262"
+      ]
+    }
+  }
+}

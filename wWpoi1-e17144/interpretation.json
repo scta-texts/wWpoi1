@@ -1,0 +1,283 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e17144": {
+    "summary": "Chapter 18, the last of Quaestio 2, gives Whitaker's arguments that church offices must be performed in each people's language. Chiefly from 1 Cor 14: Paul forbids unknown tongues in prayer as well as preaching (against the evasions that he speaks only of sermons, that one clerk may answer Amen for all, or that he means only extraordinary spiritual songs); an unintelligible prayer is fruitless, the minister and people become barbarians to each other, and decency and order require public prayer to be truly common. Then: the Armenians, Egyptians, Muscovites, Ethiopians and Indians worship in their own tongues; Cyril and Methodius were allowed Slavonic; Justinian commanded clear audible prayer so the people could answer Amen; and the Fathers (Basil, Augustine's 'parrots and magpies', Chrysostom, Ambrose, Jerome, Cassiodorus, Isidore, Aachen), with Faber, Cajetan and Lyra, require understood prayer.",
+    "claims": [
+      "1 Cor 14 forbids prayer in a tongue the congregation does not understand.",
+      "Prayer not understood is fruitless for the people.",
+      "Public prayer is the common prayer of the whole church, which requires understanding.",
+      "The ancient church and many present churches worship in the vernacular.",
+      "The Fathers and even Catholic doctors require that public prayers be understood."
+    ],
+    "concepts": [
+      "sacra vernacula",
+      "oratio publica",
+      "aedificatio",
+      "1 Cor 14",
+      "Amen populi",
+      "liturgia"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e17144-d1e109",
+        "wWpoi1-e17144-d1e118",
+        "wWpoi1-e17144-d1e157",
+        "wWpoi1-e17144-d1e290",
+        "wWpoi1-e17144-d1e384",
+        "wWpoi1-e17144-d1e488",
+        "wWpoi1-e17144-d1e597",
+        "wWpoi1-e17144-d1e716",
+        "wWpoi1-e17144-d1e810",
+        "wWpoi1-e17144-d1e845",
+        "wWpoi1-e17144-d1e883",
+        "wWpoi1-e17144-d1e955"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, partly garbled: 'Our arguments, by which we prove that church offices are to be performed in each nation's vernacular'.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e118": {
+    "summary": "Turns to confirmation: all arguments for vernacular Scripture apply here too, but Whitaker adds specific ones. First, from 1 Cor 14: Paul commands that all be done for edification, that no one speak in a foreign tongue without an interpreter, and prefers five words with understanding to ten thousand in a tongue. If prayers are in Latin everywhere, the people will not know what is said, which Paul forbids; so the papal view contradicts apostolic doctrine.",
+    "claims": [
+      "1 Cor 14 condemns worship in a language the people do not understand."
+    ],
+    "concepts": [
+      "aedificatio",
+      "lingua ignota",
+      "oratio publica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e157": {
+    "summary": "First evasion: Paul speaks of exhortations and sermons, not prayers or offices. Reply: no one would preach in an unknown tongue; Paul speaks of prayer (v. 14), of offices to which the people answer Amen, of thanksgiving and praise, as Chrysostom, Theophylact, Ambrose and Oecumenius agree; Harding admits vernacular prayer was needed in the primitive church. Second evasion: one clerk understanding suffices to answer Amen for the people, from the Vulgate of v. 16 'qui supplet locum idiotae' (Stapleton, Aquinas, Catharinus, Sixtus). Reply: the Vulgate mistranslates: the Greek means one who occupies the place of a layman, i.e. a layman himself (Chrysostom, Theophylact, Oecumenius); the ancient church had no such clerk, but the whole people answered Amen 'like thunder' (Jerome), as Chrysostom's liturgy, Cyprian ('sursum corda') and Justin attest.",
+    "claims": [
+      "Paul in 1 Cor 14 speaks of public prayer, not only sermons.",
+      "1 Cor 14:16 refers to any layman, not to a clerk answering for the people.",
+      "In the ancient church the whole people answered Amen."
+    ],
+    "concepts": [
+      "Amen populi",
+      "laici",
+      "oratio publica",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e290": {
+    "summary": "Third evasion (Bellarmine, Rheims): Paul speaks of extraordinary spiritual songs (Eph 5:19; Col 3:16; 1 Cor 14:26; Tertullian), not of public offices, which at Corinth were in Greek. Reply: Paul speaks of such songs but not only of them; he explicitly mentions prayer (v. 14) and his reasoning is general, condemning unknown tongues in sermons, prayers or songs. First general reason: an unknown tongue is useless (v. 2, speaking to God not men; v. 6, what shall I profit you?; v. 9, speaking into the air), so whatever is said in church in an unknown tongue is said in vain.",
+    "claims": [
+      "Paul's reasoning in 1 Cor 14 applies generally to all church offices.",
+      "Whatever is said in church in an unknown tongue is useless."
+    ],
+    "concepts": [
+      "lingua ignota",
+      "utilitas",
+      "oratio publica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e157"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e384": {
+    "summary": "Bellarmine and Rheims claim prayers not understood are still very fruitful. Paul's 'what shall I profit you?' means nothing at all (Oecumenius, Chrysostom). Bellarmine argues the priest prays not to the people but to God for them, and God understands all languages, like an advocate pleading for a peasant before the king. Reply: the minister is the people's mouth; they follow his prayer in heart and ratify it with Amen, otherwise they need not assemble, for public prayers are the whole church's; a peasant hearing his advocate in an unknown tongue might suspect he spoke against him; and sometimes the priest himself does not understand. Paul (v. 14) disapproves every use of an unknown tongue in public prayer, made in the church and answered with Amen.",
+    "claims": [
+      "The minister prays as the mouth of the congregation, who must follow and ratify with Amen.",
+      "Public prayer belongs to the whole church, not to the priest alone.",
+      "An unintelligible public prayer brings no fruit to the church."
+    ],
+    "concepts": [
+      "oratio publica",
+      "minister",
+      "Amen populi",
+      "intelligentia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e290"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e488": {
+    "summary": "Rejects the papist exposition of v. 14 (the mind is not instructed but the 'spirit', i.e. the affection, profits, as in reciting the seven psalms without understanding). Replies: reciting unknown words profits no more than not reciting; if the affection is good, why not use a known tongue so both mind and affection profit? The papists (Bellarmine, Harding, Lyra) concede understood prayers are more useful, yet Stapleton says a known tongue hinders devotion. Prayer is a kind of speech, so praying in an unknown tongue is absurd. Oecumenius, Chrysostom, Basil (Reg. brev. 278: the mind is fruitless because no one is helped) and Augustine (no one is edified hearing what he does not understand) confirm that such prayers are fruitless and odious to God.",
+    "claims": [
+      "Prayer in an unknown tongue profits neither mind nor affection.",
+      "Prayers ought to be made in the way most useful to us.",
+      "Prayer is a form of speech and must be understood."
+    ],
+    "concepts": [
+      "oratio",
+      "affectus",
+      "intelligentia",
+      "devotio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e384"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e597": {
+    "summary": "Answers Bellarmine's objections that unintelligible prayer is useful. (1) Jewish figures and ceremonies profited though not understood: they had an express command, which Rome lacks for Latin prayers, and the Jews were not ignorant of them, having Levites to explain. (2) Augustine says prayers with unnoticed heretical admixture may still profit: he speaks of an error unnoticed by a pure heart, not of an unknown tongue. (3) Origen says the powers understand what we do not: he speaks of reading Scripture, not prayer. (4) Then the people should not recite Psalms and prophets: reading Scripture and praying differ; all of Scripture must be read even before its sense is grasped, but we must pray only what we know, since prayer is converse with God from our own understanding. (5) Antony in Cassian on prayer so rapt that one does not attend to the words: that concerns being absorbed in the things rather than the words, not praying in an unknown tongue. So all prayers in an unknown tongue are fruitless.",
+    "claims": [
+      "Jewish ceremonies had a divine command and were explained by the Levites.",
+      "We must pray only what we understand, since prayer is converse with God.",
+      "Reading Scripture without full understanding differs from praying without understanding.",
+      "All prayer in an unknown tongue is fruitless."
+    ],
+    "concepts": [
+      "oratio",
+      "caerimoniae legis",
+      "intelligentia",
+      "lectio Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e488"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e716": {
+    "summary": "Second general argument from 1 Cor 14:11: if I do not know the force of the voice, I shall be a barbarian to the speaker and he to me; minister and people must not be barbarians to each other. The Rheims annotators say Paul means vernaculars, not the learned languages; Whitaker replies he means any tongue not understood: even Cicero or Demosthenes would be barbarians to those who do not understand (Ovid in Pontus, Anacharsis in Theodoret, Cicero's 'deaf'); Chrysostom, Oecumenius and the Catholic Catharinus agree, so papist priests speaking Latin are barbarians to the people.",
+    "claims": [
+      "Any language the hearers do not understand makes the speaker a barbarian to them, Latin included.",
+      "Minister and people must not be barbarians to one another in worship."
+    ],
+    "concepts": [
+      "barbarus",
+      "lingua ignota",
+      "lingua Latina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e597"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e810": {
+    "summary": "Second argument, from 1 Cor 14:40 'let all be done decently and in order': prayer in an unknown tongue destroys order, since the people, assembled to pray publicly, pray privately, as in papist churches; even the minister prays privately, for public prayers are not those said in a public place but those made by the whole church with joined desires.",
+    "claims": [
+      "Public prayers are those offered by the whole church together, not merely in a public place.",
+      "Prayer in an unknown tongue turns public worship into private prayer, contrary to good order."
+    ],
+    "concepts": [
+      "ordo",
+      "oratio publica",
+      "communio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e716"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e845": {
+    "summary": "Third argument: the papists admit that Armenians, Egyptians, Muscovites and Ethiopians worship in their own tongues; why not other churches? Bellarmine calls them heretics or schismatics; Whitaker answers their errors are no greater than Rome's, they are rejected for refusing submission to the pope, they are large churches, perhaps larger than Rome; the southern Indians are also allowed their tongue (Eck).",
+    "claims": [
+      "Large Eastern churches worship in their own languages.",
+      "Their errors are no greater than those of the Roman church."
+    ],
+    "concepts": [
+      "ecclesiae orientales",
+      "sacra vernacula",
+      "schisma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e810"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e883": {
+    "summary": "Fourth argument: Aeneas Sylvius records that Cyril and Methodius were allowed Slavonic worship for the Moravians; why not others? Bellarmine says it was necessary for the newly converted, for lack of Latin ministers; but if necessity allowed it then, the claimed majesty requiring a grave language is no principle, and the lack of ministers is a fiction. Fifth argument, run into the same paragraph: Justinian's novel orders the minister to pronounce everything audibly so the people may hear, be moved and answer Amen. Harding's objections: audible means vocal, not mental, prayer (the stated reason refutes this); the law was for Greeks only (Justinian ruled the West too and addressed the Roman bishop); the words are not in old copies (they are in all Greek copies and in Haloander's version). The name is misread ('Arneas' for 'Aeneas').",
+    "claims": [
+      "Rome itself allowed Slavonic worship to the Moravians.",
+      "Justinian required liturgical prayers to be audible so that the people could answer Amen."
+    ],
+    "concepts": [
+      "Cyrillus et Methodius",
+      "Iustinianus",
+      "sacra vernacula",
+      "Amen populi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e845"
+      ]
+    }
+  },
+  "wWpoi1-e17144-d1e955": {
+    "summary": "Last argument, from the Fathers: Basil (all confess with one mouth and heart, a custom of all churches from Egypt to the Euphrates; the church resounding like the sea with men, women and children); Ambrose; Augustine (speech in prayer is for men, so that they may be lifted to God by consent, which needs understanding; we must sing with reason, not like blackbirds, parrots, ravens and magpies; blessed the people that understands the jubilation); Chrysostom, Ambrose and Jerome on 1 Cor 14 (Latin is barbarous to all peoples who do not understand it); Cassiodorus, Isidore, the Council of Aachen; Faber, Cajetan (better for public prayers to be in the common tongue, for which Catharinus called him diabolical) and Lyra (in the primitive church blessings were in the vulgar tongue). So the second question is concluded.",
+    "claims": [
+      "The ancient church prayed with the whole people's understanding and assent.",
+      "Praying without understanding makes people like parrots and magpies.",
+      "Even Cajetan and Lyra admit that public prayers in the common tongue edify more.",
+      "In the primitive church public prayers were in the vernacular."
+    ],
+    "concepts": [
+      "testimonia Patrum",
+      "oratio publica",
+      "sacra vernacula",
+      "intelligentia",
+      "aedificatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e17144-d1e883"
+      ]
+    }
+  }
+}

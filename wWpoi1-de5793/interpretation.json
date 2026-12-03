@@ -1,0 +1,139 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:50:22Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de5793": {
+    "summary": "Chapter on the Book of Wisdom (introducing Wisdom and Ecclesiasticus together). Whitaker grants it is full of fine precepts but holds it rightly apocryphal. He answers the opponents' special argument that Paul cites it in Rom. 11:34 and Heb. 1:3: the former quotes Isaiah 40:13 (as Aquinas, Cajetan and the Rheims translators agree), the latter only resembles Wisdom 7 without citing it. Against the book he argues: it was written in Greek; Jerome calls it pseudepigraphal and fit for edification, not for confirming dogma; many ancients ascribe it to Philo, who lived after Christ under Caligula, was no prophet and no Christian, and so could not write an Old Testament book (Bonaventure; against Bellarmine's hypothesis of another Philo); Solomon's speaking in ch. 9 is mere impersonation (Driedo); and Augustine's own account shows that many Catholic brethren in his time denied its canonicity, while he defended it only mildly.",
+    "claims": [
+      "The Book of Wisdom contains excellent precepts but is rightly placed among the apocrypha.",
+      "Paul does not cite Wisdom in Romans 11:34 or Hebrews 1:3.",
+      "Wisdom was written in Greek and is not by Solomon.",
+      "If Wisdom was written by Philo the Jew after Christ, it cannot be an Old Testament canonical book.",
+      "The Church of Augustine's time did not commonly hold Wisdom to be canonical."
+    ],
+    "concepts": [
+      "Book of Wisdom",
+      "Ecclesiasticus",
+      "New Testament citation",
+      "Greek composition",
+      "pseudepigraphy",
+      "Philo",
+      "end of the Old Testament",
+      "Augustine",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de5793-d1e109",
+        "wWpoi1-de5793-d1e116",
+        "wWpoi1-de5793-d1e201",
+        "wWpoi1-de5793-d1e318"
+      ]
+    }
+  },
+  "wWpoi1-de5793-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph: 'Caput ... On the Book of Wisdom' (the ordinal is garbled).",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5793-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de5793-d1e116": {
+    "summary": "Introduces Wisdom and Ecclesiasticus, conceding they are full of beautiful precepts yet affirming that the Reformed churches rightly place them among the apocrypha. Besides the common arguments, the opponents claim Paul cites Wisdom 9 in Rom. 11:34 ('who has known the mind of the Lord') and Wisdom 7 in Heb. 1:3 ('brightness of his glory'). Whitaker replies that Paul does not say he is citing, similarity of words does not prove citation, and the Romans text comes from Isaiah 40:13, as Aquinas, Cajetan and the Rheims translators agree and as the indices of Old Testament citations in the New all show; Heb. 1:3 merely resembles Wisdom in describing Christ. He grants with Epiphanius that the book is useful but not counted among the canonical books.",
+    "claims": [
+      "Wisdom and Ecclesiasticus contain fine precepts but are rightly classed as apocrypha.",
+      "Verbal similarity does not prove that an apostle cited a given book.",
+      "Romans 11:34 cites Isaiah 40:13, not Wisdom.",
+      "Hebrews 1:3 only resembles Wisdom 7 and does not cite it.",
+      "Wisdom is useful but not canonical."
+    ],
+    "concepts": [
+      "Book of Wisdom",
+      "New Testament citation",
+      "verbal parallel",
+      "Isaiah",
+      "Aquinas",
+      "Cajetan",
+      "Rheims New Testament",
+      "utility versus canonicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5793-d1e201",
+        "wWpoi1-de3230-d1e424"
+      ]
+    }
+  },
+  "wWpoi1-de5793-d1e201": {
+    "summary": "First three arguments against Wisdom. (1) It was written in Greek, as all concede, which suffices to remove it from the canon. (2) Jerome says Wisdom and Ecclesiasticus are to be read for the edification of the people, not to confirm church dogma, calls Wisdom pseudepigraphal, and says it smells of Greek eloquence. (3) Many ancients ascribe it to Philo the Jew, who lived after Christ under Caligula, when the time of the Old Testament had passed ('the Law and the Prophets until John'); the hypothesis of another, earlier Jewish Philo (Bellarmine) has no ancient support and is rejected by Sixtus of Siena, while Bonaventure, Rabanus and Capistranus identify the author as the Philo of apostolic times. If Philo had been a true prophet he would have received Christ; a non-Christian after Christ cannot write a canonical Old Testament book. Nor is it Solomon's: he would have written in Hebrew, and Solomon's prayer in ch. 9 is impersonation, as Driedo recognizes against Clichtove and Sixtus.",
+    "claims": [
+      "A book written in Greek is to be removed from the Old Testament canon.",
+      "Jerome classes Wisdom as pseudepigraphal and useful for edification, not for confirming dogma.",
+      "Wisdom is commonly attributed to Philo the Jew, who lived after Christ and was not a prophet or Christian.",
+      "The Old Testament period ended with John the Baptist, so no book written after Christ can belong to the Old Testament canon.",
+      "Solomon's speaking in Wisdom 9 is literary impersonation, not proof of Solomonic authorship."
+    ],
+    "concepts": [
+      "Book of Wisdom",
+      "Greek composition",
+      "pseudepigraphy",
+      "Philo",
+      "end of prophecy",
+      "Solomon",
+      "impersonation",
+      "Bonaventure",
+      "Driedo",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5793-d1e116",
+        "wWpoi1-de2895-d1e218",
+        "wWpoi1-de3230-d1e582"
+      ]
+    }
+  },
+  "wWpoi1-de5793-d1e318": {
+    "summary": "Fourth argument: the ancient Church judged Wisdom as Jerome and the Reformed do, as even Augustine, cited by the opponents, shows. In De praedestinatione sanctorum, after citing Wisdom 4 ('he was taken away lest wickedness should change his mind'), Augustine reports that many pious Catholic brethren objected that the book was not canonical. Whitaker defends Chemnitz's use of this passage (the OCR reads 'Remnisium') against Andrada and Bellarmine: whatever Augustine thought, others did not hold the book canonical; and Augustine defends it only mildly, as not to be despised because long read in church and preferable to all commentators, which would not be his tone if he thought it plainly canonical; his remarks are rather self-defence against odium.",
+    "claims": [
+      "Many Catholics in Augustine's time denied that Wisdom was canonical.",
+      "Augustine defended Wisdom only as worthy of respect and preferable to commentators, not as plainly canonical.",
+      "Chemnitz's use of Augustine against the canonicity of Wisdom is justified."
+    ],
+    "concepts": [
+      "Book of Wisdom",
+      "Augustine",
+      "reception",
+      "Chemnitz",
+      "Andrada",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5793-d1e201",
+        "wWpoi1-de3230-d1e246"
+      ]
+    }
+  }
+}

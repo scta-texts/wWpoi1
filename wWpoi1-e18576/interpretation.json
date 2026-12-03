@@ -1,0 +1,104 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e18576": {
+    "summary": "The second chapter compares how much authority over Scripture the Catholics and the Protestants give the Church. Taking Stapleton as the sharpest Catholic, Whitaker rejects his distinction between Scripture true in itself and believed by us only through the Church's acceptance, his claim that the Church can at times 'not accept' parts of Scripture, and his idea that new dogmas become binding through later acceptance; he denounces as blasphemy Cochlaeus's view that hard biblical narratives can be believed only because the Church commands it. Whitaker then sets out what Protestants do grant the Church: four offices toward Scripture, as witness and custodian, as judge discerning genuine from spurious books, as herald proclaiming it, and as interpreter expounding Scripture by Scripture. None of these makes the Church the ground of belief.",
+    "claims": [
+      "To make our belief in Scripture's truth depend on the Church's approval is to make Scripture's whole authority depend on the Church.",
+      "No dogma becomes an article of faith by later Church acceptance; what is heretical now was always heretical.",
+      "The Church has four offices toward Scripture: witness and custodian, judge of genuine books, herald, and interpreter.",
+      "None of the Church's offices implies that Scripture is believed only on the Church's authority."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "authority of Scripture",
+      "acceptance of Scripture",
+      "development of dogma",
+      "offices of the Church",
+      "internal testimony of the Holy Spirit",
+      "interpretation of Scripture"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e18576-d1e109",
+        "wWpoi1-e18576-d1e116",
+        "wWpoi1-e18576-d1e335"
+      ]
+    }
+  },
+  "wWpoi1-e18576-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and cut off mid-word: 'Caput secundum. Quanta tum a Papistis, tum a nobis, Ecclesiae erga[...]', i.e. how much authority over Scripture the Papists and the Protestants each grant the Church. 'Papiliis' is an OCR error for 'Papistis'.",
+    "claims": [],
+    "concepts": [
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18576-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e18576-d1e116": {
+    "summary": "Before answering the Catholic arguments Whitaker examines Stapleton's account of the Church's authority over Scripture. Stapleton (following Cochlaeus) distinguishes Scripture in itself, always sacred, from Scripture for us, and says the Church can never repudiate but can sometimes 'not accept' part of Scripture; Whitaker answers that not accepting is repudiating. Against Stapleton's claim that later churches rightly accepted dogmas not accepted earlier (the procession of the Spirit, the immediate creation of souls, not rebaptizing heretics), Whitaker holds that the dogmas of Scripture never change and what is heresy now always was. Stapleton's thesis that the Church makes truths not true but believed means, Whitaker says, that nothing in Scripture would seem true to us without the Church: the 'mystery of iniquity'. He ridicules Cochlaeus's list of incredible biblical claims (David's army, his treasure for the Temple) believable only because the Church commands, asking whether the Red Sea crossing, the manna, Christ's miracles and the whole of redemption are likewise believed only on the Church's word. Whitaker grants that the Church, like John the Baptist, bears witness to Scripture, but denies that Scripture can be believed only because of that witness.",
+    "claims": [
+      "Not accepting part of Scripture is the same as repudiating it.",
+      "The dogmas of Scripture do not change: what is heretical now was heretical in the apostolic Church.",
+      "Stapleton's claim that the Church makes truths believed rather than true still makes Scripture's credibility depend on the Church.",
+      "Believers hold the biblical narratives and the articles of redemption to be true because of God's word and the Spirit, not because the Church so decreed.",
+      "The Church's witness to Scripture is a real office, but Scripture is not believed only on account of it."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "acceptance of Scripture",
+      "development of dogma",
+      "credibility of Scripture",
+      "internal testimony of the Holy Spirit",
+      "quoad se / quoad nos",
+      "testimony of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18576-d1e335",
+        "wWpoi1-e18191-d1e125"
+      ]
+    }
+  },
+  "wWpoi1-e18576-d1e335": {
+    "summary": "Whitaker sets out what Protestants concede to the Church regarding Scripture, in four offices, each illustrated by an analogy that keeps the ground of belief in Scripture itself. The Church is witness and custodian, like a notary whose records are believed for their own worth; judge or vindicator, discerning genuine from spurious books by Christ's Spirit, as a goldsmith's touchstone shows gold to be gold without making it so, or an expert's word sends one to recognize a coin as royal by its stamp; herald, who must proclaim the king's edicts without adding, omitting or changing (Chrysostom on Titus), while the people obey the edict for the magistrate's sake; and interpreter, who must invent nothing but explain Scripture by Scripture. These are great offices, but it does not follow that we assent to Scripture only on the Church's authority.",
+    "claims": [
+      "The Church is the witness and custodian of Scripture, as a notary is of records.",
+      "The Church discerns genuine from spurious Scripture by the Spirit of Christ, but this judgement indicates rather than confers divinity.",
+      "The Church is the herald of Scripture and must neither add to nor subtract from it.",
+      "The Church is Scripture's interpreter, bound to explain Scripture by Scripture.",
+      "None of these offices makes the Church's authority the reason we believe Scripture."
+    ],
+    "concepts": [
+      "offices of the Church",
+      "custodian of Scripture",
+      "discernment of the canon",
+      "preaching",
+      "interpretation of Scripture",
+      "testimony of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18576-d1e116"
+      ]
+    }
+  }
+}

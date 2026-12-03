@@ -1,0 +1,265 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de9412": {
+    "summary": "Chapter 8 refutes the ten reasons the English Catholic translators of Rheims gave, in the preface to their NT (1582), for translating from the Vulgate rather than the Greek: its antiquity, its identity with Jerome's correction and with the version Augustine praised, its constant use, Trent's definition, its gravity, its close fit with the Greek, Beza's praise, the disagreement of other versions, and its superiority even to the Greek. Whitaker's recurring answer is that each alleged virtue belongs more to the Greek original, from which the Latin derives and by which Jerome corrected it, and that Trent has no authority and gave no reason.",
+    "claims": [
+      "Every reason the Rheims translators give for the Vulgate tells more strongly for the Greek original.",
+      "Jerome corrected the Latin from the Greek, whereas the Rheims translators would correct the Greek from the Latin.",
+      "Trent has no authority and offered no adequate reason for its decree."
+    ],
+    "concepts": [
+      "Rhemenses",
+      "Vulgata",
+      "editio Graeca",
+      "editio authentica",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de9412-d1e109",
+        "wWpoi1-de9412-d1e120",
+        "wWpoi1-de9412-d1e138",
+        "wWpoi1-de9412-d1e175",
+        "wWpoi1-de9412-d1e211",
+        "wWpoi1-de9412-d1e231",
+        "wWpoi1-de9412-d1e255",
+        "wWpoi1-de9412-d1e312",
+        "wWpoi1-de9412-d1e330",
+        "wWpoi1-de9412-d1e346",
+        "wWpoi1-de9412-d1e380",
+        "wWpoi1-de9412-d1e404"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e109": {
+    "summary": "Chapter title encoded as a paragraph: 'Chapter 8, answering the ten reasons of the Anglo-Rhemish translators by which [they try to prove] the authority of the vulgate version in the NT'. The end is garbled ('autho, Hatepobare').",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e120": {
+    "summary": "Introduces the opponents: English Catholic theologians at the Rheims seminary who translated the NT into English from the Latin Vulgate, not the Greek, and in their preface gave ten reasons for following the Latin rather than the Greek. Whitaker will state and refute them briefly.",
+    "claims": [],
+    "concepts": [
+      "Rhemenses",
+      "versio Anglica",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e138": {
+    "summary": "First reason: the Vulgate's antiquity, received 1300 years ago. Reply: it is necessarily younger than the Greek, from which it and all versions flow like streams from a fountain; if 1300 years commend the Latin, the Greek, received 1500 years ago and first of all, is commended much more.",
+    "claims": [
+      "The Greek NT is older than the Vulgate and the source of all versions.",
+      "The argument from antiquity favours the Greek."
+    ],
+    "concepts": [
+      "antiquitas",
+      "editio Graeca",
+      "fons et rivuli"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e175": {
+    "summary": "Second reason: the Vulgate is (probably) the version Jerome corrected from the Greek at Damasus' order. Replies: they admit this is only probable, while the Greek is certainly the inspired, archetypal NT; and Jerome's correcting the Latin from the Greek shows the Greek's greater authority, whereas the Rheims translators would correct the Greek from the Latin.",
+    "claims": [
+      "That the Vulgate NT is Jerome's correction is only probable.",
+      "Jerome's correction of the Latin from the Greek proves the Greek's superior authority."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "editio Graeca",
+      "emendatio",
+      "archetypus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e138"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e211": {
+    "summary": "Third reason: it is therefore the version Augustine praised to Jerome. Replies: it depends on the same uncertain supposition; Augustine's praise does not make a version authentic, for he praised the Itala and others too but preferred the Greek and wanted all corrected from it; he praised it as more faithful than other translations, not as authentic.",
+    "claims": [
+      "Augustine praised the version as faithful, not as authentic, and preferred the Greek."
+    ],
+    "concepts": [
+      "Augustinus",
+      "editio authentica",
+      "editio Graeca"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e175"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e231": {
+    "summary": "Fourth reason: constant use in offices, sermons, commentaries and Latin Fathers. Replies: for two centuries after Jerome it had no special prerogative; use by Latin writers does not make it authentic and better than the Greek; and by the same reasoning the Greek, used by the Greek churches since the apostles, is far more authentic.",
+    "claims": [
+      "Ecclesiastical use does not confer authenticity.",
+      "The Greek churches' continuous use of the Greek NT argues more strongly for it."
+    ],
+    "concepts": [
+      "usus Ecclesiae",
+      "editio authentica",
+      "editio Graeca"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e255": {
+    "summary": "Fifth reason: Trent defined this alone among Latin translations authentic. Replies: Trent has no authority for Protestants; it had no right to define this; it gave no reason except long use, unworthy of theologians. And did Trent prefer the Vulgate only among Latin translations, or declare it simply authentic? If the former, the Rheims translators had no reason not to translate from the Greek. The Papists speak as if not denying the Greek authentic, yet in fact hold only the Vulgate authentic, and the Jesuits maintain that where Latin and originals disagree, the Latin is to be followed; this is now the received papal opinion.",
+    "claims": [
+      "The Council of Trent has no authority for Protestants and no right to define an authentic translation.",
+      "Trent's only reason, long use, is inadequate.",
+      "Trent's decree, read strictly, prefers the Vulgate only among Latin versions, which would not justify translating from it rather than the Greek.",
+      "The papal party in fact holds the Vulgate above the Hebrew and Greek."
+    ],
+    "concepts": [
+      "Concilium Tridentinum",
+      "editio authentica",
+      "authoritas Concilii",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e231",
+        "wWpoi1-de9412-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e312": {
+    "summary": "Sixth reason: it is the gravest, most sincere and majestic, and least partisan. Replies: these virtues belong more to the Greek, the work of apostles, evangelists and the Holy Spirit, than to a Latin whose dignity goes back only to Jerome; and in many places the Latin is rotten and false, hence lacking gravity, majesty and sincerity.",
+    "claims": [
+      "The Greek, written by apostles under the Holy Spirit, surpasses the Latin in every virtue.",
+      "The Vulgate is false in many places."
+    ],
+    "concepts": [
+      "editio Graeca",
+      "Vulgata",
+      "inspiratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e255"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e330": {
+    "summary": "Seventh reason: it matches the Greek so closely in phrase and word that heretics mock it as rude. Replies: rudeness is little praise; if it is praised for agreeing with the Greek, the Greek itself deserves more praise; and in fact it differs from the Greek in many places.",
+    "claims": [
+      "Praise for conformity to the Greek implies the Greek's greater authority.",
+      "The Vulgate differs from the Greek in many places."
+    ],
+    "concepts": [
+      "editio Graeca",
+      "Vulgata",
+      "fidelitas translationis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e312"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e346": {
+    "summary": "Eighth reason: the adversaries themselves, notably Beza, prefer it to all others and say the old translator worked religiously. Reply: Beza preferred it in some renderings, but never put it above the Greek, made it authentic or thought it errorless; in that very place he faults the translator, and he would not have made a new translation had he thought it perfect.",
+    "claims": [
+      "Beza's partial praise does not make the Vulgate authentic or superior to the Greek."
+    ],
+    "concepts": [
+      "Beza",
+      "Vulgata",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e330"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e380": {
+    "summary": "Ninth reason: the other versions disagree greatly among themselves. Replies: even if the Vulgate were best among translations, it would not follow that it is authentic or that the NT should be translated from it; Protestant versions differ less from each other than the Vulgate does from the Greek; their differences are few and harmless, since Protestants stand not on translations but appeal to the sources alone as truly authentic.",
+    "claims": [
+      "Being the best translation would not make the Vulgate authentic.",
+      "Protestants appeal to the original sources alone as authentic, not to their translations."
+    ],
+    "concepts": [
+      "versiones",
+      "fontes",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e346"
+      ]
+    }
+  },
+  "wWpoi1-de9412-d1e404": {
+    "summary": "Tenth reason: the Vulgate is better than other Latin translations and even than the Greek where they differ. Reply: this shows how little they credit the Greek; its falsity will be shown later, as many have already shown.",
+    "claims": [
+      "The claim that the Vulgate is better than the Greek where they differ is false."
+    ],
+    "concepts": [
+      "Vulgata",
+      "editio Graeca"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9412-d1e380"
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e14187": {
+    "summary": "Chapter 14 refutes Bellarmine's arguments against vernacular versions of Scripture. (1) From Ezra to Christ the Jews heard the Hebrew Scriptures though Hebrew was no longer their vernacular (Neh 8, Aramaic words in the NT, John 7:49): Whitaker shows the people understood the reading and that their language, though mixed, remained Hebrew enough, as Scots understand English Bibles. (2) The apostles wrote only in Hebrew or Greek: they wrote once in the most common tongue, from which translations could be made, and translations soon followed. (3) The universal church used only Hebrew, Greek and Latin: what was done is not the rule of what should be done, and the claim is false (Jerome's Dalmatian, Ulfilas' Gothic, Syriac psalms, Anglo-Saxon versions, Bede), while Africa, Spain and Gaul heard Latin they understood. (4) One common language preserves unity: Latin is now nobody's mother tongue, and the early church kept unity with several languages. (5) The people would not understand anyway: what is necessary to salvation is plain, and knowing the words is the first step to the sense. (6) Danger of heresy and scandal: Scripture is written for our learning; abuse does not take away use; ignorance of Scripture breeds more heresy than reading it. (7) Languages change: absurd. (8) Basil's rebuke of the cook and Jerome's complaint to Paulinus condemn arrogance, not reading. Harding's arguments have been answered by Jewel.",
+    "claims": [
+      "Scripture was always read publicly in a language the people understood, before the 'tyranny of Antichrist'.",
+      "The apostles wrote in the most widely understood language, against the papal practice.",
+      "What the church has done is not thereby what it should have done.",
+      "Vernacular versions existed in antiquity.",
+      "All that is necessary to salvation is plainly taught in Scripture.",
+      "The abuse of Scripture by some is no reason to withhold it from all."
+    ],
+    "concepts": [
+      "versiones vernaculae",
+      "lectio Scripturae",
+      "perspicuitas Scripturae",
+      "laici",
+      "consuetudo Ecclesiae",
+      "haeresis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e14187-d1e109",
+        "wWpoi1-e14187-d1e118",
+        "wWpoi1-e14187-d1e151",
+        "wWpoi1-e14187-d1e242",
+        "wWpoi1-e14187-d1e547",
+        "wWpoi1-e14187-d1e604",
+        "wWpoi1-e14187-d1e832",
+        "wWpoi1-e14187-d1e1030",
+        "wWpoi1-e14187-d1e1115",
+        "wWpoi1-e14187-d1e1189",
+        "wWpoi1-e14187-d1e1379",
+        "wWpoi1-e14187-d1e1416",
+        "wWpoi1-e14187-d1e1486",
+        "wWpoi1-e14187-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, mostly garbled ('CAPUTII CAPUTTTTTTTTTTI Scripturae versiques oppuguart'): evidently on the arguments by which the Papists attack vernacular versions of Scripture.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e118": {
+    "summary": "States Bellarmine's first argument against the necessity of vernacular versions: from Ezra to Christ Hebrew ceased to be the people's vernacular (they learned Chaldee in Babylon), yet Scripture was read in Hebrew; the first proof is Neh 8, where Ezra and the Levites read and interpreted the law because the people did not understand. The reference is garbled ('Nehemiae 82').",
+    "claims": [
+      "Bellarmine argues that the Jews heard Scripture in a language they did not speak."
+    ],
+    "concepts": [
+      "versiones vernaculae",
+      "lingua Hebraica",
+      "Esdras"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e151": {
+    "summary": "Answers the argument from Neh 8: the text shows the people understood (Ezra read to all 'able to understand', they listened attentively, he read from morning to noon for seven days, distinctly); the Levites did not translate but expounded the sense, which is why the people rejoiced. Ezra's skill lay in explaining the law, not in reading words unknown to the people.",
+    "claims": [
+      "The people in Neh 8 understood the Hebrew read to them.",
+      "The Levites expounded the sense; they did not translate."
+    ],
+    "concepts": [
+      "expositio Scripturae",
+      "lingua Hebraica",
+      "intelligentia populi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e242": {
+    "summary": "Answers Bellarmine's second proof (Aramaic words in the NT; John 7:49 'the crowd that knows not the law'). Whitaker grants that the language was mixed with Chaldee but denies the people forgot Hebrew: Neh 13, the post-exilic prophets wrote in Hebrew, Christ bade the laity search the Scriptures (John 5:39), the Bereans did, Christ read Isaiah in the synagogue, Moses was read every Sabbath, Paul spoke 'in Hebrew'. As Scots read English Bibles and Greek dialects understood each other, the Jews understood Hebrew Scripture. John 7:49 refers to knowledge of the law's sense; the bystanders at the cross who thought Christ called Elijah were soldiers or mockers. Then, without a break, Bellarmine's second argument: the apostles founded churches everywhere but wrote only in Hebrew or Greek (Sander). Replies: the church could lack versions for a time, as it lacked the NT; writing once was enough, in the most common language, Greek, understood in the East, Egypt, Cyprus, Jerusalem, Gaul (Irenaeus) and Rome (Romans, Polycarp at Rome); and translations, Latin and African, soon followed.",
+    "claims": [
+      "The Jews after the exile still understood Hebrew Scripture.",
+      "Christ commanded even the laity to search the Scriptures.",
+      "The apostles wrote in Greek because it was the most widely understood language.",
+      "Translations into other languages followed soon after the apostles."
+    ],
+    "concepts": [
+      "lingua Hebraica",
+      "lingua Graeca",
+      "lectio Scripturae",
+      "laici",
+      "versiones vernaculae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e151"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e547": {
+    "summary": "Bellarmine objects that Peter and James wrote to Jews, and John to the Parthians (Augustine), in Greek, not their mother tongue. Replies: apostles never wrote what their readers could not understand; diaspora Jews knew Greek, and the letters were meant for others too; John's letter to the Parthians is doubtful, and Parthians knew some Greek (Plutarch on Crassus). The apostles chose one widely known language so all could understand, against papal practice, and versions could easily be derived from it.",
+    "claims": [
+      "The apostles intended to be understood by their readers.",
+      "Writing in the common language of the time contradicts the papal practice of a learned language."
+    ],
+    "concepts": [
+      "lingua Graeca",
+      "intentio apostolorum",
+      "versiones vernaculae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e242"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e604": {
+    "summary": "Third argument: what the universal church observes is right (Augustine, Leo); the church has always used only Hebrew, Greek and Latin in public reading. Replies: traditions will be treated elsewhere; the question is what should have been done, and the churches that read Scripture in an unknown tongue erred; the claim of universal custom is false. Augustine (De doctr. 2.11) says Latin readers need Hebrew and Greek to consult the sources, which tells against the Vulgate's authenticity. Ancient vernaculars are attested: Jerome's Dalmatian (Hosius, Castro, Erasmus), Armenian, Russian, Ethiopian, Slavonic (Harding, Eck), Ulfilas' Gothic (Socrates), Chrysostom's Armenian, Syriac psalms at Paula's funeral (against Stapleton's and Victorius' evasions), Athelstan's British version, Bede's John, Alfred's Psalms and Bede's five languages of Britain.",
+    "claims": [
+      "Ecclesiastical custom must be judged by what ought to be done.",
+      "The church erred in reading Scripture in an unknown tongue.",
+      "Vernacular versions existed in the ancient and early medieval church."
+    ],
+    "concepts": [
+      "consuetudo Ecclesiae",
+      "traditio",
+      "versiones vernaculae",
+      "Hieronymus",
+      "Ulfilas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e547"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e832": {
+    "summary": "Bellarmine cites particular churches, first Africa, where many spoke only Punic yet Scripture was read in Latin. Replies: perhaps there was a Punic version now lost, as early English versions are; in the cities Africans understood Latin, as Augustine's sermons, his abecedarian psalm, his preference for being understood over grammatical correctness ('ossum'), and his own upbringing show. Spain, Gaul, Germany, Italy: in recent ages the people were plunged in darkness under Antichrist, but in purer times Scripture was never read publicly except in an understood language; Latin was widespread in the West (Augustine, Plutarch, Strabo); Isidore requires all to understand the reading; the crowd at Martin's election understood the psalm.",
+    "claims": [
+      "In the purer ages of the church Scripture was never read publicly in a language the people did not understand.",
+      "Latin was understood by the people in the Western cities of antiquity.",
+      "The church's later practice belongs to an age of darkness under Antichrist."
+    ],
+    "concepts": [
+      "ecclesia Africana",
+      "lingua Latina",
+      "intelligentia populi",
+      "Antichristus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e604"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1030": {
+    "summary": "Fourth argument: public reading needs the most common language to preserve unity and make councils possible, and none is more common than Latin. Replies: Latin is now one of the least common languages, known only by schooling; by Bellarmine's own reasoning (Greek first, then Latin, as each was most common) Scripture should now be in Italian, French, German, Polish and the like; and the early church kept unity and held councils (Nicaea) with Scripture read in Hebrew, Greek and Latin. The Epitome dropped the argument.",
+    "claims": [
+      "Latin is no longer any nation's mother tongue.",
+      "Unity of the church does not depend on one liturgical language.",
+      "The principle that Scripture should be in the most common language now favours the vernaculars."
+    ],
+    "concepts": [
+      "unitas Ecclesiae",
+      "lingua Latina",
+      "concilia generalia",
+      "versiones vernaculae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e832"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1115": {
+    "summary": "Fifth argument: there is no reason to translate, since the people would not understand the prophets and psalms even in their tongue. Replies: understanding requires study, meditation and prayer, but then the learned could not read either; much can be understood, and all things necessary to salvation are plainly delivered; poor understanding is due to negligence. Knowing the words is the first step to the sense, as with the eunuch (Acts 8); the Papists deny the people even the words.",
+    "claims": [
+      "All things necessary to salvation are plainly delivered in Scripture.",
+      "Understanding the words is the first step toward understanding the sense.",
+      "Difficulty of Scripture is no reason to forbid its reading."
+    ],
+    "concepts": [
+      "perspicuitas Scripturae",
+      "necessaria ad salutem",
+      "lectio Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1030"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1189": {
+    "summary": "Sixth argument: reading is dangerous; all heresies arise from misunderstood Scripture (Hilary); stories of David's adultery, Tamar or the Song of Songs would corrupt or scandalise; an Englishwoman called Sir 25 the devil's word; the Rheims annotators and Cologne censors add more. Replies: this impugns God's wisdom, who had these things written in the people's language; such histories teach that sin is punished, that the penitent may hope, and that the saints were saved by Christ's merits; Scripture is written for our learning (Rom 15:4; Ps 119:9; Ps 12:6); those who keep Scripture from youth let them read Ovid and Plautus. Heresies arise from misunderstood Scripture but are refuted by Scripture rightly understood; more perish from ignorance than from heresy. Abuse does not take away use, or we should give up food and clothing. 'Serto' in the text is for 'Sexto'.",
+    "claims": [
+      "Scripture is written for the instruction and consolation of all.",
+      "The sins of the saints are recorded for our profit, not our corruption.",
+      "Heresies are refuted by Scripture rightly understood.",
+      "More souls perish through ignorance of Scripture than through heresy.",
+      "Abuse of a thing does not abolish its right use."
+    ],
+    "concepts": [
+      "haeresis",
+      "lectio Scripturae",
+      "abusus et usus",
+      "sancti",
+      "utilitas Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1115"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1379": {
+    "summary": "Seventh argument: languages change, so new versions would be needed in every age, for which competent translators would be lacking, and frequent change is absurd. Replies: the primary languages do not change so; the church never lacks fit translators; outdated versions can be revised without harm. Whitaker mentions it only so as not to hide any argument.",
+    "claims": [
+      "Revising vernacular versions as languages change is harmless."
+    ],
+    "concepts": [
+      "mutatio linguarum",
+      "versiones vernaculae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1189"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1416": {
+    "summary": "Eighth argument, from the Fathers: Basil told the emperor's cook Demosthenes, who argued doctrine ignorantly, to mind his sauces (Theodoret). Reply: Basil rebuked the arrogance of an ignorant man who presumed to dispute with the teacher of the world, not his reading; all should read with judgement and modesty.",
+    "claims": [
+      "Basil rebuked presumption, not the reading of Scripture by laymen."
+    ],
+    "concepts": [
+      "modestia",
+      "lectio Scripturae",
+      "Basilius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1379"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1486": {
+    "summary": "Jerome's complaint to Paulinus that every chattering old woman and sophist claims the art of Scripture and teaches before learning. Reply: the complaint is just, but Jerome blames those who, having tasted Scripture, think they know all and teach others, not those who read; he wants all to read with modesty and reverence.",
+    "claims": [
+      "Jerome condemns arrogant teaching, not humble reading of Scripture."
+    ],
+    "concepts": [
+      "modestia",
+      "lectio Scripturae",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1416"
+      ]
+    }
+  },
+  "wWpoi1-e14187-d1e1538": {
+    "summary": "Concludes: the Jesuit's arguments are answered. Harding argued vernacular versions unnecessary, unfitting, useless, unsafe and heretical, but his arguments are the same and Jewel refuted them at length.",
+    "claims": [],
+    "concepts": [
+      "versiones vernaculae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e14187-d1e1486"
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:50:22Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de5347": {
+    "summary": "Chapter beginning the examination of the six whole apocryphal books, starting with Tobit. Whitaker notes that Papists bring no special argument for Tobit: patristic citation and Ambrose's calling it 'divine' show only that it was read in church and bound with Scripture, not that it is equal to the canonical books. He exploits Bellarmine's concession that Jerome rejected these books because no general council had yet defined the canon: then the earlier Fathers who called them canonical followed opinion, not judgment, or defining the canon does not belong to a council. Against Tobit he cites Jerome's statement that the Church does not receive it among the canonical Scriptures, Jerome's report that the Hebrews cut it from the catalogue and that he translated it secondhand from Chaldee, its uncertain original language and corrupt textual tradition, and the book's own character.",
+    "claims": [
+      "Tobit is not canonical.",
+      "Calling a book 'divine' because it is read in church does not make it canonical.",
+      "If no general council had defined the canon, the Fathers who called these books canonical spoke from opinion rather than authoritative judgment.",
+      "Jerome testifies that the Church did not receive Tobit among the canonical Scriptures.",
+      "Tobit's uncertain original language and corrupt text tell against its canonicity."
+    ],
+    "concepts": [
+      "Tobit",
+      "particular examination of books",
+      "church reading",
+      "definition of the canon",
+      "general council",
+      "Jerome",
+      "Chaldee original",
+      "textual corruption"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de5347-d1e109",
+        "wWpoi1-de5347-d1e116",
+        "wWpoi1-de5347-d1e181"
+      ]
+    }
+  },
+  "wWpoi1-de5347-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPUTI CAPTII').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5347-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de5347-d1e116": {
+    "summary": "Transition from the fragments attached to canonical books to the six whole apocryphal books, beginning with Tobit. Papists bring no special argument: patristic citation has already been answered, and Ambrose's calling the book 'divine' means only that it is not to be despised, since it was read in church and bound in one volume with the canonical books, so that it acquired the name of Scripture. Whitaker then points to an inconsistency (antilogia) in the opponents: Bellarmine admits that Jerome rejected these books and excuses him because no general council had yet defined the canon, a definition he says belongs to a general council; yet Papists cite Irenaeus, Cyprian, Hilary and Ambrose as calling them canonical. If the matter was not yet defined, those Fathers followed opinion rather than judgment, or else defining the canon does not belong to a general council.",
+    "claims": [
+      "The Papists have no peculiar argument for Tobit.",
+      "Ambrose's calling Tobit 'divine' does not make it equal to the canonical books.",
+      "Bellarmine's excuse for Jerome undermines the appeal to earlier Fathers who called these books canonical.",
+      "Either defining the canon does not belong to a general council, or the earlier Fathers only followed opinion in calling these books canonical."
+    ],
+    "concepts": [
+      "Tobit",
+      "Ambrose",
+      "Bellarmine",
+      "inconsistency of the adversary",
+      "general council",
+      "definition of the canon",
+      "patristic citation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5088-d1e116",
+        "wWpoi1-de3230-d1e582"
+      ]
+    }
+  },
+  "wWpoi1-de5347-d1e181": {
+    "summary": "Arguments against Tobit's authority. Jerome says the Church does not receive Tobit among the canonical Scriptures, so the Catholic Church of his time judged it non-canonical. In his prologue to Tobit he complains of being pressed to translate a book the Hebrews excluded from the catalogue of divine Scriptures and which existed only in Chaldee, a language he did not know, so that he rendered into Latin what an interpreter dictated in Hebrew. The book survives only in Greek and Latin, its original language is uncertain, Jerome attached no weight to the Chaldee copy he saw, and the extant copies are varied and corrupt. Finally, the book's character itself shows it is not canonical.",
+    "claims": [
+      "Jerome testifies that the Church did not receive Tobit as canonical.",
+      "The Hebrews excluded Tobit from the catalogue of divine Scriptures.",
+      "Jerome's Latin Tobit was translated at second hand from Chaldee.",
+      "Tobit's uncertain original language and corrupt copies argue against its canonicity.",
+      "The character of the book itself shows it is not canonical."
+    ],
+    "concepts": [
+      "Tobit",
+      "Jerome",
+      "Hebrew canon",
+      "Chaldee original",
+      "textual corruption",
+      "internal criteria of canonicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5347-d1e116",
+        "wWpoi1-de3230-d1e582"
+      ]
+    }
+  }
+}

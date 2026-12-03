@@ -1,0 +1,96 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e30606": {
+    "summary": "Reply to Bellarmine's fourth argument, from reason, and to his three reasons against Scripture as its own interpreter. Bellarmine argues that God, foreseeing controversies, must have left a judge; Whitaker agrees and names the Holy Spirit speaking in Scripture, grants that the judge is neither a private revealing spirit nor a secular prince, and rejects the Pope as ecclesiastical prince. Against Bellarmine's reasons he answers: Scripture has one sense and speaks openly like a law or a friend's letter, God himself speaking in it; a human judge must interpret the law from the law, and the Pope's judge must follow Scripture as rule and so submits to it; and Scripture compels the mind inwardly by the Spirit, while the Pope's outward coercion cannot produce belief. Most Roman arguments miss the mark because they attack a private spirit Protestants do not make judge.",
+    "claims": [
+      "God left his Church a judge: the Holy Spirit speaking in Scripture.",
+      "The judge of controversies is neither a private spirit, nor a secular prince, nor the Pope.",
+      "Scripture, though without voice, speaks plainly as God's word, like a law or a letter.",
+      "Any judge must interpret Scripture by the rule of Scripture and so submits his judgement to it.",
+      "Only the Spirit can compel belief; external coercion cannot."
+    ],
+    "concepts": [
+      "judge of controversies",
+      "Scripture as its own interpreter",
+      "law and judge",
+      "rule of faith",
+      "coercion",
+      "inner persuasion of the Spirit"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e30606-d1e109",
+        "wWpoi1-e30606-d1e116",
+        "wWpoi1-e30606-d1e155"
+      ]
+    }
+  },
+  "wWpoi1-e30606-d1e109": {
+    "summary": "Rubric paragraph for chapter 7: 'De quarto Iesuitae argumento' (chapter numeral garbled). Announces the reply to Bellarmine's fourth argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e30606-d1e116": {
+    "summary": "Bellarmine's fourth argument, from reason: God knew there would be controversies of faith, and since he always provides for his Church in necessary things, he must have left a judge. Whitaker grants that God left a judge, but the question is who; Protestants say the Holy Spirit speaking in Scripture. Bellarmine makes three assertions; to the first, that the judge is not a private revealing spirit, Whitaker agrees, since such authority is hidden and private while the judge must have public, open, known authority. The second, that the judge is not a secular prince, is stated, and its answer opens the next paragraph.",
+    "claims": [
+      "God has left a judge of controversies to his Church.",
+      "That judge is the Holy Spirit speaking in Scripture.",
+      "A private revealing spirit cannot be the public judge."
+    ],
+    "concepts": [
+      "judge of controversies",
+      "providence",
+      "private spirit",
+      "public authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30606-d1e109",
+        "wWpoi1-e30606-d1e155"
+      ]
+    }
+  },
+  "wWpoi1-e30606-d1e155": {
+    "summary": "Continuing (the opening 'Respondeo' answers the second assertion stated at the end of the previous paragraph): Protestants also deny that a secular prince is judge, though the Papists falsely impute this to them. To Bellarmine's conclusion that the judge must be an ecclesiastical prince, the Pope, Whitaker notes that all the Romanist talk of Fathers and councils thus ends in the Pope, whom Christ never instituted, and that Scripture set forth publicly interprets itself. He then answers Bellarmine's three reasons against Scripture as interpreter. (1) Scripture has many senses and does not speak: it has one sense, plainly gathered, and speaks as a law does, God speaking in it, as a friend's letter conveys his mind and the heavens declare God's glory. (2) In a well-ordered commonwealth law and judge are distinct: a judge must interpret the law from the law; ministers expound God's will from Scripture; and any rule the papal judge follows is either private and uncertain or public, that is Scripture, to which he thereby submits. (3) A judge needs coercive power: Scripture compels the mind inwardly, external coercion would end all controversies, and the Pope can terrify and kill but not make anyone believe; only the Spirit persuades. Most Roman arguments attack a private spirit Protestants do not make judge.",
+    "claims": [
+      "A secular prince is not the judge of controversies.",
+      "The Pope was not instituted by Christ as judge.",
+      "Scripture has one sense and speaks plainly as God's voice.",
+      "A judge must interpret the law from the law; any interpreter of Scripture submits to it as rule.",
+      "Scripture compels inwardly by the Spirit; the Pope's coercion cannot produce faith."
+    ],
+    "concepts": [
+      "judge of controversies",
+      "law and judge",
+      "rule of faith",
+      "coercion",
+      "clarity of Scripture",
+      "inner persuasion of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30606-d1e116",
+        "wWpoi1-e27629-d1e118"
+      ]
+    }
+  }
+}

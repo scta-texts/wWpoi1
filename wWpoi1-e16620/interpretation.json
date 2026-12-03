@@ -1,0 +1,87 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e16620": {
+    "summary": "Chapter 16 states the question of the second member of the second part: should public prayers and services be held in Latin only, or in each people's vernacular? Whitaker reports Trent (Sess. 22, c. 8 and canon 9: Mass not to be celebrated in the vernacular, with exposition allowed) and Hosius, and states the Protestant view that all ancient churches held readings and prayers in an understood language, as they always should. The arguments for vernacular Scripture apply equally here. The chapter's text is split across three paragraphs.",
+    "claims": [
+      "Public prayers and services should be held in the language the people understand.",
+      "The ancient churches always worshipped in an understood language.",
+      "The reasons for vernacular Scripture apply equally to vernacular worship."
+    ],
+    "concepts": [
+      "sacra vernacula",
+      "liturgia",
+      "Missa",
+      "status quaestionis",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e16620-d1e109",
+        "wWpoi1-e16620-d1e116",
+        "wWpoi1-e16620-d1e123"
+      ]
+    }
+  },
+  "wWpoi1-e16620-d1e109": {
+    "summary": "Chapter title encoded as a paragraph: 'Chapter 16. State of the question, on public prayers and services to be performed in the vernacular'; the last words of the title ('vernacula peragendis') are carried into the next paragraph.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16620-Hd1e106",
+        "wWpoi1-e16620-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e16620-d1e116": {
+    "summary": "A fragment: the end of the chapter title ('vernacula peragendis') followed by the first words of the chapter ('We have come at last to the second member of the second part'), whose sentence continues in the next paragraph. The drop initial is misread ('OErvenimus' for 'Pervenimus').",
+    "claims": [],
+    "concepts": [
+      "transitio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16620-d1e109",
+        "wWpoi1-e16620-d1e123"
+      ]
+    }
+  },
+  "wWpoi1-e16620-d1e123": {
+    "summary": "Continues the opening sentence: the second member concerns public prayers and offices in the common language. The Papists use Latin everywhere, confirmed by Trent (Sess. 22, c. 8: not expedient that Mass, meaning the whole liturgy, be celebrated in the vernacular, though pastors may expound parts; canon 9 anathematises those who say it must be in the vernacular only); Hosius claims Latin was always used in the West and Greek in the East. The Reformed hold that in all ancient churches public readings and prayers were in an understood language, and rightly abolished Latin services. Question: should public prayers be only in Latin, or in each people's vernacular? Since the reasoning is the same as for vernacular Scripture, the same arguments apply; Bellarmine treated both together, Whitaker separately.",
+    "claims": [
+      "Trent forbade vernacular celebration of the Mass.",
+      "The ancient churches held readings and prayers in the people's language.",
+      "The Reformed churches rightly abolished Latin services.",
+      "The same arguments that prove vernacular Scripture prove vernacular worship."
+    ],
+    "concepts": [
+      "sacra vernacula",
+      "Missa",
+      "Concilium Tridentinum",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16620-d1e116"
+      ]
+    }
+  }
+}

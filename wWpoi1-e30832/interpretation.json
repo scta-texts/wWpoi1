@@ -1,0 +1,415 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e30832": {
+    "summary": "Whitaker's positive case that the supreme authority to interpret Scripture belongs not to the Church but to Scripture itself and the Holy Spirit, speaking openly in Scripture and confirming it inwardly. He offers sixteen arguments: from Question 3 (Scripture is known only by Scripture and the Spirit, and the sense of Scripture is Scripture); from faith (only what generates faith interprets, and only Scripture with the Spirit generates faith); from the marks of a supreme judge (certainty, no appeal, impartiality), none of which Fathers, councils or Pope possess; from the Spirit as author and interpreter, present in every godly person (1 Corinthians 2, 1 John 2 with Augustine on the inner teacher, Isaiah 54, Jeremiah 31); from patristic disagreement and the late date of patristic consent; from Scripture's greater authority (Galatians 1:8); from the Bereans and 'test all things'; from the resolution of faith; from the legislator as interpreter; from the absurd consequences of Church or papal supremacy; from the insufficiency of any human judge; from Scripture's clarity and perfection; from each believer's need to rest on a divinely given judgement; and finally from Irenaeus, Hilary, Augustine, Basil, Optatus, Ambrose, Theophylact, Lyra and Cajetan (defended by Andrada). This concludes the first part of the question.",
+    "claims": [
+      "Supreme authority to interpret belongs to Scripture and the Holy Spirit, not to the Church or the Pope.",
+      "Only Scripture with the Spirit can generate faith, so only it can be the supreme interpreter.",
+      "No visible Church, council or Pope has certainty, finality and impartiality.",
+      "Every godly person who interprets rightly has the Spirit by which Scripture is understood.",
+      "Patristic consent cannot be the rule, since the Fathers disagree and their consent did not always exist.",
+      "Scripture is its own faithful interpreter."
+    ],
+    "concepts": [
+      "Scripture as its own interpreter",
+      "Holy Spirit as interpreter",
+      "judge of controversies",
+      "faith",
+      "resolution of faith",
+      "inner teacher",
+      "consent of the Fathers",
+      "clarity of Scripture",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e30832-d1e109",
+        "wWpoi1-e30832-d1e120",
+        "wWpoi1-e30832-d1e146",
+        "wWpoi1-e30832-d1e198",
+        "wWpoi1-e30832-d1e407",
+        "wWpoi1-e30832-d1e624",
+        "wWpoi1-e30832-d1e748",
+        "wWpoi1-e30832-d1e774",
+        "wWpoi1-e30832-d1e833",
+        "wWpoi1-e30832-d1e937",
+        "wWpoi1-e30832-d1e960",
+        "wWpoi1-e30832-d1e984",
+        "wWpoi1-e30832-d1e1023",
+        "wWpoi1-e30832-d1e1041",
+        "wWpoi1-e30832-d1e1065",
+        "wWpoi1-e30832-d1e1076",
+        "wWpoi1-e30832-d1e1110"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e109": {
+    "summary": "Rubric paragraph for chapter 8, partly garbled; it states the thesis that the authority of interpreting Scripture belongs not to the Church but to the Scriptures themselves and the Holy Spirit.",
+    "claims": [],
+    "concepts": [
+      "Scripture as its own interpreter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e30832-d1e120": {
+    "summary": "Statement of Whitaker's thesis and first argument. The supreme judgement and authority of interpreting belongs not to the Church but to Scripture and the Holy Spirit, speaking openly in Scripture and confirming it secretly in our hearts. First argument, depending on the conclusion of Question 3: if Scripture can be known with certainty only through Scripture and the Spirit, its sense must be sought only from Scripture and the Spirit speaking in it, for the sense of Scripture is Scripture itself; so all the arguments of Question 3 apply here.",
+    "claims": [
+      "Supreme authority to interpret belongs to Scripture and the Holy Spirit, not to the Church.",
+      "As Scripture is known only by Scripture and the Spirit, so is its sense.",
+      "The sense of Scripture is Scripture itself."
+    ],
+    "concepts": [
+      "Scripture as its own interpreter",
+      "Holy Spirit",
+      "authority of Scripture",
+      "inner testimony of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e146": {
+    "summary": "Second argument: what alone can generate faith alone has supreme authority to interpret Scripture and decide controversies of faith; Scripture and the Spirit alone can generate faith. The major is clear, since faith comes by hearing (Romans 10:17), that is from the rightly perceived sense of Scripture, which is to be sought from Scripture and the Spirit. The minor: only the Spirit infuses saving faith (the scholastics' 'infused faith'), whereas the faith had from the Church is acquired and, as the Papists admit, insufficient for full assurance; the gospel is God's power to salvation (Romans 1:16), preached without rhetoric so faith would be its effect. Faith is therefore the gift of the Church only improperly and ministerially, but properly the gift of the Spirit speaking through Scripture.",
+    "claims": [
+      "Only what can generate faith has supreme authority to interpret Scripture.",
+      "Only the Holy Spirit through Scripture produces saving, infused faith.",
+      "Faith received from the Church is acquired and insufficient for certainty.",
+      "The Church causes faith only improperly and ministerially."
+    ],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "faith from hearing",
+      "plerophoria",
+      "ministerial causality",
+      "efficacy of the gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e198": {
+    "summary": "Third argument: a supreme judge and legitimate interpreter must give certainty that his sentence is true, admit no appeal, and be free from partisanship; the Church and the Pope have none of these, Scripture and the Spirit speaking in it have all. Certainty fails for the Fathers (their consent cannot be verified, many writings are lost), councils (their legitimacy is uncertain and they dealt with single heresies, like Nicaea and Constantinople), and the Pope (his authority rests on Luke 22, whose sense is itself disputed, and he cannot judge his own cause; Romanists admit he can be a heretic); all men are liars, so to rest faith on their word puts them level with God. As to appeal, the Romanists appeal from Fathers to councils to Pope, so Protestants may appeal from the Pope to God speaking in Scripture. The objection that the Spirit does not speak is false and impious: God speaks in Scripture as from the cloud, and Scripture is constantly said to speak (John 5:39, Matthew 22:29, 2 Peter 1:19, Romans 3:19, Hebrews 12:5, John 7 and 19, Romans 4:3), so its voice needs no papal interpreter.",
+    "claims": [
+      "A supreme judge must give certainty, admit no appeal, and be impartial.",
+      "Neither Fathers, councils nor Pope can give certainty that their interpretation is true.",
+      "The Pope cannot be judge in a dispute about his own authority.",
+      "Since all men are liars, faith cannot rest on human authority without making men equal to God.",
+      "One may appeal from the Pope to God speaking in Scripture.",
+      "Scripture speaks plainly, as Scripture itself repeatedly says."
+    ],
+    "concepts": [
+      "judge of controversies",
+      "certainty of faith",
+      "appeal",
+      "impartiality",
+      "voice of Scripture",
+      "papal infallibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e146",
+        "wWpoi1-e29242-d1e508"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e407": {
+    "summary": "Fourth argument: Scripture must be interpreted by the same Spirit by which it was written (2 Timothy 3:16, 2 Peter 1:21), so all who would interpret or understand it must consult the Spirit. The Papists agree the Spirit is required but place him in the Pope alone; Whitaker places him in every godly man who rightly interprets, citing Bernard ('you will never enter Paul's sense unless you drink Paul's spirit', drunk through devout reading and meditation) and Jerome on Galatians. 1 Corinthians 2:15 ('the spiritual man judges all') refers to all regenerate believers, not a few perfect prophets as Bellarmine says. 1 John 2:20, 27 ('you have an anointing… you need no one to teach you') is read with Augustine's tractate on 1 John: outward teaching only admonishes, the inner teacher has his chair in heaven; Whitaker mocks Augustine's ignorance of a teaching chair at Rome. Isaiah 54:13 / John 6:45 ('all taught by God') and Jeremiah 31:33-34 refer to the Spirit's saving teaching of all believers, against Bellarmine's evasions, and Luke 10:21 shows faith to be God's work, not man's.",
+    "claims": [
+      "Scripture must be understood by the Spirit who wrote it.",
+      "The Spirit needed for understanding Scripture dwells in every godly person, not in the Pope alone.",
+      "The 'spiritual man' of 1 Corinthians 2:15 is every regenerate believer.",
+      "Outward teaching only admonishes; Christ teaches inwardly by his Spirit.",
+      "All believers are taught by God through his Spirit."
+    ],
+    "concepts": [
+      "Holy Spirit as interpreter",
+      "inner teacher",
+      "anointing",
+      "regeneration",
+      "spiritual man",
+      "illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e624": {
+    "summary": "Fifth argument: the adversaries say Scripture must be interpreted according to the consenting expositions of the Fathers, but the Fathers disagree in most places. Examples: Romans 7 (unregenerate in Origen, Jerome, Athanasius, Ambrose; Paul himself regenerate in Augustine, preferred by Aquinas); 1 Timothy 3:2 (Jerome versus Augustine); Peter's dissimulation in Galatians 2; Romans 3:28 (justification by faith, of Gentiles or of all; works of the law as ceremonies or the whole law); Judas at the Eucharist; Colossians 2:21; and Fathers contradicting themselves (Augustine on war, per Erasmus). Even if they agreed, it would not follow: a rule must be one, certain and perpetual, but patristic consent was not always a rule, since for centuries no Fathers wrote; so it is no rule now.",
+    "claims": [
+      "The Fathers disagree in interpreting many passages of Scripture.",
+      "A rule of interpretation must be single, certain and perpetual.",
+      "Patristic consent did not exist in the first centuries, so it cannot be the rule of interpretation."
+    ],
+    "concepts": [
+      "consent of the Fathers",
+      "rule of interpretation",
+      "patristic disagreement",
+      "justification by faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e748": {
+    "summary": "Sixth argument: Scripture has greater authority in judging than the present Church, so it rather should be judge, since judgement goes with supreme authority. Galatians 1:8 (if we or an angel preach another gospel, let him be anathema) shows that even the apostolic Church could not interpret Scripture except according to Scripture; no present Church can have more authority.",
+    "claims": [
+      "Scripture has greater authority than the present Church.",
+      "Even the apostolic Church could interpret Scripture only according to Scripture."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "anathema"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e774": {
+    "summary": "Seventh argument, from the Bereans (Acts 17:11), praised for searching the Scriptures to test Paul's teaching: if an apostle's doctrine was examined by Scripture, so must the Church's be. Bellarmine replies that the Bereans did not yet know Paul to be an apostle, whereas we know the Church cannot err. Whitaker answers that persons are not in question but doctrine; two things follow: all doctrine is to be judged by Scripture, and the apostles preached nothing not confirmable from the prophetic Scriptures. We know the Pope errs most foully; a Church, that is a Pope, that could not err would be a god.",
+    "claims": [
+      "All doctrine, including the Church's, is to be judged by Scripture.",
+      "The apostles preached nothing that could not be confirmed from the prophetic Scriptures.",
+      "The Pope errs; an inerrant Church would be a god."
+    ],
+    "concepts": [
+      "examination of doctrine",
+      "Bereans",
+      "inerrancy of the Church",
+      "papal error"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e833": {
+    "summary": "Eighth argument, from 1 Thessalonians 5:21 ('test all things') and 1 John 4:1 ('test the spirits'): the Church's doctrine must be examined. Bellarmine restricts the precept to the learned, like doctors examining a book for a university; Whitaker answers that all who must approve a book must examine it, and that, while the impious cannot test doctrine, all the godly can and must, since the precept stands among the common duties of the faithful and John addresses all believers. Against Bellarmine's restriction to doubtful doctrine, Whitaker notes that only examination shows what is not doubtful; and the papal privilege of not erring must itself be examined, or faith is credited to the Pope rather than God. Christ's command to beware of false prophets (Matthew 7:15) means knowing them chiefly by their false interpretations, as Vincent of Lerins reads it.",
+    "claims": [
+      "All the godly must and can test doctrine.",
+      "Only examination can show which dogmas are certain.",
+      "The Pope's alleged privilege of inerrancy must itself be examined.",
+      "False prophets are known chiefly by false interpretations, not by their morals."
+    ],
+    "concepts": [
+      "examination of doctrine",
+      "testing of spirits",
+      "lay judgement of doctrine",
+      "papal infallibility",
+      "false prophets"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e774"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e937": {
+    "summary": "Ninth argument: if Fathers, councils and Pope had supreme authority to interpret, our faith would finally be resolved into their judgement, since faith rests on what gives the most certain sense of Scripture; but the Papists themselves deny that faith is ultimately resolved into the voice of the Church, as shown in Question 3; therefore they do not have that authority.",
+    "claims": [
+      "Whatever has supreme authority to give the sense of Scripture is that into which faith is finally resolved.",
+      "Faith is not finally resolved into the voice of the Church, as the Romanists concede."
+    ],
+    "concepts": [
+      "resolution of faith",
+      "authority of the Church",
+      "certainty of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e960": {
+    "summary": "Tenth argument: he who made a law alone has supreme authority to interpret it; God alone made the Scriptures; therefore God alone has supreme authority to interpret them. The major is evident by natural light. The apostles confirmed all their doctrine from the Old Testament, and Nehemiah 8:8 (in Tremellius's rendering) shows the law expounded 'by Scripture itself'. Scripture is its own faithful interpreter and the Spirit explains himself in it.",
+    "claims": [
+      "The legislator alone has supreme authority to interpret his law.",
+      "God alone is the author of Scripture, so he alone is its supreme interpreter.",
+      "Scripture is its own faithful interpreter."
+    ],
+    "concepts": [
+      "legislator as interpreter",
+      "divine authorship",
+      "Scripture as its own interpreter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e984": {
+    "summary": "Eleventh argument: if supreme judgement of Scripture belonged to the Church, the Church's authority would be greater than Scripture's, which the adversaries disclaim. Since the sense of Scripture is Scripture, whoever holds a sense only because the Church so taught gives the Church greater authority and places his salvation in its voice. In faith there is the 'what' and the 'why'; if we believe creation, the fall, the promised and coming Redeemer only because the Church or Pope says so, the foundation of Christian faith is human.",
+    "claims": [
+      "If the Church were supreme judge of Scripture, its authority would exceed Scripture's.",
+      "To hold a sense only because the Church teaches it places salvation in the Church's voice.",
+      "The reason for believing (the 'why' of faith) cannot be the authority of Church or Pope."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "formal object of faith",
+      "foundation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e1023": {
+    "summary": "Twelfth argument: if the Pope were supreme judge and interpreter, every papal definition would be as authentic as Scripture, of equal authority, to be placed in the canon and studied more than Scripture; all of which is absurd.",
+    "claims": [
+      "If the Pope were supreme interpreter, his definitions would equal Scripture in authority.",
+      "Papal definitions do not belong in the canon of Scripture."
+    ],
+    "concepts": [
+      "papal authority",
+      "canon of Scripture",
+      "reductio ad absurdum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e1041": {
+    "summary": "Thirteenth argument: no man is a sufficient judge of controversies or interpreter of Scripture, so neither is the Pope. No man may settle controversies by his own authority but by God's and Scripture's, as Nicaea condemned Arius and others Macedonius, Nestorius and Eutyches. A man who could define controversies by his own authority would have dominion over our faith, which Paul denies (2 Corinthians 1:24), and his word would become the matter of our faith.",
+    "claims": [
+      "No human being is a sufficient judge of controversies.",
+      "Controversies are settled by God's authority in Scripture, not by human authority.",
+      "No man has dominion over another's faith."
+    ],
+    "concepts": [
+      "judge of controversies",
+      "dominion over faith",
+      "conciliar condemnation of heresy",
+      "matter of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e1065": {
+    "summary": "Fourteenth argument: if Scripture did not interpret itself and judge controversies, it would be because it is obscure or imperfect; but it is clear in necessary things (shown earlier) and perfect for all things (to be shown later).",
+    "claims": [
+      "Scripture is clear in necessary things.",
+      "Scripture is sufficient for all things.",
+      "Therefore nothing prevents Scripture from interpreting itself."
+    ],
+    "concepts": [
+      "clarity of Scripture",
+      "perfection of Scripture",
+      "Scripture as its own interpreter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e1076": {
+    "summary": "Fifteenth argument: each must rest on his own faith and judgement, not on any man's nod, so the Pope is not the one judge of controversies. Each must be judge for himself, by a judgement not private but divinely inspired; no one can bestow the Spirit, whom God alone breathes into whom he will, and no man can make another certain in religion (John 6:44-45; John 3:33). Christ's testimony is needed before we believe anything rightly.",
+    "claims": [
+      "Each believer must rest on his own divinely inspired judgement, not on human authority.",
+      "Only God gives the Spirit that makes one certain in religion.",
+      "No human authority can produce certainty of faith."
+    ],
+    "concepts": [
+      "individual judgement",
+      "inspiration",
+      "certainty of faith",
+      "drawing of the Father"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  },
+  "wWpoi1-e30832-d1e1110": {
+    "summary": "Sixteenth and last argument, from human and patristic testimonies, closing the first part of the question. Irenaeus: the safe exposition of Scripture is according to Scripture. Hilary: the best reader takes the meaning from the words, not imposing it. Augustine: 'let Christ judge… and the apostle' (De nuptiis 2.33), 'let John sit as judge' (De gratia et libero arbitrio 18), Scripture expounded by Scripture (De doctrina christiana), the rule of faith from clearer passages (City of God 11.33; De Genesi ad litteram 1.21), and reading other authors only as far as they persuade by canonical Scripture or reason (Letter 19), from which Whitaker draws three points (no dependence on human authority in faith, human expositions received only as proved, and the need for personal persuasion). Basil: let the inspired Scripture arbitrate. Optatus: no fit judge on earth, Christian, pagan or Jew, so seek a judge from heaven, found in the Gospel; whence the Pope, partisan in the Donatist dispute, is far less fit now. Ambrose let the people judge against Auxentius; Theophylact calls the Spirit the doorkeeper of Scripture; Lyra (via Pelbartus) holds that Scripture cannot reasonably be expounded against the Catholic faith; Cajetan declared exposition not bound to the Fathers, and Andrada defended him (the Fathers over-allegorized, disagreed in exegesis, and the Spirit is the sole interpreter).",
+    "claims": [
+      "The Fathers teach that Scripture is to be expounded by Scripture.",
+      "Human expositions are to be received only as far as they are proved by Scripture or reason.",
+      "No partisan human judge, and least of all the Pope, can judge religious controversies.",
+      "The judge of controversies is from heaven and speaks in the Gospel.",
+      "Even Roman authors such as Cajetan and Andrada admit exposition is not bound to the Fathers."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "Scripture as its own interpreter",
+      "rule of faith",
+      "impartial judge",
+      "Holy Spirit as interpreter",
+      "consent of the Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e30832-d1e198"
+      ]
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e21707": {
+    "summary": "The ninth chapter answers Stapleton's seventh argument, five patristic testimonies that the canon is sealed by the Church's authority. Whitaker grants that the Church's reception is one good argument but denies it is the only one, and shows that each witness assumes or states other grounds. Theodoret's 'if nothing else, the long time' against the Arians implies other arguments for Hebrews, chiefly its doctrine; Tertullian's prescription concerns apostolic doctrine, not apostolic epistles, and makes agreement with the apostolic churches a test that the Spirit judges, besides presupposing a rule of faith distinct from the Church's external judgement; Irenaeus calls the Church's authority a short demonstration a posteriori, and refutes heretics by the Scriptures they accept; the First Council of Toledo's anathema is one Protestants can say Amen to; and Serapion rejected the Gospel of Peter for its false teachings, in words Stapleton suppressed. These are human arguments, weak in matters of faith.",
+    "claims": [
+      "The Church's constant reception is a good argument for the canon but not the only one.",
+      "Theodoret implies that Hebrews is commended by more than its antiquity, chiefly by its doctrine.",
+      "Tertullian's prescription concerns apostolic doctrine, not the canon of apostolic epistles.",
+      "The Church's authority is a short a posteriori demonstration of canonical doctrine, not the firmest proof.",
+      "Heretics can be refuted from the Scriptures they accept, so Scripture is proved by Scripture.",
+      "Serapion rejected the Gospel of Peter for its false doctrine, not merely by Church authority.",
+      "Arguments from human authority are weak in matters of faith."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "authority of the Church",
+      "prescription",
+      "apostolic churches",
+      "rule of faith",
+      "apocrypha",
+      "Gospel of Peter",
+      "human authority"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e21707-d1e109",
+        "wWpoi1-e21707-d1e116",
+        "wWpoi1-e21707-d1e190",
+        "wWpoi1-e21707-d1e288",
+        "wWpoi1-e21707-d1e315"
+      ]
+    }
+  },
+  "wWpoi1-e21707-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled ('CAPUTTTIII Defegiua guρι ζαιρρο'); only 'Caput IX' is recoverable.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21707-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e21707-d1e116": {
+    "summary": "Whitaker introduces Stapleton's seventh argument (book 9, ch. 10), which adds other Fathers to Augustine to prove the canon is sealed by the Church's authority. All they show, he says, is that books are received because the Church always received them and rejected because it always rejected them, which Protestants grant: the Church's authority is one good argument, but not the only one, nor does the whole case hang on it. He will treat the five testimonies briefly (Theodoret, Tertullian, Irenaeus, the First Council of Toledo, Serapion) so as not to seem to evade them. Theodoret, against the Arians who denied Hebrews, says they should respect, if nothing else, the long time the Church has read it. Whitaker grants the force of the argument from antiquity, but notes that 'if nothing else' implies other arguments, chiefly the epistle's doctrine, which the Church recognizes by the Spirit.",
+    "claims": [
+      "The Church's authority is one good argument for the canon, but the whole case does not depend on it.",
+      "Theodoret's appeal to the long use of Hebrews implies that other arguments confirm it.",
+      "The chief argument for Hebrews is its doctrine, recognized by the Church through the Spirit."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "authority of the Church",
+      "antiquity",
+      "Epistle to the Hebrews",
+      "Arians",
+      "doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21707-d1e190",
+        "wWpoi1-e21177-d1e141"
+      ]
+    }
+  },
+  "wWpoi1-e21707-d1e190": {
+    "summary": "Stapleton's second witness is Tertullian's prescription that what the apostles preached must be proved only through the churches they founded. Whitaker replies that Tertullian speaks of apostolic doctrine, not of apostolic epistles, as the preceding words about the apostles sent to preach show. He does not exclude other testimonies; otherwise he would have rejected the apostolic epistles and the Spirit's testimony. Stapleton himself, at the end of book 9, wants the canon sealed by the rule of faith, which is something other than the Church's external judgement. Tertullian's point, from the following words, is that doctrine agreeing with the apostolic mother churches is true and the rest false, which presupposes the Spirit as judge of apostolic doctrine and grants the Church nothing unless it holds that doctrine. To prove doctrine through the Church is one thing; to receive it only on the Church's authority is another: Protestants grant the first, especially of the apostolic churches, but not the second.",
+    "claims": [
+      "Tertullian's prescription concerns apostolic doctrine, not the canon of apostolic writings.",
+      "Tertullian does not exclude other testimonies, including the Spirit's.",
+      "Stapleton's own appeal to the rule of faith concedes a criterion beyond the Church's external judgement.",
+      "Doctrine agreeing with the apostolic churches' doctrine is true; the Spirit is judge of apostolic doctrine.",
+      "Proving doctrine through the Church differs from receiving it solely on the Church's authority."
+    ],
+    "concepts": [
+      "Tertullian",
+      "prescription",
+      "apostolic churches",
+      "apostolic doctrine",
+      "rule of faith",
+      "internal testimony of the Holy Spirit",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21707-d1e116",
+        "wWpoi1-e22005-d1e150"
+      ]
+    }
+  },
+  "wWpoi1-e21707-d1e288": {
+    "summary": "Whitaker treats Irenaeus briefly. With Irenaeus he grants that the Church's authority is a firm and compendious demonstration of canonical doctrine, but a posteriori, not a priori, and denies that it is the only, greatest or firmest argument, which Stapleton could not prove from Irenaeus. Moreover Stapleton concedes from Irenaeus that heretics who deny some Scriptures are refuted by the Scriptures they accept, which is the Protestant claim that Scripture can be proved by Scripture and known otherwise than through the Church.",
+    "claims": [
+      "The Church's authority is a firm but a posteriori demonstration of canonical doctrine.",
+      "The Church's authority is not the only, greatest or firmest argument for the canon.",
+      "Refuting heretics from the Scriptures they accept shows that Scripture can be proved by Scripture."
+    ],
+    "concepts": [
+      "Irenaeus",
+      "a posteriori demonstration",
+      "authority of the Church",
+      "self-authentication of Scripture",
+      "heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21707-d1e190",
+        "wWpoi1-e18902-d1e365"
+      ]
+    }
+  },
+  "wWpoi1-e21707-d1e315": {
+    "summary": "The fourth witness is canon 21 of the First Council of Toledo, anathematizing anyone who receives Scriptures other than those the Church received. Whitaker says he and all the godly can answer Amen, since Protestants receive or reject no book without the catholic Church's testimony and example; it does not follow that Scripture is received only because of the Church's testimony, or apocrypha rejected only because the Church rejected them. The fifth witness is Serapion of Antioch (Eusebius, Church History 6), rejecting books falsely written in the apostles' names, namely the Gospel of Peter. Whitaker shows that Serapion rejected it as an expert, for the falsehoods it contained, and that Stapleton omitted the closing words in which Serapion says that most of the book was sound but some things were added contrary to orthodox faith. The sixth and seventh arguments, he concludes, are human arguments, light in matters of faith.",
+    "claims": [
+      "Protestants accept the Toledo anathema, since they receive no book without the catholic Church's testimony.",
+      "That no Scripture should be received without the Church's reception does not mean Scripture is received only on that account.",
+      "Serapion rejected the Gospel of Peter because of the heterodox additions it contained.",
+      "Stapleton suppressed the words of Serapion that give doctrinal grounds for rejecting the book.",
+      "Arguments from human testimony have little weight in matters of faith."
+    ],
+    "concepts": [
+      "First Council of Toledo",
+      "anathema",
+      "Serapion of Antioch",
+      "Gospel of Peter",
+      "orthodoxy",
+      "selective quotation",
+      "human authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21707-d1e116",
+        "wWpoi1-e20865-d1e238"
+      ]
+    }
+  }
+}

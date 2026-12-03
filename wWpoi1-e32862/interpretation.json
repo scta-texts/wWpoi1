@@ -1,0 +1,133 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e32862": {
+    "summary": "Reply to Stapleton's particular objections against four Protestant means: consideration of context, observation of phrase and style, comparison of passages, and recourse to the original languages. Whitaker's constant answer is that Protestants never claim any single means suffices alone, but that the means used together, lawfully and diligently, suffice, like trying several keys; Stapleton's arguments commit a fallacy of division. He answers Stapleton's examples (Genesis 3 on the opened eyes, Psalm 22 read of the Church, the variety of biblical styles and translators), defends comparison of passages as how the Fathers refuted the Arians on John 10:30 (with Augustine against Arius and Sabellius) and how 'first faith' in 1 Timothy 5:12 is rightly read of the baptismal profession, not a vow of celibacy, and rejects Trent's declaration of the Vulgate as authentic, which he treated in Question 2. The transcription of this chapter is badly corrupted and split across paragraphs.",
+    "claims": [
+      "No single means suffices alone; the means together, used lawfully, suffice.",
+      "Arguing from the insufficiency of each means to that of all is a fallacy of division.",
+      "Diversity of style in Scripture does not make its phrase unobservable or unhelpful.",
+      "The Fathers refuted the Arians by comparison of passages.",
+      "The 'first faith' of 1 Timothy 5:12 is the baptismal profession, not a vow of celibacy.",
+      "The original texts are authoritative and the Vulgate is not."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "context",
+      "style of Scripture",
+      "collation of passages",
+      "original languages",
+      "fallacy of division",
+      "Arianism",
+      "vow of celibacy",
+      "Vulgate"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e32862-d1e109",
+        "wWpoi1-e32862-d1e499",
+        "wWpoi1-e32862-d1e517",
+        "wWpoi1-e32862-d1e630"
+      ]
+    }
+  },
+  "wWpoi1-e32862-d1e109": {
+    "summary": "Under a garbled rubric, the bulk of the chapter (the transcription is heavily corrupted in the middle and breaks off mid-word at the end). Whitaker answers Stapleton's objections to four means. (1) Context: Stapleton says it is uncertain because Scripture's order is interrupted and words shift sense; Whitaker answers that no means is claimed sufficient alone, only all together, like trying several keys; Stapleton's example of the opened eyes (Genesis 3) is itself settled by context, and his reading of Psalm 22 of the Church is refuted by comparison (Matthew 27:46) and the Hebrew; arguing from each to all is a fallacy of division. (2) Phrase and style: Whitaker grants it is insufficient alone but answers Stapleton's three objections (diverse authors: style varies but is observable, as with the Fathers' diverse styles; variety of translators; rules of phrase not general) and mocks expecting the Pope, who knows no Hebrew or Greek, to teach style. (3) Comparison of passages (Stapleton's ch. 10): diligent, skilful comparison is required, used with the other means; to Stapleton's four reasons (prejudice; varying sense of words; hapax legomena; diligent comparers have erred) he answers that obstinate men yield to no authority, ambiguity is resolved from things, other passages and the analogy of faith, hapax passages are clear or unnecessary, and comparison is not the cause of error. Stapleton's example of the Arians comparing John 10:30 with John 17 fails, since the Fathers (Hilary) refuted them from Scripture, especially by comparison, and the context of John 10 (no one snatches from my hand or the Father's; the Jews' attempt to stone him) proves unity of nature; the paragraph breaks off in mid-sentence.",
+    "claims": [
+      "The means of interpretation are sufficient when used together, not singly.",
+      "Stapleton's arguments commit a fallacy of division.",
+      "Context settles Stapleton's own example from Genesis 3.",
+      "Psalm 22 is Christ's own cry, as Matthew 27:46 and the Hebrew show.",
+      "Diligent comparison of passages is not a cause of error.",
+      "The context of John 10:30 proves the unity of nature of Father and Son."
+    ],
+    "concepts": [
+      "context",
+      "style of Scripture",
+      "collation of passages",
+      "fallacy of division",
+      "Arianism",
+      "homoousios",
+      "original languages"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32670-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e32862-d1e499": {
+    "summary": "A fragment continuing the previous paragraph's reading of John 10: the Jews took up stones to stone him, and when Christ asked why, they answered 'for blasphemy, because you, being a man, make yourself God'; Augustine (Tractate 48 on John) notes that the Jews could tolerate his words until 'I and the Father are one'. The transcription is heavily garbled and the paragraph begins and ends in mid-sentence.",
+    "claims": [
+      "The Jews understood Christ's 'I and the Father are one' as a claim to divinity."
+    ],
+    "concepts": [
+      "unity of Father and Son",
+      "blasphemy",
+      "collation of passages"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32862-d1e109",
+        "wWpoi1-e32862-d1e517"
+      ]
+    }
+  },
+  "wWpoi1-e32862-d1e517": {
+    "summary": "Continuing (opening mid-sentence) Augustine's comment: the Jews understood what the Arians do not, that 'I and the Father are one' expresses the Father's and Son's equality; so by comparison of passages, consideration of context and necessary argument the Fathers concluded unity of nature and justly condemned the Arians, and Augustine (in Aquinas's Catena) shows that 'one' frees from Arius and 'are' from Sabellius. Stapleton's second example, Chemnitz's use of comparison to 'pervert' 1 Timothy 5:12 ('first faith') against vows of celibacy: Whitaker defers full treatment but holds that one prudent comparison of Scripture outweighs many bare patristic opinions, that reading 'first faith' as a celibacy vow conflicts with comparison and the analogy of faith, and that Jerome, Athanasius and Vincent of Lerins read it as sincere religion professed in baptism, which wanton widows abandon by deserting their ministry and going over to the enemies of the faith (1 Timothy 5:15). The paragraph breaks off with a garbled line (a running head and missing text before 'inauditum est in Scripturis').",
+    "claims": [
+      "The Fathers condemned the Arians on the basis of comparison of passages, context and argument.",
+      "John 10:30 refutes both Arius ('one') and Sabellius ('are').",
+      "One prudent comparison of Scripture weighs more than many bare patristic opinions.",
+      "The 'first faith' of 1 Timothy 5:12 is the baptismal profession of faith, not a vow of celibacy."
+    ],
+    "concepts": [
+      "collation of passages",
+      "Arianism",
+      "Sabellianism",
+      "vow of celibacy",
+      "baptismal faith",
+      "analogy of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32862-d1e499"
+      ]
+    }
+  },
+  "wWpoi1-e32862-d1e630": {
+    "summary": "Stapleton's last chapter, against recourse to the originals: it is less necessary now, since there is one authentic version of both Testaments approved by a general council. Whitaker replies that the 'synagogue of Antichrist' at Trent did what no true council ever dared, making the sources unauthoritative and declaring the Vulgate, than which nothing is more faulty, authentic Scripture; he refers to the first part of the second question, where he proved, by reason and Roman admissions, that the Latin is to be corrected from the sources.",
+    "claims": [
+      "Trent wrongly declared the Vulgate authentic and the originals unauthoritative.",
+      "The Latin text is to be corrected from the Hebrew and Greek sources."
+    ],
+    "concepts": [
+      "Vulgate",
+      "original languages",
+      "Council of Trent",
+      "authenticity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32862-d1e109"
+      ]
+    }
+  }
+}

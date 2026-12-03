@@ -1,0 +1,369 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:07:22Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e42527": {
+    "summary": "Chapter 14 begins Whitaker's own case against unwritten traditions with the scriptural arguments Bellarmine tried to answer. (1) Deuteronomy 4:2 and 12:32 forbid adding to or taking from the word: if nothing could be added to Moses' books, much less to the whole canon. Against Bellarmine's replies that this concerns oral teaching, or only corruption of the text, he shows that the law was written, that adding means treating the doctrine as incomplete, and that prophets and apostles added explanation, not new doctrine, since the whole gospel and every article of the creed are in Moses and the Old Testament contains the New not merely in seed but in particular. (2) Revelation 22:18–19 applies by parity to the whole canon. (3) Galatians 1:8–9 anathematises preaching 'beside' (praeter), not only 'against', Paul's gospel, which was wholly provable from Moses and the prophets, as Augustine, Basil and Chrysostom confirm. (4) John 20:31 shows what is written suffices for faith and life. (5) 2 Timothy 3:15–17 shows Scripture makes wise unto salvation and the minister perfect for every good work, a sufficient utility. (6) Christ's condemnation of the traditions of the elders (Matthew 15, Isaiah 29) condemns all unwritten doctrines of men, not only impious recent ones, because they draw people from Scripture, breed false confidence and displace true piety.",
+    "claims": [
+      "The prohibition of adding to God's word implies that the written word contains full and perfect doctrine.",
+      "The prophets and apostles added explanation but no new doctrine to the books of Moses.",
+      "The whole gospel, including every article of the creed, is contained in particular in the Old Testament.",
+      "Galatians 1:8–9 condemns any doctrine preached beside Paul's gospel, not only doctrine contrary to it.",
+      "In religion, what is urged as necessary beside Scripture is contrary to Scripture.",
+      "What is written suffices for faith and eternal life (John 20:31).",
+      "Scripture makes the minister perfect and fully equipped, so it is sufficient for the people's salvation.",
+      "Christ condemns all unwritten human traditions in religion, not only impious ones."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "prohibition of addition",
+      "Deuteronomy 4:2",
+      "Galatians 1:8",
+      "2 Timothy 3:16–17",
+      "John 20:31",
+      "traditions of the elders",
+      "Old and New Testament"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e42527-d1e109",
+        "wWpoi1-e42527-d1e120",
+        "wWpoi1-e42527-d1e166",
+        "wWpoi1-e42527-d1e262",
+        "wWpoi1-e42527-d1e385",
+        "wWpoi1-e42527-d1e578",
+        "wWpoi1-e42527-d1e669",
+        "wWpoi1-e42527-d1e1016",
+        "wWpoi1-e42527-d1e1066",
+        "wWpoi1-e42527-d1e1331",
+        "wWpoi1-e42527-d1e1423",
+        "wWpoi1-e42527-d1e1544",
+        "wWpoi1-e42527-d1e1774"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e109": {
+    "summary": "Garbled chapter heading encoded as a paragraph ('Argumenta nostra contra Traditiones non scriptas ex Scripturis, ad quas aliquid Bellarminus respondet'), announcing the Protestant scriptural arguments against unwritten traditions that Bellarmine attempted to answer.",
+    "claims": [],
+    "concepts": [
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e120": {
+    "summary": "Having defended against the adversaries, Whitaker begins his own attack, starting with scriptural arguments (the strongest) that Bellarmine tried to answer. First, Deuteronomy 4:2 and 12:32: 'You shall not add to the word I command you, nor take from it.' Argument: if the Jews could add nothing to Moses' books, much less may we add to the canon now enlarged by so many books; the consequence holds because if the five books contain full doctrine, so that nothing may be added, the whole of both Testaments contains it even more perfectly; the minor rests on the express words of Scripture.",
+    "claims": [
+      "If nothing could be added to the books of Moses, much less can anything be added to the whole canon.",
+      "The books of Moses contained full and perfect doctrine for their time."
+    ],
+    "concepts": [
+      "prohibition of addition",
+      "Deuteronomy 4:2",
+      "sufficiency of Scripture",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e166"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e166": {
+    "summary": "Bellarmine's first reply: Deuteronomy 4:2 concerns the word delivered orally, since Scripture did not yet exist and Moses says 'what I command', not 'what I write'. Whitaker replies that Scripture already existed: Moses wrote all the Lord's words (Exodus 24:4) in the first or second year after the exodus, whereas this speech was given in the fortieth year shortly before his death, and Deuteronomy refers to 'the words written in this book'; Bellarmine dropped this reason in his printed edition. 'Command' does not exclude writing: Joshua is told to do what was commanded and not let 'this book' depart from his mouth (Joshua 1:7–8); Deuteronomy 28 speaks of commands 'written in this book'; Deuteronomy 27:26 is read by Paul (Galatians 3:10) as 'all things written in the book of the law'. If Moses had entrusted unwritten doctrine to anyone, it would have been Joshua, yet Joshua is bound to the book. Bellarmine himself abandons this reply as weak.",
+    "claims": [
+      "The law was already written when Moses gave the command not to add to the word.",
+      "Deuteronomy itself refers to the words written in its book.",
+      "Moses' commands were written, as Joshua 1, Deuteronomy 28 and Paul's reading of Deuteronomy 27 show.",
+      "Joshua, Moses' closest associate, was directed to the written book, not to unwritten precepts."
+    ],
+    "concepts": [
+      "Deuteronomy 4:2",
+      "written law",
+      "Joshua",
+      "Mosaic authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e262": {
+    "summary": "Bellarmine's second reply: God forbids corrupting his commands by adding or subtracting, not keeping anything besides them. Whitaker grants that false interpretations are condemned, but argues that the prohibition of adding means the doctrine is so perfect that nothing need be added, so we must rest content with it alone; those add who deny its fullness. Since this word is written, the written word contains full doctrine. The Jews so understood it (Josephus in Eusebius: nothing added to or taken from these books); Chrysostom (Homily 52 on Matthew) says the priests added to the law, against Moses' threat, by their washings, which were not contrary to Scripture but unwritten; Aquinas and Cajetan read it as forbidding additions to Scripture and as showing the law perfect. To Bellarmine's objection that the prophets and apostles would then have sinned by adding books, Whitaker answers (1) that they had Moses' own authority, unlike Catholic traditions, and (2) that they added nothing to the sum of doctrine but only its explanation: Scripture's whole sum is law and gospel; the whole law was written by Moses, and the gospel too is in Moses, every article of the creed having clear testimony there; the prophets explained Moses and the apostles the prophets, as one who explains a law does not add to it, which is why the apostles prove the gospel from the Old Testament and Christ says the Scriptures testify of him.",
+    "claims": [
+      "The prohibition of addition means the written doctrine is complete and must be rested in alone.",
+      "Those who deny the fullness of Scripture add to it.",
+      "Jewish and patristic readers, including Chrysostom, Aquinas and Cajetan, took Deuteronomy 4:2 to forbid additions to Scripture.",
+      "Chrysostom counts even non-contrary unwritten rites as forbidden additions.",
+      "The prophets and apostles had divine authority equal to Moses'.",
+      "The sum of doctrine is law and gospel, both contained in the books of Moses.",
+      "Later Scripture explains earlier Scripture without adding new doctrine."
+    ],
+    "concepts": [
+      "prohibition of addition",
+      "law and gospel",
+      "Apostles' Creed",
+      "explanation and addition",
+      "Chrysostom",
+      "Aquinas",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e166",
+        "wWpoi1-e36232-d1e1311"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e385": {
+    "summary": "Bellarmine counters Chemnitz, Brenz and Calvin: on their logic traditions are not additions but explanations of Scripture, being in Scripture in general though not in particular, as the New Testament is in the Old like a tree in its seed (e.g. 'hear the prophet like me'), and as Paul generally commands holding traditions. Whitaker answers (1) that most Catholic traditions (image worship, the sacrifice of the altar) cannot be explanations of Scripture because they contradict it: 'woe to the gloss that corrupts the text'; (2) that it is false and blasphemous to say the New Testament is in the Old only potentially like a tree in a seed: every article of the gospel is in the Old Testament in particular and explicitly, though less clearly (creation, the virgin birth, etc.); even the sacraments are prefigured (the sea and rock for baptism, manna for the Eucharist, 1 Corinthians 10); otherwise the apostles could not have proved everything from the Old Testament, as the Bereans checked Paul (Acts 17), Paul said nothing beyond Moses and the prophets (Acts 26:22), and Christ expounded himself from all the Scriptures (Luke 24:27). Irenaeus (IV.34) says the whole action, doctrine and passion of Christ is foretold in the prophets; Augustine says the Old is the New veiled and Christ came to fulfil, not add; Jerome to Damasus says whatever is in the Gospel is deduced from the Old Testament. Basil's Moralia, alluding to Deuteronomy 4, says whatever is outside the inspired Scripture is not of faith and is sin.",
+    "claims": [
+      "Catholic traditions such as image worship and the mass contradict Scripture and so cannot be explanations of it.",
+      "The New Testament is contained in the Old not merely potentially but in particular, though less clearly.",
+      "The sacraments of the New Testament are prefigured in the Old.",
+      "The apostles proved everything they taught from the Old Testament.",
+      "Christ added nothing to the Old Testament but fulfilled it, as Augustine says.",
+      "According to Basil, whatever is outside inspired Scripture is not of faith and therefore sin."
+    ],
+    "concepts": [
+      "Old and New Testament",
+      "promise and fulfilment",
+      "typology",
+      "explanation and addition",
+      "Basil",
+      "Irenaeus",
+      "implicit and explicit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e262"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e578": {
+    "summary": "Second text, Revelation 22:18–19 (whoever adds to or takes from this book's prophecy). Bellarmine says this forbids corrupting that book, not writing new books or delivering new dogmas, since John later wrote his Gospel. Whitaker answers (1) that prophets and apostles could add books, but this does not license Catholic traditions unless they prove apostolic authority; (2) that the words strictly confirm that book but by parity apply to the integrity of the whole canon: if nothing may be added to this book, nothing may be added to any other, so these books contain full doctrine and those who require any other dogma add to them. Proverbs 30:6 says the same; Ambrose draws from it that nothing may be taken from God's commands; the commentary on Revelation ascribed to Ambrose (cited by the Rheims annotators) applies the words to all Scripture and says that one who expounds Scripture adds nothing and that heretics who add or subtract for their heresies are cursed; Augustine says all falsifiers of Scripture are condemned; Aquinas, calling canonical Scripture the rule of our intellect, cites both Deuteronomy and Revelation, so he understood them of the whole canon.",
+    "claims": [
+      "The warning of Revelation 22:18 applies by parity of reason to the whole canon.",
+      "Those who require any dogma besides the canonical books add to Scripture.",
+      "Only prophetic or apostolic authority could add books to the canon.",
+      "Ambrose, Augustine and Aquinas apply the prohibition to all Scripture."
+    ],
+    "concepts": [
+      "Revelation 22:18",
+      "prohibition of addition",
+      "integrity of the canon",
+      "argument from parity",
+      "Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e262"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e669": {
+    "summary": "Third text, Galatians 1:8–9: anathema on anyone, even an angel, who preaches 'beside' (praeter) what Paul preached. Since Catholic traditions, granting they are not against Scripture, are beside it, and Paul's whole gospel is in Scripture, their defenders fall under the anathema; Augustine (Contra litteras Petiliani III.6) and Basil (Moralia 72) agree. Bellarmine's first reply: the text concerns the whole word of God, written and unwritten. Whitaker: Paul confirmed his gospel from the Old Testament, as the Bereans' testing (Acts 17) and his own words (Acts 26:22, nothing beyond Moses and the prophets) show, so all his gospel is in Scripture. Augustine says that whether about Christ, the Church, or anything else of faith and life, whatever is preached beside what is received in the legal and evangelical Scriptures is anathema, so all necessary things are in Scripture and what is beside it must be rejected; Basil says hearers skilled in Scripture must test teachers' doctrine and reject what does not agree with it, which presupposes nothing beyond Scripture. Patristic uses for tradition concern traditions consonant with Scripture. Bellarmine's second reply: 'praeter' means 'contra' (so Rheims and Stapleton), for four reasons: Paul and John later taught more (Whitaker: they taught others the same, not other things); Paul's target was the judaisers' legal observances (Whitaker: Paul says he delivered the whole gospel, and used 'beside' because the false apostles would deny they taught against him); Romans 16:17 is rendered 'contra' by Erasmus and Beza (Whitaker: in religion what is urged as necessary beside Scripture is contrary to it); and the Fathers read 'contra' (Whitaker: Chrysostom says even the slightest addition beyond the gospel is anathema, setting Scripture above angels and the dead, as do Oecumenius and Theophylact).",
+    "claims": [
+      "Catholic traditions, if not against Scripture, are at least beside it, and so fall under Paul's anathema.",
+      "Paul's whole gospel can be proved from the Old Testament.",
+      "Augustine teaches that whatever is preached beside the legal and evangelical Scriptures is anathema.",
+      "Basil requires that teachers' doctrine be tested by Scripture, which presupposes that nothing necessary lies beyond it.",
+      "In religion, whatever is urged as necessary beside Scripture is contrary to Scripture.",
+      "Chrysostom teaches that even the smallest addition to the gospel is anathema and that Scripture ranks above angels."
+    ],
+    "concepts": [
+      "Galatians 1:8",
+      "praeter and contra",
+      "anathema",
+      "Augustine",
+      "Basil",
+      "Chrysostom",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e1016",
+        "wWpoi1-e37490-d1e1408"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1016": {
+    "summary": "Bellarmine and the Rheims annotators cite Augustine (In Ioannem tract. 98): Paul said 'beside what you received', not 'more than', since he wished to visit the Thessalonians to supply what was lacking in their faith; one who supplies adds what was lacking without removing what was there. Whitaker replies that Paul would teach more of the same, not other doctrine; the lack was on the side of the believers (the subject of faith), not of the object: Paul had delivered the whole doctrine but they had not fully learned it, as we too daily need instruction because faith is imperfect in this life. Augustine does not say only contrary doctrines are condemned, and the 'more' he speaks of can be what is in Scripture.",
+    "claims": [
+      "Paul's wish to supply what was lacking in the Thessalonians' faith concerned their grasp of doctrine, not the doctrine itself.",
+      "The deficiency was in the subject of faith, not in its object.",
+      "Faith is imperfect in this life and needs continual instruction."
+    ],
+    "concepts": [
+      "Augustine",
+      "subject and object of faith",
+      "growth in faith",
+      "1 Thessalonians 3:10"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e669"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1066": {
+    "summary": "Fourth text, John 20:31 ('these are written that you may believe… and have life'), showing that everything necessary is in what is written, since it produces saving faith (Augustine, Cyril). Bellarmine's five replies: (1) John speaks of miracles; Whitaker: 'these' refers rather to doctrine, since miracles confirm faith rather than beget it, and the verse states the purpose of the whole Gospel (Augustine, Lyra, Hugh of St Cher, Jansenius). (2) John speaks only of his own book, which would make other Scriptures superfluous; Whitaker: if John's book suffices, the whole canon does so a fortiori, and John, writing last, may mean all the New Testament; the other books are necessary by hypothesis, since God willed clearer teaching under the gospel. (3) Scripture is one means ordered to faith, not the only sufficient one; Whitaker: Scripture is the whole and perfect means, since it begets the perfect faith that saves; syllogism: what is necessary to salvation is believing Jesus is the Christ; what is necessary for that is written; so all necessary things are written. (4) Augustine and Cyril speak of miracles or deeds, or say only that what the evangelists chose to write was written sufficiently (from Cano); Whitaker: Augustine says what was chosen for writing seemed sufficient for the salvation of believers, and that Christ commanded the apostles to write whatever he wished us to read, which excludes unwritten traditions; Cyril says the writers recorded what sufficed for morals and doctrine. (5) All is written in general, not in particular, since we are told to hold traditions; Whitaker: then why so many books, when one sentence ('believe what the Church teaches') would do? Andrada's reply, that the evangelists wrote enough to establish faith in unwritten things, is absurd and self-contradictory.",
+    "claims": [
+      "John 20:31 states the purpose of the Gospel's doctrine, not merely of its miracles.",
+      "If John's Gospel suffices for faith and life, the whole canon does so all the more.",
+      "Scripture is the whole and perfect means of saving faith.",
+      "Augustine says Christ commanded the apostles to write whatever he wished us to read.",
+      "If everything were written only in general, a single sentence would have sufficed instead of the many books of Scripture.",
+      "Written books cannot establish faith in things nowhere written."
+    ],
+    "concepts": [
+      "John 20:31",
+      "sufficiency of Scripture",
+      "purpose of Scripture",
+      "hypothetical necessity",
+      "Augustine",
+      "Cyril of Alexandria",
+      "Andrada"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e355"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1331": {
+    "summary": "Fifth text, 2 Timothy 3:16–17 (all Scripture is inspired and profitable for doctrine, reproof, correction and instruction, that the man of God may be perfect, thoroughly furnished for every good work). Whitaker thinks it covers both Testaments, since some New Testament books existed when Paul wrote; if only the Old, the argument is stronger a fortiori. Argument: Scripture is profitable to make the man of God perfect for every good work, so it suffices for all we need. Bellarmine replies first by admitting a sufficiency in that Scripture contains many things expressly and tells us where to seek the rest. Whitaker answers that this would make the many books of Scripture unnecessary, since the Decalogue, Creed and Lord's Prayer would suffice; the Spirit wished to instruct us fully and gave a full explanation of every part of faith. Cano offers only this reply, and on it 2 Thessalonians alone, or Ruth or Joshua, would suffice; so Bellarmine needed another.",
+    "claims": [
+      "2 Timothy 3:16–17 applies to the whole of Scripture, including New Testament books already written.",
+      "Scripture is sufficient because it makes the man of God perfect for every good work.",
+      "A sufficiency that merely points elsewhere would make most of Scripture superfluous.",
+      "The Holy Spirit gave many books in order to instruct us fully in every part of faith."
+    ],
+    "concepts": [
+      "2 Timothy 3:16–17",
+      "sufficiency of Scripture",
+      "inspiration",
+      "Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e1423",
+        "wWpoi1-e42527-d1e1544"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1423": {
+    "summary": "Bellarmine's second reply denies the sufficiency by three arguments; Whitaker answers the first two. (1) Paul says 'all Scripture', not 'the whole', so this praise belongs to each book, which would make every part perfect (Stapleton agrees). Whitaker: 'all' often means 'whole' (Colossians 2:9 all the fullness, 2 Thessalonians 1:11, all Israel, Luke 21, Ephesians 4:16, Matthew 3:5, Acts 20:27 the whole counsel, Romans 4:16); otherwise every psalm, verse and word would serve all these purposes, which Catholics deny; the context (Timothy versed in Scripture from childhood) and the purposes listed refer to the whole body of Scripture (Denis the Carthusian agrees). Bellarmine's demonstration that 2 John alone contains doctrine, reproof, instruction and correction fails, since he would need to show it of every part, and such fragments do not make the man of God perfect. (2) John's Gospel, Revelation and other books were not yet written, so Paul cannot mean the whole canon. Whitaker: Paul speaks of the canon then extant, which contained full doctrine; later books make the present canon more perfect in explanation, not in doctrine, and the statement applies to them by equal right.",
+    "claims": [
+      "'All Scripture' in 2 Timothy 3:16 means the whole of Scripture, not each part separately.",
+      "Single books or verses do not make the man of God perfect; the whole canon does.",
+      "The canon extant when Paul wrote contained full doctrine.",
+      "Books written later add explanation, not new doctrine, and share the same sufficiency."
+    ],
+    "concepts": [
+      "2 Timothy 3:16",
+      "omnis and tota",
+      "sufficiency of Scripture",
+      "growth of the canon",
+      "Stapleton"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e1331",
+        "wWpoi1-e36232-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1544": {
+    "summary": "Bellarmine's third argument: Paul reasons from the universal to the particular (all Scripture is profitable, so the Old Testament is). Whitaker: Paul argues from the efficient cause (Scripture is God-breathed, so read it) and the final cause (it is profitable, so read it); the Vulgate's 'all Scripture divinely inspired is profitable' should be corrected to 'all Scripture is inspired and profitable'. Many New Testament books existed when Paul wrote this, his last letter. He then confirms his own argument against the jibe of Bellarmine, the Rheims annotators and the Defender of the Censure against Charke that 'useful' does not imply 'sufficient': Protestants argue not from usefulness as such but from the magnitude of this usefulness, which is itself a sufficient utility. Scripture makes one wise unto salvation (2 Timothy 3:15), and wisdom implies perfect knowledge, an argument no Catholic answers; it is profitable for doctrine, refutation, instruction in righteousness and correction, which together contain all that pastors do; and it makes the man of God (the minister, as Cano admits) artios and perfectly equipped (exertismenos, rendered 'perfect' elsewhere by the Vulgate). If the minister can draw all he needs from Scripture, the people can too, since the measure of the pastor's teaching is the measure of the people's faith. Chrysostom says Paul, about to die, commended the Scriptures to Timothy as his teachers in place of all; Jerome says they suffice with faith; and Villavicentius (a Catholic adaptation of Hyperius) writes that the Scriptures alone can instruct us to salvation.",
+    "claims": [
+      "Paul argues from Scripture's divine origin and its purpose, not from universal to particular.",
+      "The Vulgate's rendering of 2 Timothy 3:16 should be corrected to 'all Scripture is inspired and profitable'.",
+      "The magnitude of Scripture's usefulness amounts to sufficiency.",
+      "Scripture makes one wise unto salvation, and wisdom includes perfect knowledge.",
+      "Doctrine, refutation, correction and instruction cover the whole work of the pastor.",
+      "If Scripture fully equips the minister, it suffices for the people, since the minister must teach all the people must believe.",
+      "Chrysostom says Scripture can take the place of the apostles as teacher."
+    ],
+    "concepts": [
+      "2 Timothy 3:15–17",
+      "sufficiency of Scripture",
+      "utility and sufficiency",
+      "ministry",
+      "wisdom unto salvation",
+      "Chrysostom",
+      "Vulgate"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e1331",
+        "wWpoi1-e42527-d1e1423"
+      ]
+    }
+  },
+  "wWpoi1-e42527-d1e1774": {
+    "summary": "Last of the arguments Bellarmine addresses: Scripture condemns traditions (Matthew 15:6, 'you have made void the commandment of God by your traditions'; Isaiah 29:13 quoted there; Galatians 1:14, Paul zealous for the traditions of the fathers), so traditions are not to be received and Scripture is sufficient. Bellarmine replies that Christ condemned not the traditions the Jews received from Moses and the prophets but recent, empty or impious ones. Whitaker answers (1) that the Jews received no traditions from Moses and the prophets: Christ says 'search the Scriptures' and Abraham 'they have Moses and the prophets'; Scripture never mentions such traditions; their keepers, the priests, corrupted even Scripture; they belong to no part of the law, since moral and ceremonial law are fully written and judicial law is irrelevant; and none survive. (2) Granting Christ condemned empty and impious traditions, Catholic ones are such. (3) Christ condemned all traditions lacking scriptural authority: the Pharisees' washings were not openly impious and seemed pious, more so than most Catholic traditions. (4) By opposing God's commandment to traditions he condemns all unwritten traditions. (5) 'Traditions of the elders' were old, and quoting Isaiah he condemns all doctrines of men. Such doctrines (distinctions of days, places, persons, foods) are pernicious because they draw people from Scripture as insufficient, lead them to place hope of salvation in them, and displace true piety and works of charity, as experience among Jews and Catholics shows. (6) Cyprian (Ep. 63, 74) uses Isaiah to show nothing is to be received without Scripture's authority, and Chrysostom (Homily 52 on Matthew) teaches that ordinary priests innovated, that this violated Deuteronomy 4, and that even non-contrary rites are additions when piety is placed in them; Catholics sin worse than the Jews, their religious keeping their founders' rules more carefully than God's commands.",
+    "claims": [
+      "The Jews received no unwritten traditions from Moses and the prophets.",
+      "The moral and ceremonial law are fully written in Scripture.",
+      "Christ condemned all religious traditions lacking scriptural authority, not only impious ones.",
+      "The Pharisees' washings were not openly impious, yet Christ condemned them.",
+      "Human traditions in religion are pernicious because they draw people from Scripture, foster false hope of salvation and displace true piety.",
+      "Cyprian and Chrysostom hold that nothing is to be received in religion without Scripture's authority.",
+      "Catholics sin worse than the Jews by preferring human rules to God's commands."
+    ],
+    "concepts": [
+      "traditions of the elders",
+      "Matthew 15",
+      "doctrines of men",
+      "Pharisaic traditions",
+      "will-worship",
+      "Cyprian",
+      "Chrysostom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42527-d1e262",
+        "wWpoi1-e42134-d1e190"
+      ]
+    }
+  }
+}

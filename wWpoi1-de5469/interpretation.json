@@ -1,0 +1,110 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:50:22Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de5469": {
+    "summary": "Chapter on Judith. Whitaker answers the opponents' argument from Jerome's report that the Council of Nicaea counted Judith among the sacred Scriptures: the report is unlocated and unaffirmed by Jerome, would imply Nicaea excluded the other books, is contradicted by Laodicea, and, in any case, being 'counted among the Scriptures' (read for edification) differs from being canonical, as Jerome himself says the Church reads Judith but does not receive it as canonical. He adds Jerome's reasons (apocryphal among the Hebrews, Chaldee original, corrupt copies) and Josephus' silence. Then, from the book itself, he shows its history cannot be placed at any time: not in Darius' son's reign (Sixtus of Siena), not shortly after Manasseh's captivity (Bellarmine, Cano), against which he urges six arguments (the Chaldeans' ignorance of the Jews, the Temple's destruction, the insulting of Babylonian envoys, silence of Kings, a century of peace, no Nebuchadnezzar then) and shows Bellarmine's identification of the high priest Eliakim mistaken, and not under Zedekiah (Genebrard). No consistent historical setting exists.",
+    "claims": [
+      "Jerome's report about Nicaea does not prove that Judith is canonical.",
+      "Being numbered among the Scriptures for public reading differs from being canonical.",
+      "Jerome judged Judith apocryphal because it is not in the Hebrew canon and survives in a Chaldee, corrupt text.",
+      "Josephus' silence about Judith shows he did not regard it as canonical.",
+      "The narrative of Judith cannot be fitted to any historical period, which shows it is not canonical history."
+    ],
+    "concepts": [
+      "Judith",
+      "Council of Nicaea",
+      "Jerome",
+      "public reading",
+      "historical chronology",
+      "anachronism",
+      "Bellarmine",
+      "Genebrard",
+      "Sixtus of Siena",
+      "internal criteria of canonicity"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de5469-d1e109",
+        "wWpoi1-de5469-d1e116",
+        "wWpoi1-de5469-d1e391"
+      ]
+    }
+  },
+  "wWpoi1-de5469-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPUII AAC PTPPUI').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5469-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de5469-d1e116": {
+    "summary": "The opponents argue from Jerome's preface that the Council of Nicaea counted Judith among the sacred Scriptures. Whitaker replies that this hurts them: if Nicaea received only Judith, it prejudged the others; Jerome merely says Nicaea 'is read' to have counted it, without saying where, and Laodicea, soon after, would not have left it among the apocrypha had Nicaea ruled otherwise (Erasmus notes Jerome does not affirm it); and being counted among the Scriptures, read for edification, differs from being canonical, as Jerome says the Church reads Judith but does not receive it among the canonical Scriptures. Jerome's own preface gives two reasons against it: it is apocryphal among the Hebrews and unfit to settle disputed points, and it was written in Chaldee and its copies corrupt, so he translated sense for sense; the Chaldee copies have perished and the Greek differs greatly. Josephus omits the story. Whitaker then tests the book's chronology. Sixtus of Siena's identification of its Nebuchadnezzar with Ahasuerus son of Darius fails, since no Persian king was so called and the Persians ruled from Babylon, not Nineveh. Bellarmine (following Cano) places it after Manasseh's return; Whitaker refutes this by six arguments: Holofernes and the Chaldeans would not have had to ask who the Jews were; Achior speaks of the Temple destroyed, which happened only under Zedekiah; the Jews would not have insulted Babylonian envoys; Kings is silent on so great an event; Judith's lifelong peace of about a hundred years cannot fit Amon, Josiah and the ensuing troubles; and there was no Nebuchadnezzar in Manasseh's time. Bellarmine's argument from a high priest Eliakim confuses Hezekiah's steward Eliakim, of Judah and David's house, with a priest; Josephus lists no such high priest.",
+    "claims": [
+      "Jerome's report of Nicaea does not establish Judith's canonicity and is not affirmed by Jerome himself.",
+      "If Nicaea had made Judith canonical, Laodicea would not have left it among the apocrypha.",
+      "Being numbered among the Scriptures for public reading is not the same as being canonical Scripture.",
+      "Judith is apocryphal among the Hebrews and survives in a corrupt Chaldee tradition.",
+      "The story of Judith cannot be placed in the time of the Persian kings or of Manasseh.",
+      "Bellarmine's dating rests on a confusion between Hezekiah's steward Eliakim and a high priest."
+    ],
+    "concepts": [
+      "Judith",
+      "Council of Nicaea",
+      "Council of Laodicea",
+      "Jerome",
+      "Josephus",
+      "historical chronology",
+      "Nebuchadnezzar",
+      "Manasseh",
+      "Bellarmine",
+      "Sixtus of Siena",
+      "Melchior Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5469-d1e391",
+        "wWpoi1-de3230-d1e129",
+        "wWpoi1-de3230-d1e582"
+      ]
+    }
+  },
+  "wWpoi1-de5469-d1e391": {
+    "summary": "Refutes Genebrard's chronology, which identifies Judith's Nebuchadnezzar with the conqueror of Zedekiah, sending Holofernes in his 13th year and deporting the remnant in his 19th. This cannot stand: Judith's long life and the lasting peace after her victory are incompatible with the time just after the fall of Jerusalem, and the Chaldeans could not have been ignorant of a people and king whom Nebuchadnezzar had himself recently installed. Whitaker concludes that no time can be found for the events: none of the three opinions (Sixtus', Bellarmine's, Genebrard's) is true, and the adversaries cannot devise a better one.",
+    "claims": [
+      "Genebrard's dating of Judith to the time of Zedekiah is inconsistent with the book's narrative.",
+      "No historical time can be found that fits the events narrated in Judith."
+    ],
+    "concepts": [
+      "Judith",
+      "Genebrard",
+      "historical chronology",
+      "Zedekiah",
+      "anachronism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5469-d1e116"
+      ]
+    }
+  }
+}

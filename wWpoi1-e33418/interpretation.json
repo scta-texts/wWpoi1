@@ -1,0 +1,76 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e33418": {
+    "summary": "Reply to Stapleton's attempt to establish his own four means of interpretation: the rule of faith, the practice of the Church, the consenting interpretation of the Fathers, and conciliar decrees. Whitaker notes that the Pope is not mentioned, either because he is implicitly included in all four or because he is the judge using them, and that calling them means places supreme authority in Scripture rather than in them. He concentrates on the rule of faith: it is Scripture or the summary of Scripture's sense, as Tertullian, Augustine and Gerson show, not Stapleton's unwritten apostolic tradition, which is uncertain and must itself be tested by Scripture. Augustine's rule of faith contains nothing beyond Scripture, even when it includes anti-Pelagian and anti-Manichaean doctrine, and the Church's authority in De doctrina christiana 3.2 is a ministerial teaching bound by Scripture.",
+    "claims": [
+      "If practice, consent and councils are only means, supreme authority lies in Scripture.",
+      "The rule of faith is Scripture or its summary, not unwritten tradition.",
+      "Unwritten tradition is uncertain and must be judged by Scripture.",
+      "Augustine's rule of faith contains nothing not taught in Scripture.",
+      "The Church's authority in interpreting is ministerial and bound by Scripture."
+    ],
+    "concepts": [
+      "rule of faith",
+      "unwritten tradition",
+      "authority of the Church",
+      "creed",
+      "means of interpretation",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e33418-d1e109",
+        "wWpoi1-e33418-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e33418-d1e109": {
+    "summary": "Rubric paragraph for chapter 12, mostly garbled; the legible ending ('sua Media stabilire') shows it announced Stapleton's attempt to establish his own means.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e33418-d1e118": {
+    "summary": "Stapleton (book 11) proposes four sole certain and authentic means: the rule of faith, the practice of the Church, the consenting interpretation of the Fathers, conciliar decrees. Whitaker notes the silence about the Pope, implicitly behind all four or the judge using them, and that by calling them means Stapleton overturns his and Bellarmine's attribution of judging authority to them, placing it in Scripture. On the rule of faith: if Scripture is meant, Protestants accept it; the rule is Scripture or its summary and approved sense, as in Tertullian's creedal rule (De virginibus velandis), Augustine (Enchiridion 56) and Gerson (Scripture is the rule of faith). Stapleton (book 7, ch. 1) extends it to unwritten apostolic tradition; Whitaker demands a known, clear, certain, immutable rule, and argues that unwritten tradition either conflicts with Scripture (to be rejected) or agrees (known from Scripture). The Pauline 'analogy' and 'canon' (Romans 12, 2 Corinthians 10, Galatians 6, Philippians 3) mean the apostolic preaching committed to writing. Against Stapleton's Augustinian testimonies (book 11 [printed 12], ch. 3): Augustine's rule is the profession of religion agreeing with Scripture; in De Genesi ad litteram imperfectus the anti-Manichaean and anti-Pelagian doctrines he adds come from Scripture and are contained in principle in the creed (creation refutes the Manichees, the virgin birth implies original sin). In De doctrina christiana 3.2, the rule learnt from clearer passages and the Church's authority means the Church's magisterium guides us, but its authority is bound to interpret Scripture by Scripture; Scripture prescribes the Trinity's equality as autopistos, the Church because it received it from Scripture. Part of the paragraph is unreadable in the transcription.",
+    "claims": [
+      "Calling Church practice, patristic consent and councils 'means' concedes that supreme authority lies in Scripture.",
+      "The rule of faith is Scripture or the summary of its sense, as Tertullian, Augustine and Gerson show.",
+      "Unwritten tradition cannot be the rule for interpreting Scripture.",
+      "The doctrines against Manichaeans and Pelagians were drawn from Scripture and are contained in principle in the creed.",
+      "The Church's interpretive authority is real but bound to interpret Scripture by Scripture.",
+      "Scripture is self-authenticating; the Church prescribes only what it received from Scripture."
+    ],
+    "concepts": [
+      "rule of faith",
+      "unwritten tradition",
+      "creed",
+      "magisterium",
+      "self-authentication of Scripture",
+      "Manichaeism",
+      "Pelagianism",
+      "original sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33418-d1e109",
+        "wWpoi1-e32670-d1e141"
+      ]
+    }
+  }
+}

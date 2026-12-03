@@ -1,0 +1,268 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:51:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de6215": {
+    "summary": "Chapter on the books of Maccabees. Whitaker answers the opponents' two special arguments: the last Apostolic Canon, which he has already discredited and which, if valid, would exclude the other disputed books and add a third Maccabees; and Augustine's statement that the Church, not the Jews, holds these books canonical, which means only that they are read publicly because of the martyrs' passions, while Augustine himself denies they are among the holy canonical Scriptures, criticizes their approval of suicide (Razis) and bids them be read 'soberly'. He then gives eight arguments against Maccabees: Jerome ascribes them to Josephus, who lived after Christ; Gregory the Great calls them non-canonical; 2 Maccabees praises Judas' sacrifice for the dead, a will-worship without divine command; that sacrifice was for idolaters dead in mortal sin; the Holy Spirit does not epitomize a profane author (Jason of Cyrene); the story of Jeremiah hiding the ark contradicts canonical history; the books contradict each other (three deaths of Antiochus, the dates of Judas' death and the Temple's purification, Lysias' appointment); and the author of 2 Maccabees asks pardon and calls his labour toilsome, signs of a merely human spirit, against Cano's and Bellarmine's defences.",
+    "claims": [
+      "The books of Maccabees are not canonical.",
+      "The Apostolic Canons, if accepted, would undermine the Tridentine canon rather than support it.",
+      "Augustine's claim that the Church holds Maccabees as canonical means only that it reads them publicly for the martyrs' sake.",
+      "Second Maccabees approves suicide and a sacrifice for the dead not commanded by God.",
+      "The Holy Spirit does not abridge the history of a profane author.",
+      "The books of Maccabees contradict each other and canonical history.",
+      "An author who asks pardon and finds his work laborious writes with a human, not the divine, spirit."
+    ],
+    "concepts": [
+      "Maccabees",
+      "Apostolic Canons",
+      "Augustine",
+      "Gregory the Great",
+      "prayer for the dead",
+      "will-worship",
+      "suicide",
+      "internal contradiction",
+      "epitome",
+      "human spirit versus Holy Spirit",
+      "inspiration",
+      "Bellarmine",
+      "Melchior Cano"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de6215-d1e109",
+        "wWpoi1-de6215-d1e116",
+        "wWpoi1-de6215-d1e177",
+        "wWpoi1-de6215-d1e355",
+        "wWpoi1-de6215-d1e372",
+        "wWpoi1-de6215-d1e414",
+        "wWpoi1-de6215-d1e432",
+        "wWpoi1-de6215-d1e484",
+        "wWpoi1-de6215-d1e584"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPUII RI Xχριρο').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e116": {
+    "summary": "States the opponents' two special arguments for Maccabees: the last Apostolic Canon, attributed to Clement, places them in the canon; and Augustine (City of God 18.36; Contra Gaudentium 2.23) says the Church, not the Jews, holds them canonical. Answering the first: the Apostolic Canons have already been stripped of apostolic name and authority; moreover, the canon lists none of the books the Reformed reject except Maccabees, so if it made Maccabees canonical it left the rest apocryphal; and it lists three books of Maccabees, while Papists accept only two. Bellarmine wisely dropped the argument in the Sartorius edition.",
+    "claims": [
+      "The Apostolic Canons have no apostolic authority.",
+      "If the Apostolic Canon made Maccabees canonical, it would leave the other disputed books apocryphal.",
+      "The Apostolic Canon lists three books of Maccabees, while the Papists accept only two."
+    ],
+    "concepts": [
+      "Maccabees",
+      "Apostolic Canons",
+      "Clement",
+      "Augustine",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e397"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e177": {
+    "summary": "Answers Augustine's testimonies and begins Whitaker's own arguments. In City of God 18.36 Augustine uses 'canonical' in a common sense: the Jews did not count these books at all, but the Christian Church holds them canonical in that it reads them publicly and esteems them, though not equally; in the same place Augustine distinguishes them from 'the holy Scriptures which are called canonical' and explains the esteem by the martyrs' wonderful passions, but a truly canonical book is received wholly, not for one part. Augustine also says (City of God 1.20) that the holy canonical books nowhere permit suicide, yet Maccabees praises Eleazar and Razis, whose death Whitaker judges timid, like Cato's, not brave. In Contra Gaudentium Augustine requires that the book be read 'soberly', implying it contains things not defensible by the rule of faith, and says Christ does not bear witness to these books as his witnesses. Then the first two arguments: Jerome attributes the books to Josephus, who lived after Christ and was no prophet (others say Josephus added the dates, as Annius held); and Gregory the Great calls Maccabees non-canonical though published for edification, so within 600 years the Church did not hold them canonical; Innocent and Augustine used 'canonical' in another sense, and Eusebius, Richard of St Victor and Ockham agree.",
+    "claims": [
+      "Augustine calls Maccabees canonical only in the sense that the Church reads and esteems it publicly.",
+      "Augustine himself distinguishes Maccabees from the holy canonical Scriptures.",
+      "A truly canonical book is received entirely, not for the sake of particular passages.",
+      "The canonical Scriptures nowhere permit suicide, but Maccabees praises it, so it is not canonical.",
+      "Razis' suicide was an act of fear, not true fortitude.",
+      "Jerome attributes Maccabees to Josephus, who lived after Christ and was not a prophet.",
+      "Gregory the Great explicitly calls Maccabees non-canonical."
+    ],
+    "concepts": [
+      "Maccabees",
+      "Augustine",
+      "equivocal sense of 'canonical'",
+      "martyrs",
+      "suicide",
+      "Razis",
+      "fortitude",
+      "Josephus",
+      "Gregory the Great",
+      "reading for edification"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e116",
+        "wWpoi1-de2179-d1e578",
+        "wWpoi1-de2895-d1e218"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e355": {
+    "summary": "Third argument: 2 Macc. 12 praises Judas Maccabeus for offering sacrifice for the dead, but he should not be praised for it, since God commanded no such sacrifice; whatever is done in religion without divine command displeases God, and all will-worship (ethelothreskeia) is condemned in Scripture. Whitaker defers fuller treatment of the issue.",
+    "claims": [
+      "God never commanded sacrifice for the dead.",
+      "Whatever is done in religion without divine command displeases God.",
+      "Self-chosen worship is always condemned in Scripture.",
+      "A book that praises an uncommanded rite is not canonical."
+    ],
+    "concepts": [
+      "sacrifice for the dead",
+      "prayer for the dead",
+      "will-worship",
+      "regulative principle of worship",
+      "Maccabees",
+      "purgatory"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e372"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e372": {
+    "summary": "Fourth argument: the sacrifice was offered for soldiers who had polluted themselves with idolatry and sacrilege by hiding idol offerings from Jamnia under their clothes, and the author says they fell for this sin. Papists themselves hold that no sacrifice is to be offered for those who died in mortal sin. Bellarmine's suggestion, from Lyra, that Judas piously supposed they repented at the moment of death is a mere conjecture, and even if probable, no public sacrifice should have been offered for idolaters without certain evidence of their repentance.",
+    "claims": [
+      "The soldiers for whom Judas offered sacrifice died in the mortal sin of idolatry.",
+      "By Papist doctrine itself, no sacrifice should be offered for those who die in mortal sin.",
+      "The supposition that the soldiers repented at death is unfounded and would not justify a public sacrifice."
+    ],
+    "concepts": [
+      "sacrifice for the dead",
+      "mortal sin",
+      "idolatry",
+      "deathbed repentance",
+      "Bellarmine",
+      "Lyra"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e355"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e414": {
+    "summary": "Fifth argument: the Holy Spirit is never accustomed to epitomize the history of a profane author, but 2 Maccabees (ch. 2) condenses the five books of Jason of Cyrene, an uncertain person whom no one calls a prophet. Such an abridgment cannot be counted among the canonical Scriptures.",
+    "claims": [
+      "The Holy Spirit does not abridge the works of profane authors.",
+      "Second Maccabees is an epitome of Jason of Cyrene, who was not a prophet, so it is not canonical."
+    ],
+    "concepts": [
+      "epitome",
+      "Jason of Cyrene",
+      "Maccabees",
+      "prophetic authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e584"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e432": {
+    "summary": "Sixth argument: 2 Macc. 2 tells of the sacred fire, ark, tabernacle and altar hidden by Jeremiah on a mountain, to be revealed when God gathers his people, but nothing of this is in Jeremiah, and after the Babylonian captivity the Jews neither had nor found these things. The Papist reply that the promise refers to Christ's coming or the conversion of the Jews before the end is a vain conjecture. Canonical history refutes the story: Jeremiah was in prison until the city fell (Jer. 37-38), so he could not remove them while city and Temple stood, and after its capture the Chaldeans burned the Temple and carried off all precious vessels (2 Kgs 25; Jer. 52). The paragraph ends on an unanswered question about the 'descriptions of Jeremiah' mentioned at the start of the chapter, without closing punctuation.",
+    "claims": [
+      "The story of Jeremiah hiding the ark and altar is not found in Jeremiah.",
+      "The promise that these would be revealed at the people's regathering was not fulfilled.",
+      "Canonical history shows Jeremiah could not have hidden the ark, since he was imprisoned until the city fell and the Chaldeans carried off the Temple treasures."
+    ],
+    "concepts": [
+      "ark of the covenant",
+      "Jeremiah",
+      "Maccabees",
+      "conflict with canonical history",
+      "Babylonian captivity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e414"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e484": {
+    "summary": "Seventh argument: the books contain discrepancies. (1) Antiochus Epiphanes dies of grief in bed at Babylon (1 Macc. 6), is cut to pieces in the temple of Nanea (2 Macc. 1), and dies of worms in the mountains abroad (2 Macc. 9): one man cannot die three deaths. Cano's view that these are different Antiochi is refuted by the history, and Bellarmine's harmonization concedes the Babylonian death, which contradicts both accounts in 2 Maccabees. (2) Judas is killed in year 152 (1 Macc. 9) yet writes a letter in year 188 (2 Macc. 1), thirty-six years after his death. (3) The purification of the Temple precedes Antiochus' death in 1 Maccabees but follows it in 2 Maccabees. (4) Lysias is appointed by Antiochus Eupator in 2 Maccabees but had governed long before and installed Eupator in 1 Maccabees.",
+    "claims": [
+      "The books of Maccabees give three incompatible accounts of the death of Antiochus Epiphanes.",
+      "The books of Maccabees contradict each other on the dates of Judas' death and the purification of the Temple, and on Lysias' appointment.",
+      "Bellarmine's harmonization concedes the Babylonian death and so cannot save 2 Maccabees.",
+      "More credit is due to 1 Maccabees than to 2 Maccabees."
+    ],
+    "concepts": [
+      "internal contradiction",
+      "Antiochus Epiphanes",
+      "chronology",
+      "harmonization",
+      "Maccabees",
+      "Bellarmine",
+      "Melchior Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e432",
+        "wWpoi1-de4720-d1e214"
+      ]
+    }
+  },
+  "wWpoi1-de6215-d1e584": {
+    "summary": "Eighth argument: 2 Maccabees shows it was written by a human spirit. First, at its end the author asks the readers' pardon, which is wholly foreign to the Holy Spirit, who always writes truly and as it should be written. To the objection that Paul calls himself 'unskilled in speech' (2 Cor. 11:6), Whitaker answers that Paul speaks according to the false apostles' estimate, who despised his plain style, as Oecumenius, Aquinas, Lyra and Catharinus interpret; Cano's claim that the Spirit may assist a writer who speaks humanly out of modesty insults the Spirit. Second, the author calls the epitome toilsome and full of sweat, but nothing is laborious to the Holy Spirit, who is God. Against Bellarmine's distinction between prophets, to whom God dictated, and historians, who laboured to investigate (Luke 1:3), Whitaker grants that inspired historians were diligent but denies their writing was laborious, since Luke had the Spirit as fully as John in the Apocalypse; and abridging Jason would not be difficult anyway. He concludes that everything in the book is human. The paragraph ends without closing punctuation ('humana omnia').",
+    "claims": [
+      "An author who asks the reader's pardon is not writing by the Holy Spirit.",
+      "Paul's 'unskilled in speech' reflects the false apostles' judgment, not a confession of deficiency.",
+      "The Holy Spirit always writes as well as can be written, and nothing is laborious to it.",
+      "Inspired historians were diligent, but their writing was not laborious, because they wrote with the Spirit.",
+      "Luke wrote his history with the Holy Spirit just as fully as John wrote the Apocalypse.",
+      "Second Maccabees is entirely a human work."
+    ],
+    "concepts": [
+      "inspiration",
+      "human spirit versus Holy Spirit",
+      "modesty topos",
+      "Paul's rhetoric",
+      "historical diligence",
+      "Maccabees",
+      "Bellarmine",
+      "Melchior Cano",
+      "Catharinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6215-d1e414",
+        "wWpoi1-de6065-d1e120",
+        "wWpoi1-de1627-d1e531"
+      ]
+    }
+  }
+}

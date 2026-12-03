@@ -1,0 +1,142 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e16708": {
+    "summary": "Chapter 17 refutes the Papists' arguments for holding public prayers and offices in Latin only: (1) the majesty of divine offices needs a grave language and mysteries must not be profaned before the vulgar (Dionysius, Basil, the Rheims annotators); (2) the people stood outside while the priest offered incense (Lev 16:17; Luke 1:10); (3) Hosius: piety declined where vernacular worship came in; (4) Harding: much of Asia Minor worshipped in Greek without understanding it (Lycaonian, Acts 2); (5) the three languages of the cross. Whitaker answers that holiness lies in things, not languages; the Gospel was preached in all tongues at Pentecost; sacraments are instituted to teach and must be explained to the people, who are not swine; the Levitical rite was commanded and typical, now abolished; abuse is no reason to withhold, and true religion flourishes in the Reformed churches; Lycaonian and other Asian tongues were Greek dialects; and the title on the cross was for publicity, not consecration.",
+    "claims": [
+      "No language is holier than another; holiness is in the things, not the tongue.",
+      "The sacraments must be explained to the people, not hidden from them.",
+      "Old Testament typical rites give no warrant for worship in an unknown tongue.",
+      "Nothing should be attempted in religion without God's command.",
+      "The arguments for Latin-only worship fail."
+    ],
+    "concepts": [
+      "sacra vernacula",
+      "lingua Latina",
+      "mysteria",
+      "sacramenta",
+      "typus",
+      "liturgia"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e16708-d1e109",
+        "wWpoi1-e16708-d1e116",
+        "wWpoi1-e16708-d1e283",
+        "wWpoi1-e16708-d1e398",
+        "wWpoi1-e16708-d1e501"
+      ]
+    }
+  },
+  "wWpoi1-e16708-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, wholly garbled ('CAPUTTTTIII gugagaisu BiaAPT I'); the chapter gives the Papists' arguments for Latin worship.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16708-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e16708-d1e116": {
+    "summary": "First argument: the majesty of divine offices requires a graver language than any vernacular. Replies: there is no greater holiness or dignity in one language than another; gravity and holiness lie in the things, not in the language; the Gospel, the holiest thing, was proclaimed in all tongues at Pentecost. Bellarmine adds that mysteries must not be communicated to the vulgar (Dionysius, Basil; Rheims). Replies: Christ and the apostles never ordered the mysteries hidden from the people; sacraments are instituted to instruct the senses, and Paul treats the Corinthians as judges of them (1 Cor 10:15); without knowing their meaning, baptism and the supper would seem ridiculous; hiding them is antichristian, to make the people stupefied. Dionysius (not the Areopagite) means only that holy things are not to be cast to unbelievers and profane (Matt 7:6), as Maximus explains; laymen are not swine. Same answer to Basil; Chrysostom and Gregory are irrelevant. The Rheims note is cited as on '1 Cor. cap. 24' (for 14).",
+    "claims": [
+      "Holiness and majesty lie in the things, not in any language.",
+      "The sacraments are instituted to teach and must be explained to the whole people.",
+      "Concealing the mysteries from the people is antichristian.",
+      "The rule not to give holy things to dogs concerns unbelievers, not the faithful laity.",
+      "The Dionysian writings are not by the Areopagite."
+    ],
+    "concepts": [
+      "lingua sacra",
+      "mysteria",
+      "sacramenta",
+      "laici",
+      "Dionysius Areopagita",
+      "disciplina arcani"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16708-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e16708-d1e283": {
+    "summary": "Second argument: Lev 16:17 and Luke 1:10 show the people outside while the priest prayed, neither hearing nor understanding. Replies: that was by express command, and they can produce no command for Latin liturgy, while nothing in religion is to be attempted without a command; it was a type of Christ entering heaven to intercede, and types are abolished; and when the priest spoke to the people he spoke intelligibly, whereas papist priests perform their rites in a foreign tongue before the people. Third argument, run into the same paragraph (Hosius): religion decreased where the vernacular was used in offices. Replies: even granted, many becoming worse would not justify Latin, for the Gospel too hardens some (a savour of death unto death) and must still be preached, unless the vernacular were shown to be the cause; and it is false: superstition has decreased but true religion flourishes more in the Reformed churches.",
+    "claims": [
+      "Nothing in religion is to be attempted without God's command.",
+      "Old Testament types have been abolished in Christ.",
+      "That some grow worse is no reason to withdraw intelligible worship, as it is no reason to stop preaching the Gospel.",
+      "Superstition is not piety; true religion flourishes more in the Reformed churches."
+    ],
+    "concepts": [
+      "typus",
+      "mandatum Dei",
+      "sacerdotium Christi",
+      "superstitio",
+      "Ecclesia reformata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16708-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e16708-d1e398": {
+    "summary": "Fourth argument (Harding against Jewel): much of Asia Minor worshipped in Greek, which not all understood. Replies: the major (that all Asia Minor used Greek in worship) is unproven, so the syllogism has only particulars; the Lycaonians of Acts 14:11 spoke a Greek dialect, since Paul preached to them in Greek and was understood, and their bishop Amphilochius wrote Greek; the peoples of Acts 2 used dialects, as Galileans and Judeans did. Paul wrote Greek to Ephesus, Galatia and Colossae; Polycarp, Gregory of Nyssa and Basil wrote Greek; Jerome says the whole East spoke Greek.",
+    "claims": [
+      "The peoples of Asia Minor understood Greek.",
+      "Lycaonian was a Greek dialect, not a different language.",
+      "There is no evidence that any ancient church worshipped in a language its people did not understand."
+    ],
+    "concepts": [
+      "lingua Graeca",
+      "dialectus",
+      "Asia minor",
+      "sacra vernacula"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16708-d1e283"
+      ]
+    }
+  },
+  "wWpoi1-e16708-d1e501": {
+    "summary": "Fifth argument: three languages were sanctified on the cross, so only these should be used in public offices. Replies: the title was trilingual to spread the news of Christ's death, not to consecrate languages; the argument is allegorical and proves nothing; Cajetan says the three represented all languages, which would rather let all tongues celebrate Christ's death. The adversaries have no other argument of weight.",
+    "claims": [
+      "The trilingual title on the cross did not consecrate three languages for worship.",
+      "Allegorical arguments prove nothing by themselves."
+    ],
+    "concepts": [
+      "titulus crucis",
+      "tres linguae",
+      "allegoria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e16708-d1e398"
+      ]
+    }
+  }
+}

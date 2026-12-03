@@ -1,0 +1,119 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de7812": {
+    "summary": "Chapter 3, on the Septuagint. Whitaker surveys the Chaldee paraphrases and the Greek versions, of which the Septuagint is the most famous; he judges it the first Greek version, made about 300 years before Christ, and of the whole OT, not only the Law. Its authority, though great, can be no more than that of a translation: the miracles of its making are fables, the translators were interpreters not prophets. The Greek now extant is either not the Septuagint or so corrupt (chronologies, Methuselah outliving the flood, Jonah's 'three days') as to have little authority, which shows the Hebrew to be the norm.",
+    "claims": [
+      "The Septuagint was the first Greek translation and covered the whole OT.",
+      "Its authority cannot exceed that of a translation; it is not inspired.",
+      "The miraculous accounts of its origin are not credible.",
+      "The Greek OT now extant is either not the Septuagint or badly corrupted."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "versio",
+      "inspiratio",
+      "authoritas versionis",
+      "paraphrasis Chaldaica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de7812-d1e109",
+        "wWpoi1-de7812-d1e122",
+        "wWpoi1-de7812-d1e244",
+        "wWpoi1-de7812-d1e325"
+      ]
+    }
+  },
+  "wWpoi1-de7812-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, heavily garbled: evidently '[Caput 3, de versione] interpretum septuaginta', 'On the version of the Seventy interpreters'.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7812-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de7812-d1e122": {
+    "summary": "Surveys the early translations of the Hebrew. The Chaldee paraphrases (Onkelos on the Pentateuch; Jonathan and Joseph on the rest) have great authority. Among the Greek versions the Septuagint, made by the 72 for Ptolemy Philadelphus, is the most famous (Epiphanius, Eusebius, Justin, Aristeas, whose book Vives thinks a forgery). Whitaker rejects Clement's claim that Plato read a Greek Scripture (Demetrius would have known of it) and dates the Septuagint after Plato, about 300 BC, with Theodoret. Against Josephus and Jerome, who limit it to the Law, he holds the more probable view that the whole OT was translated: the king's motive, the reported speed, and Chrysostom's and Theodoret's reports of the prophets kept in the Serapeum.",
+    "claims": [
+      "The Chaldee paraphrases are of great authority.",
+      "The Septuagint is the first Greek version, made about 300 years before Christ.",
+      "Plato did not read a Greek Scripture.",
+      "The Seventy probably translated the whole OT, not only the Pentateuch."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "paraphrasis Chaldaica",
+      "Aristeas",
+      "Ptolemaeus Philadelphus",
+      "versio Graeca"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7812-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-de7812-d1e244": {
+    "summary": "Weighs the Septuagint's authority. The Fathers prized it highly: Epiphanius calls the translators prophets; Augustine and Irenaeus relate the miracle of identical independent translations. Whitaker grants the version deserved great authority but, with Jerome, rejects the miracles as fables. Whatever its authority, it cannot exceed that of a translation; those who make it inspired (theopneustos) and equal to the authentic Scriptures attribute too much, for an interpreter is not a prophet. Jerome called them interpreters, not prophets, and often criticised the Septuagint as faulty in itself, not merely through copyists.",
+    "claims": [
+      "The Septuagint deserved great authority but is not equal to the authentic Scriptures.",
+      "The stories of the translators' miraculous agreement are not credible.",
+      "An interpreter is not a prophet, so a translation cannot be divinely inspired.",
+      "Jerome judged the Septuagint faulty in itself."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "inspiratio",
+      "interpres et propheta",
+      "authoritas versionis",
+      "miracula"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7812-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-de7812-d1e325": {
+    "summary": "Argues that the Greek OT now in hand is either not the Septuagint or hopelessly corrupt. Aristeas says the Septuagint agreed closely with the Hebrew; ours departs from it widely, especially in the Psalms. One cannot reply that the Hebrew is corrupt, for even the Papists do not claim the Greek is purer, which would condemn the Vulgate, closer to the Hebrew. Clear errors: the antediluvian and postdiluvian chronologies (2242 vs 1656 years; 1072 vs 292), Adam's age at Seth's birth, Methuselah surviving the flood by 14 years though not in the ark, and Jonah 3's 'three days' for forty, which Augustine defended by an invented mystery. Hence the Greek is either not the Seventy's or so depraved as to have very little authority; even Jerome lacked a pure Septuagint. The numerals in the OCR are partly garbled ('7po' for the 790-year difference).",
+    "claims": [
+      "The extant Greek OT diverges greatly from the Hebrew, unlike the original Septuagint.",
+      "The Hebrew numbers are truer than the Greek, as all concede.",
+      "The Greek contains manifest errors (Methuselah after the flood; three days for forty in Jonah).",
+      "The extant Greek is either not the Septuagint or so corrupt as to have little authority."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "corruptio textus",
+      "chronologia",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7812-d1e244"
+      ]
+    }
+  }
+}

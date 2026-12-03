@@ -1,0 +1,112 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de8316": {
+    "summary": "Chapter 5, on the Greek edition of the New Testament. Whitaker holds the whole NT written in Greek, with the possible exceptions of Matthew and Hebrews. He reports the patristic testimony to a Hebrew Matthew, doubts it (the Jews then spoke Syriac; the Fathers' 'Hebrew' means that dialect), and concludes that Matthew and Hebrews were more probably written in Greek; in any case the Greek of both is authentic, since the Hebrew is lost and the Greek was approved by the apostles. God chose Greek, the most widely known language, to spread the Gospel to all nations.",
+    "claims": [
+      "The NT was written in Greek.",
+      "The Greek Matthew and Hebrews are authentic in any case.",
+      "Matthew and Hebrews were more probably written in Greek than Hebrew.",
+      "God chose Greek to communicate the Gospel to all nations."
+    ],
+    "concepts": [
+      "Novum Testamentum",
+      "lingua Graeca",
+      "Evangelium Matthaei",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de8316-d1e109",
+        "wWpoi1-de8316-d1e116",
+        "wWpoi1-de8316-d1e171",
+        "wWpoi1-de8316-d1e180"
+      ]
+    }
+  },
+  "wWpoi1-de8316-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, garbled in the OCR ('CAPUII QeUueCeCUU I'); evidently Caput 5, on the Greek edition of the NT.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8316-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de8316-d1e116": {
+    "summary": "Opens the second part (the Greek NT). The NT is wholly Greek, except perhaps Matthew and Hebrews. Hosius says only Matthew was Hebrew, as Jerome does in the preface to the Gospels, while Jerome's Catalogue says Paul wrote Hebrews in Hebrew, translated by Barnabas, Luke or Clement. However that may be, the Greek Matthew and Hebrews are authentic: no Hebrew originals survive, and the Greek appeared, was received and was approved while apostles lived. Jerome says the Hebrew Matthew was kept at Caesarea. The paragraph ends introducing Nazianzen's verses, quoted in the next paragraph.",
+    "claims": [
+      "The whole NT was written in Greek, Matthew and Hebrews perhaps excepted.",
+      "The Greek of Matthew and Hebrews is authentic, having been approved by the apostles."
+    ],
+    "concepts": [
+      "Novum Testamentum",
+      "lingua Graeca",
+      "Evangelium Matthaei",
+      "Epistola ad Hebraeos",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8316-d1e171"
+      ]
+    }
+  },
+  "wWpoi1-de8316-d1e171": {
+    "summary": "Quotes Nazianzen's line that Matthew wrote Christ's miracles for the Hebrews and interprets it as testimony that Matthew wrote in Hebrew. The quotation completes the sentence begun at the end of the previous paragraph. The Greek is garbled in the OCR.",
+    "claims": [
+      "Nazianzen testifies that Matthew wrote for the Hebrews, i.e. in Hebrew."
+    ],
+    "concepts": [
+      "Evangelium Matthaei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8316-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de8316-d1e180": {
+    "summary": "Weighs the question of a Hebrew Matthew. Irenaeus and the Fathers say Matthew wrote in Hebrew, the translator unknown; Athanasius names James without proof. But in Christ's time the Jews spoke Syriac, so Widmanstadt, Guido Fabricius and now 'our Jesuit' (Bellarmine) say Syriac, and the Fathers' 'Hebrew' means that mixed dialect, though Jerome thought pure Hebrew. Whitaker leaves the matter uncertain and judges it more likely that Matthew and Hebrews were written in Greek, known also to the Jews, as James and Peter wrote to Jews in Greek; the Hebrew copies now extant are spurious. God willed the NT in Greek, then the most widespread language (Cicero, Pro Archia), to bring the Gospel to all nations and refute Greek idolatry and philosophy: as the OT was in the church's own tongue, the NT was in the common one.",
+    "claims": [
+      "The patristic tradition of a Hebrew Matthew is not well founded.",
+      "The Jews of Christ's time spoke Syriac, a mixture of Hebrew and Chaldee.",
+      "It is more probable that Matthew and Hebrews were written in Greek.",
+      "Extant Hebrew copies of Matthew and Hebrews are not genuine.",
+      "God chose Greek as the most widely known language to propagate the Gospel among all nations."
+    ],
+    "concepts": [
+      "Evangelium Matthaei",
+      "lingua Syriaca",
+      "lingua Graeca",
+      "providentia",
+      "Novum Testamentum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8316-d1e116",
+        "wWpoi1-de8316-d1e171"
+      ]
+    }
+  }
+}

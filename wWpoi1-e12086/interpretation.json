@@ -1,0 +1,355 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e12086": {
+    "summary": "Chapter 11 defends Calvin's criticism of the Vulgate Psalter (Antidote to Trent) against Bellarmine. The Vulgate Psalms are not Jerome's but an anonymous Latin made from the Greek, a daughter of the LXX kept only by custom; yet Trent made this stream of a stream the authentic Psalter instead of the Hebrew of David and the prophets. Whitaker examines Bellarmine's defence of thirteen passages (Ps 2:12 'apprehendite disciplinam' for 'kiss the son'; Ps 4:3; 32:4; 32:9; 38:8; 68:7, 7b, 12–14, 17, 19, 23, 28; 132:15 'viduam' for 'victum'), showing that Bellarmine's rule (any non-impious sense will do) betrays the translator's duty to render the Spirit's words, and that his and Genebrard's expositions are forced. Psalm 90 alone has more errors than verses, and Amerbach and Lindanus confirm that the Latin and the present Greek Psalter are not trustworthy.",
+    "claims": [
+      "The Vulgate Psalter is a translation of the Greek, not of the Hebrew, and is not Jerome's.",
+      "It is irrational to make authentic a version derived from a derived version rather than its Hebrew source.",
+      "A translator must render the words the Spirit wrote, not substitute some tolerable sense.",
+      "The Vulgate Psalter contains innumerable errors, more in Psalm 90 than verses.",
+      "Errors are not to be kept merely because the church has long read and sung them."
+    ],
+    "concepts": [
+      "Psalterium",
+      "Vulgata",
+      "Septuaginta",
+      "veritas Hebraica",
+      "officium interpretis",
+      "consuetudo"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e12086-d1e109",
+        "wWpoi1-e12086-d1e116",
+        "wWpoi1-e12086-d1e207",
+        "wWpoi1-e12086-d1e244",
+        "wWpoi1-e12086-d1e300",
+        "wWpoi1-e12086-d1e359",
+        "wWpoi1-e12086-d1e418",
+        "wWpoi1-e12086-d1e444",
+        "wWpoi1-e12086-d1e479",
+        "wWpoi1-e12086-d1e540",
+        "wWpoi1-e12086-d1e669",
+        "wWpoi1-e12086-d1e706",
+        "wWpoi1-e12086-d1e726",
+        "wWpoi1-e12086-d1e752",
+        "wWpoi1-e12086-d1e794",
+        "wWpoi1-e12086-d1e846"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, wholly garbled in the OCR ('CAPTTTIII ECCAAAPTTI'); the chapter treats the Vulgate Psalter defended by Bellarmine against Calvin.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e116": {
+    "summary": "Introduces Bellarmine's defence of the Latin Psalter against Calvin. No one but the patron of a lost cause could hold it authentic and uncorrupt: it was made from the Greek, not the Hebrew, by an unknown author, not Jerome. Why not make its Greek parent authentic instead? Jerome laboured on the Psalms as much as elsewhere, but his Psalter was not received because the old version was entrenched by use; it was kept as commoner, not better, and by the same reasoning the old version would now be authentic everywhere had custom kept it. Trent passed over the Hebrew of David, Moses, Asaph and Solomon and the LXX (which itself corrupted the Hebrew in many places) for a still more polluted Latin derived from a stream; the errors will show the council's temerity.",
+    "claims": [
+      "The Vulgate Psalter was made from the Greek by an unknown author.",
+      "It was retained because of custom, not because it was better than Jerome's.",
+      "Trent made authentic a version twice removed from the Hebrew source."
+    ],
+    "concepts": [
+      "Psalterium",
+      "Vulgata",
+      "consuetudo",
+      "fontes et rivuli",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e207": {
+    "summary": "First place, Ps 2:12 'apprehendite disciplinam' for the Hebrew 'kiss (adore) the son'. Bellarmine says the sense is rightly rendered, since acknowledging the Son as Messiah means receiving his doctrine. Whitaker: an interpreter may not change words and plead that he gave the sense; what the God-breathed words demand must be rendered. The sense is not the same, for consequent things are not identical; and the version robs us of a splendid testimony to Christ's divine nature and rule against his enemies. The text gives 'Psal. 7.' for Ps 2.",
+    "claims": [
+      "A translator may not change the words and claim to have kept the sense.",
+      "'Kiss the son' in Ps 2:12 is a testimony to Christ's divinity and kingship, lost in the Vulgate."
+    ],
+    "concepts": [
+      "translatio verbalis",
+      "testimonium de Christo",
+      "filius Dei",
+      "officium interpretis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e244": {
+    "summary": "Second place, Ps 4:3 'usque quo gravi corde?' for 'how long will you turn my glory into shame?'. Bellarmine suggests the Hebrew is corrupt and the sense the same. Whitaker: the Hebrew is as in Jerome's time; the LXX misread and the Latin followed; Isaac answered Lindanus' cavils. The sense differs greatly: David, not God, complains of his enemies; Bellarmine's reading (God calling the heavy-hearted his glory) is absurd, and Genebrard's is better.",
+    "claims": [
+      "The Hebrew of Ps 4:3 is uncorrupted, as Jerome's Psalter shows.",
+      "The speaker in Ps 4:3 is David complaining of his enemies, not God."
+    ],
+    "concepts": [
+      "veritas Hebraica",
+      "Septuaginta",
+      "expositio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e207"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e300": {
+    "summary": "Third place, Ps 32(31):4 'conversus sum in aerumna mea, dum configitur spina' for 'my moisture is turned into the drought of summer'. Bellarmine pleads that it was translated from the Greek and that the Hebrew may have a scribal error. Whitaker: being from the Greek accuses rather than excuses it; no one else (not even Genebrard) dares call the Hebrew corrupt here; the Hebrew is clear, the Latin ungrammatical ('dum configitur spina'), and Bellarmine's gloss 'turned to repentance' is supported neither by Jerome nor Genebrard.",
+    "claims": [
+      "A version made from the Greek has less authority than the Hebrew.",
+      "Imputing scribal corruption to the Hebrew to excuse the Latin is baseless."
+    ],
+    "concepts": [
+      "veritas Hebraica",
+      "versio ex Graeco",
+      "corruptio fontium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e359": {
+    "summary": "Fourth place, Ps 32(31):9 'in chamo et fraeno maxillas eorum astringe, qui non approximant ad te' for 'whose mouth must be held with bit and bridle, lest they come near you'. Bellarmine appeals to the LXX, Jerome and all the Fathers. Replies: the LXX often departs from the Hebrew; Jerome left the old version as tolerable, not unimprovable; the Fathers followed the worn version, made worse from poor Greek. The prophet warns us not to be like senseless horses; the old version makes God command David to bridle those who do not approach, an exposition foreign to the prophet's mind.",
+    "claims": [
+      "The agreement of the LXX and the Fathers does not justify a rendering contrary to the Hebrew.",
+      "Ps 32:9 warns men not to be irrational like horses and mules."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "consensus Patrum",
+      "expositio",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e300"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e418": {
+    "summary": "Fifth place, Ps 38(37):8 'lumbi mei impleti sunt illusionibus'. Bellarmine says the Hebrew word means burning as well as shame and takes it of lust producing illusions. Whitaker rejects this; Genebrard better understands diseases for which David was mocked: his loins are filled with a grievous disease.",
+    "claims": [
+      "Ps 38:8 refers to David's grievous disease, not to lustful illusions."
+    ],
+    "concepts": [
+      "expositio",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e359"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e444": {
+    "summary": "Sixth place, Ps 68(67):7 'qui inhabitare facit unius moris in domo' for 'who sets the solitary in families'. Bellarmine says the Hebrew admits several senses; Whitaker says it has one plain true sense: God enriches the lonely and destitute so that they have households. The Hebrew word means solitary, not 'of one manner' (LXX monotropous); expositions about likeness of morals are true but beside the point.",
+    "claims": [
+      "The words of Scripture have one true sense.",
+      "Ps 68:7 praises God for giving the solitary a household."
+    ],
+    "concepts": [
+      "sensus unicus",
+      "expositio",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e418"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e479": {
+    "summary": "Seventh place, Ps 68(67):7b 'qui habitant in sepulchris' for 'the rebellious dwell in a parched land'. Bellarmine says the translator expressed the horror of the desert; Whitaker objects to Bellarmine's assumption that any non-heretical sense satisfies the interpreter's office, and says the psalm speaks of God thrusting rebels into dry places, not of the Exodus desert. The whole verse ('educit vinctos in fortitudine… qui exasperant') is confused; Genebrard even turns the punishment into a blessing, which would let one draw anything from Scripture.",
+    "claims": [
+      "A translation that conveys a non-absurd sense foreign to the Spirit's meaning is not acceptable.",
+      "Ps 68:7 teaches that God frees prisoners while the rebellious dwell in a parched land."
+    ],
+    "concepts": [
+      "officium interpretis",
+      "mens Spiritus Sancti",
+      "expositio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e444"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e540": {
+    "summary": "Eighth place, Ps 68(67):12–14 ('Rex virtutum dilecti dilecti… si dormiatis inter medios cleros, pennae columbae deargentatae'), which Calvin called riddles no Oedipus could solve. Whitaker ridicules Bellarmine's exposition (God gives preachers to divide the spoils for the beauty of his house; preachers sleeping between two lots, action and contemplation), which imports words from the previous verse, reads 'speciei' as 'ad speciem' in un-Latin fashion, and makes preachers useless; Genebrard's alternative is also strained, and Genebrard admits the place has been the cross of all interpreters. Bellarmine denies 'cleros' can mean pots, against Genebrard himself. The Hebrew, rendered by Pagninus and Montanus ('kings of armies fled… she who dwelt at home divided the spoil; though you lie among the pots, you shall be as the wings of a dove'), poses no such difficulty.",
+    "claims": [
+      "The Vulgate of Ps 68:12–14 is unintelligible.",
+      "Bellarmine's and Genebrard's expositions of it are forced.",
+      "The Hebrew text is clear where the Latin is obscure."
+    ],
+    "concepts": [
+      "obscuritas",
+      "expositio",
+      "veritas Hebraica",
+      "perspicuitas Scripturae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e479"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e669": {
+    "summary": "Ninth place, Ps 68(67):17 'ut quid suspicamini montes coagulatos?' for 'why do you envy the fat mountains of God?'. Bellarmine argues that the Hebrew word is a hapax, so the LXX must be preferred. Whitaker: then why did Jerome, Vatablus, Pagninus and Montanus translate otherwise? And what does 'suspecting curdled mountains' mean? Bellarmine conceals the sense.",
+    "claims": [
+      "The rarity of a Hebrew word does not make the LXX authoritative.",
+      "The Vulgate rendering of Ps 68:17 is meaningless."
+    ],
+    "concepts": [
+      "Septuaginta",
+      "hapax legomenon",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e540"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e706": {
+    "summary": "Tenth place, Ps 68(67):19 'etenim non credentes inhabitare Dominum Deum', which agrees neither with the Hebrew nor with the Greek from which it derives; the Greek ends the sentence after 'to dwell' and begins anew with 'the Lord God is blessed'. Ambiguity and obscurity alone would suffice to condemn it.",
+    "claims": [
+      "The Vulgate of Ps 68:19 departs even from the Greek it was made from."
+    ],
+    "concepts": [
+      "versio ex Graeco",
+      "obscuritas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e669"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e726": {
+    "summary": "Eleventh place, Ps 68(67):23 'convertam in profundum maris' where the Hebrew means the opposite, 'I will bring back from the depths of the sea'. Bellarmine admits the error and says some copies read 'in profundis'; then why did the Louvain censors prefer the false reading?",
+    "claims": [
+      "The Vulgate inverts the sense of Ps 68:23, as Bellarmine admits."
+    ],
+    "concepts": [
+      "Lovanienses",
+      "errores"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e706"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e752": {
+    "summary": "Twelfth place, Ps 68(67):28 'Benjamin adolescentulus in mentis excessu', which Bellarmine takes of Paul (of Benjamin, rapt in ecstasy) and, since the Hebrew means 'their ruler', of Paul as prince of the Gentile church. Whitaker: David is not speaking of Paul; Jerome, Aquila, Theodotion and the moderns render 'ruler', none 'in ecstasy'; the Hebrew word cannot mean both, so either the Protestant or the old Latin version errs.",
+    "claims": [
+      "Ps 68:28 does not speak of Paul's ecstasy.",
+      "A Hebrew word cannot carry both incompatible meanings Bellarmine assigns it."
+    ],
+    "concepts": [
+      "expositio",
+      "sensus unicus",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e726"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e794": {
+    "summary": "Thirteenth place, Ps 132(131):15 'viduam eius benedicens benedicam' for 'her provision'. Bellarmine admits the error but would not change it because the church has always read and sung 'viduam'. Whitaker: are errors defended by age? Can bad renderings never be changed once established by use? The Hebrew, Jerome, Symmachus, Chrysostom and Theodoret show 'victum'; the error arose from Greek copies reading 'chēran' for 'thēran'. Calvin's few examples are little compared with all the errors in the old Psalter.",
+    "claims": [
+      "Errors in the church's text must not be retained on account of long usage.",
+      "Ps 132:15 promises provision, not blessing on widows; the error arose from a Greek misreading."
+    ],
+    "concepts": [
+      "consuetudo",
+      "emendatio",
+      "errores",
+      "usus Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e752"
+      ]
+    }
+  },
+  "wWpoi1-e12086-d1e846": {
+    "summary": "Collates Psalm 90 (Vulgate 89) verse by verse with the Hebrew (vv. 3, 5, 8, 9–10, 11–12, 16), showing the Latin, following the LXX, often unintelligible or different in sense; there are more errors in the psalm than its seventeen verses. The Hebrew is the same as Jerome read. So the Papists sing not David's psalms but the errors of Greek and Latin translators. Against Bellarmine's appeal to Pellican, Whitaker cites Amerbach (the Latin Psalter of unknown author often departs from the Greek) and Lindanus (the present Greek Psalter is Symmachus', not the LXX, and the Latin was made by some Greekling), against Genebrard's defence of the Greek as apostolic or Septuagintal.",
+    "claims": [
+      "The Vulgate of Psalm 90 contains more errors than verses.",
+      "The Hebrew text of the Psalms is the same Jerome had.",
+      "What the Papists sing are translators' errors rather than David's psalms.",
+      "Even Catholic scholars (Lindanus) deny the present Greek Psalter is the LXX and judge the Latin made by a Greek."
+    ],
+    "concepts": [
+      "Psalterium",
+      "veritas Hebraica",
+      "Septuaginta",
+      "corruptio Vulgatae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12086-d1e794"
+      ]
+    }
+  }
+}

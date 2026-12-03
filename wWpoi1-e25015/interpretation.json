@@ -1,0 +1,448 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T02:30:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e25015": {
+    "summary": "The third chapter of the fourth question answers the Catholic arguments for Scripture's obscurity, chiefly Bellarmine's five. Whitaker's constant reply is that they prove only what Protestants concede, that some places are difficult and interpretation is needed, not that saving doctrine is obscure or that the people should be kept from Scripture. Against the scriptural arguments (David's prayers for understanding, Christ expounding to the Emmaus disciples, the Ethiopian eunuch, Peter on Paul's hard sayings) he distinguishes inner plerophoria from outward understanding and shows that Peter speaks of 'some things' in the matters Paul treats, not of Paul's letters. Against the Fathers (Irenaeus, Origen, Rufinus, Chrysostom, Ambrose, Jerome, Augustine, Gregory) he grants that Scripture has depths and requires study and prayer, but notes that they also affirm its clear places, and that Bellarmine suppresses Augustine's statement that what is necessary to salvation is not hard to find. Against the argument from reason he holds that the mysteries are obscure in themselves but clearly proposed in Scripture, and that apparent contradictions, ambiguities, Hebraisms and figures are resolved by study and by Scripture itself; against the argument from the many commentaries and Osiander's alleged twenty views of justification he cites Lutheran agreement on essentials; and the appeal to Protestant admissions only shows that the Catholics refute a position no one holds.",
+    "claims": [
+      "The Catholic arguments prove only that some places in Scripture are difficult, which Protestants concede.",
+      "David's prayers for understanding concern inner persuasion (plerophoria), not ignorance of the text.",
+      "The need for interpretation does not mean the people should be kept from Scripture.",
+      "Peter says only that some things are hard to understand in the matters Paul writes of, not that Paul's letters are obscure.",
+      "The Fathers affirm both the depths and the clear places of Scripture; what is necessary to salvation is plainly stated.",
+      "The mysteries of faith are obscure in their nature but clearly proposed in Scripture.",
+      "Apparent contradictions, ambiguities, Hebraisms and figures are resolved by diligent study, and figures often illuminate.",
+      "Lutherans agree on the articles of faith, including justification, whatever their differences on obscure places."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "perspicuity of Scripture",
+      "interpretation",
+      "lay reading of Scripture",
+      "plerophoria",
+      "mysteries of faith",
+      "figurative language",
+      "patristic testimony",
+      "selective quotation"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e25015-d1e109",
+        "wWpoi1-e25015-d1e116",
+        "wWpoi1-e25015-d1e159",
+        "wWpoi1-e25015-d1e234",
+        "wWpoi1-e25015-d1e261",
+        "wWpoi1-e25015-d1e311",
+        "wWpoi1-e25015-d1e406",
+        "wWpoi1-e25015-d1e459",
+        "wWpoi1-e25015-d1e483",
+        "wWpoi1-e25015-d1e527",
+        "wWpoi1-e25015-d1e579",
+        "wWpoi1-e25015-d1e605",
+        "wWpoi1-e25015-d1e657",
+        "wWpoi1-e25015-d1e742",
+        "wWpoi1-e25015-d1e779",
+        "wWpoi1-e25015-d1e840",
+        "wWpoi1-e25015-d1e1091"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and slightly garbled: 'Caput [III], in qua Papistarum argumenta diluuntur', the chapter in which the Papists' arguments are refuted.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e116": {
+    "summary": "Whitaker turns to the opponents' arguments, which, he says, could be omitted because they prove only that some places in Scripture are difficult, which Protestants grant. Costerus lists obscure passages (Christ preaching to the spirits in prison, 1 Pet 3:19; baptism for the dead, 1 Cor 15:29; saved as through fire, 1 Cor 3:15); he could have listed a thousand, but he needed to show that some dogma or article of faith is not plainly set out. Bellarmine offers five arguments, which Whitaker will examine.",
+    "claims": [
+      "The Catholic arguments prove only that some places are difficult, which Protestants concede.",
+      "To refute the Protestant view one must show that some article of faith is not plainly proposed in Scripture."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "articles of faith",
+      "difficult passages",
+      "burden of proof"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-d1e329",
+        "wWpoi1-e25015-d1e159"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e159": {
+    "summary": "Bellarmine's first argument, from Scripture, begins with David: he was ignorant of much, praying in Ps 119 for understanding and opened eyes, and Jerome says that if so great a prophet confessed darkness, how much more we; therefore Scripture is obscure. Whitaker answers that no Protestant denies we must pray constantly with David for God to teach and illuminate us, since knowing words, letters or history is not enough without inner persuasion. David knew the letter and the grammatical and historical sense; he prayed for the inner plerophoria (Luke 1:1) that comes by prayer, and Jerome himself adds that only he who has the key of David can open what is written.",
+    "claims": [
+      "Protestants teach that one must pray constantly for God to illuminate the mind in reading Scripture.",
+      "Knowing the words and history of Scripture is not enough without inward persuasion.",
+      "David prayed not for the outward sense, which he knew, but for inner plerophoria.",
+      "Only Christ, who has the key of David, opens Scripture's meaning inwardly."
+    ],
+    "concepts": [
+      "illumination",
+      "prayer",
+      "plerophoria",
+      "internal and external clarity",
+      "grammatical sense",
+      "key of David"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e116",
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e234": {
+    "summary": "Bellarmine's second text is Luke 24:27: Christ interpreted the Scriptures to his disciples, so they need interpretation. Whitaker replies that no Protestant abolishes interpretation; that the disciples were then stunned and slow to understand; and that even those who grasp the grammatical sense should hear Scripture expounded to understand it better.",
+    "claims": [
+      "Protestants do not deny that Scripture needs interpretation.",
+      "The Emmaus disciples' need of explanation reflects their slowness at that moment.",
+      "Even those who know the grammatical sense profit from hearing Scripture expounded."
+    ],
+    "concepts": [
+      "interpretation",
+      "Emmaus disciples",
+      "preaching",
+      "grammatical sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e159"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e261": {
+    "summary": "Bellarmine's third text is the Ethiopian eunuch (Acts 8), a devout student of Scripture who asked how he could understand without someone to guide him. Whitaker replies that Protestants grant that much is obscure and needs interpretation; that the eunuch, though devout, was unpractised, as his question whether the prophet spoke of himself shows; and that what seems obscure at first becomes easy to the assiduous reader with a pious and pure mind. Jerome, whom Bellarmine cites, speaks of a higher understanding and illumination: the eunuch venerated Jesus unknowingly in the book until Philip showed him, then believed and was baptized.",
+    "claims": [
+      "The eunuch's case proves only that some places need interpretation, which Protestants grant.",
+      "The eunuch's difficulty reflected his inexperience in Scripture.",
+      "What seems obscure at first becomes clear through assiduous reading with a pure mind.",
+      "Jerome speaks of the illumination by which Christ hidden in the letter is revealed."
+    ],
+    "concepts": [
+      "Ethiopian eunuch",
+      "interpretation",
+      "illumination",
+      "diligent reading",
+      "Christ hidden in the letter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e234"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e311": {
+    "summary": "Bellarmine's fourth text is 2 Pet 3:16, which calls some things in Paul's letters hard to understand, not only for the unlearned but absolutely; he adds Augustine's admission that a passage of Paul seemed very difficult. Whitaker replies: Protestants grant some places are hard; Peter says 'some things', not all, implying most are plain; though Peter attacks the unlearned and unstable who twist the Scriptures, he does not bar them from reading; and Peter speaks not of Paul's letters but of 'the things' Paul writes about, the last judgement and the world's end, since the relative refers to the matters (the Vulgate's ambiguous 'in quibus', which Beza clarifies as 'inter quae'). Against the Rheims annotators, who see no difference between 'this author is obscure' and 'there are obscure things in this author', he answers that Peter says only 'some things' and that one can speak clearly of the most difficult matters: creation from nothing, the incarnation, the two natures in one person, the end of the world and the resurrection are beyond our understanding, yet Scripture speaks of them most plainly.",
+    "claims": [
+      "Peter says only that some things in Paul are hard, implying the greatest part is plain.",
+      "Peter does not forbid the unlearned to read Scripture.",
+      "Peter's 'hard things' refer to the subjects Paul treats, such as the last judgement, not to Paul's style.",
+      "An author can speak clearly about the most difficult matters.",
+      "Scripture states the mysteries of creation, incarnation and resurrection plainly though they exceed our understanding."
+    ],
+    "concepts": [
+      "2 Peter 3:16",
+      "obscurity of Scripture",
+      "mysteries of faith",
+      "Vulgate",
+      "Beza",
+      "lay reading of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e261",
+        "wWpoi1-e24381-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e406": {
+    "summary": "Bellarmine's second argument is the consensus of eight Fathers. Whitaker says they could all be passed over, since they say either that some things in Scripture are obscure or that Scripture cannot be rightly understood without the Spirit's inner light, both of which Protestants grant; but he answers each briefly. Irenaeus, after noting obscurities in creation (the source of the Nile, migrating birds, the tides), says that in Scripture we know some things and leave others to God. Whitaker calls this most true: no one grasps all of Scripture, but Protestants speak of necessary things, and Irenaeus's words strike at the proud and curious who claim all knowledge, not at those who confess many abstruse things in Scripture.",
+    "claims": [
+      "The Fathers say only that some things are obscure or that the Spirit's light is needed, which Protestants grant.",
+      "No one understands everything in Scripture in this life.",
+      "The Protestant claim concerns things necessary to salvation.",
+      "Irenaeus rebukes the presumptuous who claim all knowledge, not those who confess Scripture's depths."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "Irenaeus",
+      "necessary to salvation",
+      "curiosity",
+      "obscurity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e116",
+        "wWpoi1-e25015-d1e459"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e459": {
+    "summary": "Origen says that Scripture demands not only study but prayer day and night for the Lamb of Judah to open the sealed book, and elsewhere that Scripture is obscure in many places. Whitaker agrees that study, diligence and constant prayer are required, and calls the Catholics foolish for claiming that Protestants think anyone can read Scripture carelessly and without prayer and still understand it, or that it is nowhere obscure.",
+    "claims": [
+      "Study, diligence and constant prayer are needed to understand Scripture.",
+      "Protestants do not claim Scripture can be understood carelessly or that it has no obscure places."
+    ],
+    "concepts": [
+      "Origen",
+      "prayer",
+      "diligence",
+      "misrepresentation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e406"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e483": {
+    "summary": "Rufinus reports that Basil and Gregory Nazianzen, educated at Athens, set aside the philosophers and devoted years to Scripture, learning it from the Fathers' writings rather than their own presumption; Bellarmine infers Scripture is obscure. Whitaker answers that these men sought not ordinary knowledge but an exact understanding fit for teaching others. Such labour is required of pastors and doctors, but not of the people, for whom it is enough to understand and hold the articles of faith and what is necessary to salvation.",
+    "claims": [
+      "Pastors and doctors must study Scripture with great labour to teach others.",
+      "The people need only understand the articles of faith and what is necessary to salvation.",
+      "The labours of Basil and Nazianzen do not show that Scripture is closed to the people."
+    ],
+    "concepts": [
+      "Rufinus",
+      "Basil",
+      "Gregory Nazianzen",
+      "pastors and people",
+      "articles of faith",
+      "necessary to salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e459"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e527": {
+    "summary": "Chrysostom, on 'search the Scriptures', says Scripture must be dug deep like a hidden treasure. Whitaker replies that this does not show laymen should not read it: Scripture must be read not idly or without faith, as the Jews read it, but with diligence and faith, and to the studious and faithful it is easy. Bellarmine also cites the Opus imperfectum in Matthaeum, which gives two reasons for obscurity: that there be teachers and pupils, and that Scripture not become contemptible if understood by all alike. Whitaker says this is exactly the Protestant view that God left obscurities for good reasons, and irrelevant to the question.",
+    "claims": [
+      "Scripture must be read with diligence and faith, not idly as the Jews read it.",
+      "To the studious and faithful Scripture is easy.",
+      "God left obscurities for just reasons, such as preserving teachers and learners."
+    ],
+    "concepts": [
+      "Chrysostom",
+      "diligence",
+      "faith",
+      "divine pedagogy",
+      "obscurity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e483",
+        "wWpoi1-e24875-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e579": {
+    "summary": "Ambrose (letter to Constantius) calls Scripture a sea with deep senses and prophetic enigmas. Whitaker agrees that Scripture has many obscure senses, but notes that Ambrose immediately adds that it also has sweet and clear rivers and snow-white springs leaping to eternal life, and that its streams are diverse: something to drink first, second and last.",
+    "claims": [
+      "Scripture has both deep places and clear, refreshing ones.",
+      "Ambrose's sea image is balanced by his image of clear rivers and springs."
+    ],
+    "concepts": [
+      "Ambrose",
+      "depths of Scripture",
+      "clear places",
+      "selective quotation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e527"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e605": {
+    "summary": "From Jerome Bellarmine cites three testimonies: that Scripture cannot be learned without a guide showing the way (letter to Paulinus); that Jerome laboured over Scripture and went to Alexandria to consult Didymus (preface to Ephesians); and that the whole of Romans is wrapped in great obscurity (to Algasia). Whitaker grants that Scripture is not perfectly understood without a teacher, that some places are obscure and teachers should be consulted, and that Romans and some books are harder than others; but it does not follow that all is so obscure that the laity should be kept from it, or no one could read it. The paragraph is damaged: a running head is printed mid-sentence, and the end of the first testimony and the beginning of the second are lost.",
+    "claims": [
+      "Scripture is not perfectly understood without a teacher.",
+      "Some books, such as Romans, are harder than others.",
+      "None of this shows that the people should be forbidden to read Scripture."
+    ],
+    "concepts": [
+      "Jerome",
+      "teacher",
+      "Epistle to the Romans",
+      "lay reading of Scripture",
+      "obscurity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e579"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e657": {
+    "summary": "From Augustine Bellarmine cites four testimonies. Whitaker answers each. Augustine says obscurity tames pride and prevents disdain (De doctrina christiana 2.6), but in the same place says the Spirit satisfies our hunger with plainer passages and almost nothing is drawn from obscure ones that is not said plainly elsewhere, and (2.9) that everything concerning faith and morals is found among what is plainly set down. He speaks of the 'wonderful depth' of God's words (Confessions 12.14), true of many places; but as some places are deep enough for an elephant to swim, others are shallow enough for a lamb to wade. To Volusianus he says one could study Scripture from childhood to old age and still progress; but Bellarmine suppressed the next words, that what is necessary to salvation is not reached with such difficulty, and that Scripture speaks like a familiar friend to the hearts of learned and unlearned alike, feeding with what is plain and exercising with what is hidden. Finally Augustine confesses he does not know more than he knows, an honest confession that does not deny the necessary things are known and easily understood. The paragraph is badly garbled by OCR.",
+    "claims": [
+      "Almost nothing is drawn from Scripture's obscure places that is not said plainly elsewhere.",
+      "Everything concerning faith and morals is found in the plain places of Scripture.",
+      "Scripture has depths for an elephant to swim and shallows for a lamb to wade.",
+      "What is necessary to salvation is reached without great difficulty.",
+      "Bellarmine suppressed Augustine's words affirming Scripture's clarity on necessary things.",
+      "Scripture speaks plainly to the unlearned as well as the learned."
+    ],
+    "concepts": [
+      "Augustine",
+      "clear places",
+      "necessary to salvation",
+      "faith and morals",
+      "selective quotation",
+      "depths of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e605",
+        "wWpoi1-e24875-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e742": {
+    "summary": "The eighth witness is Gregory the Great (Homilies on Ezekiel 6): obscurity exercises the mind and keeps Scripture from becoming cheap, and truth found with labour delights the more. Whitaker agrees fully, but notes that Gregory says 'in certain more obscure places', so not everything is obscure; and no sane person would conclude from some obscurities that nothing can be understood or that Scripture should not be read. This ends the reply to Bellarmine's second argument.",
+    "claims": [
+      "Obscurity in Scripture exercises the mind and makes found truth sweeter.",
+      "Gregory speaks only of certain obscure places, not of all Scripture.",
+      "From some obscurities it does not follow that Scripture cannot be understood or should not be read."
+    ],
+    "concepts": [
+      "Gregory the Great",
+      "divine pedagogy",
+      "obscurity of Scripture",
+      "lay reading of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e657"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e779": {
+    "summary": "Bellarmine's third argument, from reason: in Scripture both the things said and the manner of saying them are difficult. The things are the deepest mysteries (Trinity, incarnation), and as metaphysics is harder than other sciences because of its subject, so is Scripture. Whitaker answers that the things of Scripture are obscure and hidden not as Scripture proposes them but in their nature: that God is one in substance and three in persons, or that God became man, cannot be comprehended by reason, yet is plainly proposed in Scripture if we are content with the knowledge God chose to give. The subtle speculations many have written on these matters do not concern the people, who can be saved without them, and some are impious and harmful to their authors. Scripture wants us content with its plain and simple doctrine; any difficulty in the things is ours.",
+    "claims": [
+      "The mysteries of faith are incomprehensible in their nature but plainly proposed in Scripture.",
+      "We must be content with the knowledge God has chosen to give in Scripture.",
+      "Subtle theological speculations are not needed for salvation and some are impious.",
+      "Any difficulty in the things of Scripture arises from us."
+    ],
+    "concepts": [
+      "mysteries of faith",
+      "Trinity",
+      "incarnation",
+      "metaphysics",
+      "speculative theology",
+      "simplicity of Scripture",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-d1e329",
+        "wWpoi1-e25015-d1e840"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e840": {
+    "summary": "Whitaker answers Bellarmine's six reasons why Scripture's manner of speaking is obscure. Apparent contradictions (Exod 20:5 against Ezek 18:20) are harmonized by diligence, as Augustine harmonized the Gospels; God punishes children only if they persist in their parents' sins. Ambiguities such as John 8:25 'principium qui et loquor vobis' arise only from the Vulgate; the Greek means 'I am what I told you from the beginning'. Incomplete sentences such as Rom 5:12 are anacoloutha but intelligible. Displaced narratives (Gen 10:31 before Babel in Gen 11) follow Tyconius's rule of anticipation, as Augustine explains, and Tremellius's 'had been of one language' removes the difficulty. Hebrew idioms (Ps 89:29 'as the days of heaven'; Ps 119 'my soul is in my hand') are easily understood by the practised and add vividness. Tropes and figures illuminate rather than obscure, as Augustine, Chrysostom and Aquinas say, metaphors being explained elsewhere in Scripture. Bellarmine's fourth argument, from experience (the many Lutheran commentaries, and Osiander's claim of twenty views of justification among the Confessionists), fails: commentaries are written to make Scripture easier; Lutherans agree on the articles of faith, especially justification, differing only on lesser things; and Osiander's slander treats justification by faith and by imputation as two views, though they are the same.",
+    "claims": [
+      "Apparent contradictions in Scripture can be reconciled by diligent comparison.",
+      "Children bear the penalty of parents' sins only if they persist in them.",
+      "Many supposed ambiguities arise from the Vulgate and vanish in the Greek or Hebrew.",
+      "Narrative anticipation (Tyconius's rule) explains apparent displacements.",
+      "Hebrew idioms are intelligible to those practised in Scripture.",
+      "Figures and metaphors illuminate Scripture and are explained elsewhere in it.",
+      "Commentaries are written to make Scripture easier, not because it is unintelligible.",
+      "Lutherans agree on the articles of faith, including justification.",
+      "Justification by faith and by imputation are not two different doctrines."
+    ],
+    "concepts": [
+      "apparent contradictions",
+      "Vulgate",
+      "Hebraisms",
+      "figurative language",
+      "Tyconius's rules",
+      "commentaries",
+      "justification by faith",
+      "imputation",
+      "Osiander"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e779",
+        "wWpoi1-e25015-d1e1091"
+      ]
+    }
+  },
+  "wWpoi1-e25015-d1e1091": {
+    "summary": "Bellarmine's fifth and last argument is the confession of Protestants themselves (Luther, Brenz, Chemnitz, the Centuriators) that much in Scripture is obscure. Whitaker replies that this acquits the Protestants and convicts the Catholics of slander: Bellarmine laboured to prove what Protestants freely concede and refuted what they never held. To win, the adversaries had to show that everything in Scripture is obscure, or so little is plain that the people should not touch it. This ends the reply to the opponents' arguments.",
+    "claims": [
+      "Protestant admissions of obscurity confirm that the Catholics misrepresent the Protestant view.",
+      "Bellarmine refutes a position Protestants never held.",
+      "The Catholics needed to prove that Scripture is so obscure that the people should not read it, and did not."
+    ],
+    "concepts": [
+      "concessions of adversaries",
+      "misrepresentation",
+      "obscurity of Scripture",
+      "lay reading of Scripture",
+      "burden of proof"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e25015-d1e840",
+        "wWpoi1-e25015-d1e116"
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:48:04Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de1436": {
+    "summary": "Chapter stating the status of the first question, on the canon. Whitaker first explains why the sacred books are called 'canonical': they contain the norm and rule of faith and morals, as law is the rule of a commonwealth, and he supports this sense with Aristotle and a chain of patristic and scholastic witnesses (Eusebius, Tertullian, Cyprian, Chrysostom, Augustine, Basil, Rufinus, Aquinas), noting that the name 'rule' already implies Scripture's perfection. He then fixes the precise state of the question against the Council of Trent's decree (Session 4): both sides accept the books of the Hebrew canon and the whole New Testament, but Trent's anathema requires receiving Tobit, Judith, Wisdom, Ecclesiasticus, 1-2 Maccabees and the additions (Baruch, the Song of the Three Children, Susanna, Bel and the Dragon, parts of Esther) as canonical; the Papists affirm, Whitaker denies. He announces his method: first refute the opponents' arguments, then defend his own position.",
+    "claims": [
+      "The canonical books are so called because they are the rule of faith and morals.",
+      "The notion of a canon or rule implies the perfection of Scripture.",
+      "The state of the question is whether the disputed books and additions received by Trent are to be received as sacred and canonical Scripture.",
+      "Whitaker's side denies their canonicity; the Papists affirm it."
+    ],
+    "concepts": [
+      "canon",
+      "rule of faith",
+      "state of the question",
+      "Council of Trent",
+      "deuterocanonical books",
+      "Old Testament apocrypha",
+      "method of disputation"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de1436-d1e109",
+        "wWpoi1-de1436-d1e114",
+        "wWpoi1-de1436-d1e209"
+      ]
+    }
+  },
+  "wWpoi1-de1436-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph ('Caput secundum'). The subtitle 'De statu primae Quaestionis' has been run into the following paragraph.",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1436-Hd1e106",
+        "wWpoi1-de1436-d1e114"
+      ]
+    }
+  },
+  "wWpoi1-de1436-d1e114": {
+    "summary": "Opening with the run-in subtitle 'De statu primae Quaestionis', the paragraph explains the name 'canonical': the books are so called because they contain the norm and rule (kanon) of faith and morals, Scripture being in the Church what law is in a commonwealth (Aristotle, Politics). A catena of witnesses is assembled for Scripture as rule: the Fathers' charge against Paul of Samosata for departing from the canon (Eusebius), Tertullian's 'rule of truth', Cyprian, Chrysostom's 'balance, norm and rule', Augustine's claim that Scripture contains all things of faith and morals and his 'divine balances' against the Donatists, Basil, Rufinus on the canon as source of the assertions of faith, and Aquinas on apostolic and prophetic doctrine as the rule of our intellect. Whitaker concludes that Scripture prescribes what to believe and how to live, and that the very name 'canon' implies Scripture's perfection, a point deferred to the sixth question. Greek quotations are badly garbled by OCR.",
+    "claims": [
+      "Scripture is called canonical because it is the rule of faith and morals.",
+      "Scripture functions in the Church as law functions in a commonwealth.",
+      "The Fathers and Aquinas consistently describe Scripture as rule, norm and standard of truth.",
+      "The name 'canon' would not fit Scripture unless Scripture were perfect."
+    ],
+    "concepts": [
+      "canon as rule",
+      "rule of faith",
+      "rule of morals",
+      "law analogy",
+      "perfection of Scripture",
+      "patristic consensus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1436-d1e209",
+        "wWpoi1-de1265-d1e254"
+      ]
+    }
+  },
+  "wWpoi1-de1436-d1e209": {
+    "summary": "Fixes the state of the first question. The canonical books are contained in the Old and New Testaments ('testamentary' books, Eusebius). Whitaker quotes Trent's Session 4 decree with its list of books and anathema, and explains that it requires receiving as canonical not only six whole books (Tobit, Judith, Wisdom, Ecclesiasticus, 1-2 Maccabees) but also, as the Jesuits interpret it, additions such as Baruch, the Song of the Three Children, Susanna, Bel and the Dragon and the apocryphal chapters of Esther, while both sides receive the whole New Testament (though not all of it was always received equally). The status is therefore whether these books and parts are to be received as canonical: they affirm, we deny. He announces an Aristotelian method of first answering the opponents' arguments and then confirming his own position, with an appeal to Gregory Nazianzen's maxim of overturning the opposing view before establishing one's own.",
+    "claims": [
+      "The canonical books are contained in the Old and New Testaments.",
+      "Trent requires, under anathema, the reception of six disputed books and several additions as canonical.",
+      "The New Testament books are received by both sides, though not all were always received equally in the Church.",
+      "The question is whether the disputed books and additions are canonical; Protestants deny it.",
+      "The opponents' arguments should be refuted before the positive case is made."
+    ],
+    "concepts": [
+      "state of the question",
+      "Council of Trent",
+      "anathema",
+      "deuterocanonical books",
+      "additions to Daniel and Esther",
+      "Baruch",
+      "method of disputation",
+      "Jesuits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1436-d1e114",
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  }
+}

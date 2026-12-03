@@ -1,0 +1,279 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e18902": {
+    "summary": "The third chapter answers Stapleton's first and main argument: a certain canon is necessary to faith, and it can be had only through the Church's authority. Whitaker qualifies the major (knowing the exact canon is not necessary to salvation for everyone) and rebuts the three proofs of the minor. Against 'no authority is surer than the Church's' he replies that God, who teaches through the Church, has the greater authority; against the claim that the Church best knows Scripture's style, he answers that what the Church knows by those means others can know too; against 'Scripture cannot be proved by Scripture' he argues that Scripture carries its own divine light, that the two Testaments mutually confirm each other, that external marks (majesty of doctrine, purity of style, antiquity, prophecy, miracles, survival under persecution, the martyrs, the unlettered writers) point to its divinity, and above all that the inward testimony of the Spirit, received through the word itself and not as a separate private revelation, persuades. He answers Stapleton's objections from Lutheran disagreement on the canon, from Scripture being God's word only mediately, and from the Creed's 'I believe the Church', concluding that the Church is only an external, ministerial means while the word is the principal means and the Spirit the principal cause of faith.",
+    "claims": [
+      "Knowing the exact number of canonical books is not necessary to faith and salvation for every believer.",
+      "God's authority, which teaches through the Church, is greater than the Church's own.",
+      "Scripture has its own divine light and can be known and proved from itself by those whose eyes the Spirit opens.",
+      "The Old and New Testaments confirm each other.",
+      "External marks show Scripture's divinity, but only the internal testimony of the Spirit persuades.",
+      "The Spirit's testimony is not an enthusiastic private revelation but is received through the doctrine of Scripture itself.",
+      "If Scripture could not be proved by Scripture, the Church could even less be proved by itself.",
+      "The Church is an external and ministerial means of faith; the word is the principal means and the Spirit the principal cause."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "authority of Scripture",
+      "internal testimony of the Holy Spirit",
+      "self-authentication of Scripture",
+      "marks of Scripture's divinity",
+      "mutual confirmation of the Testaments",
+      "ministerial means",
+      "enthusiasm"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e18902-d1e109",
+        "wWpoi1-e18902-d1e116",
+        "wWpoi1-e18902-d1e248",
+        "wWpoi1-e18902-d1e365",
+        "wWpoi1-e18902-d1e557",
+        "wWpoi1-e18902-d1e696",
+        "wWpoi1-e18902-d1e896",
+        "wWpoi1-e18902-d1e966",
+        "wWpoi1-e18902-d1e1125"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled by OCR ('CAPUTTIII gρlgia duma'); only 'Caput III' is legible.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e116": {
+    "summary": "Having stated the question, Whitaker turns to the Catholic arguments, taking Stapleton (book 9 of the Principiorum doctrinalium, an expansion of Cano) as their ablest exponent. Stapleton's main syllogism: a certain canon is most necessary to faith; it cannot be had without the Church's authority; therefore the Church's authority is needed. Whitaker grants the major only of books always received as canonical, noting that flourishing churches long doubted some canonical books and that many have faith and salvation without knowing the number of canonical books. Of Stapleton's three proofs of the minor, the first is that no authority is surer than the Church's. Whitaker calls this a begging of the question: God's, Scripture's and the Spirit's authority are surer. To Stapleton's 'God teaches us through the Church, therefore nothing is surer than the Church' he replies that he who teaches has more authority than the one through whom he teaches, as a prince's law outranks his herald or jurist; the inference holds only if God and the Church are the same. The better conclusion is that nothing is surer than God's word, since the Church only ministers, and so one must accept not whatever the Church teaches but what God commanded it to teach.",
+    "claims": [
+      "Knowing which books are canonical is not absolutely necessary to faith and salvation for every believer.",
+      "Some flourishing ancient churches doubted certain canonical books for a time.",
+      "The claim that no authority is surer than the Church's begs the question.",
+      "He who teaches through another has greater authority than the instrument through whom he teaches.",
+      "Since the Church only ministers God's word, nothing is surer than the word itself."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "authority of the Church",
+      "authority of God",
+      "petitio principii",
+      "ministry of the Church",
+      "necessity of the canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e365",
+        "wWpoi1-e18576-d1e335"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e248": {
+    "summary": "Whitaker answers Stapleton's second proof that the canon can be known only through the Church: all other means (style, phrasing and the like) avail nothing unless one returns to the Church, which knows them best. If 'Church' means pope and bishops, Whitaker denies they know Scripture's voice best; if it means the true Church, the argument shifts from the external judgement to the internal judgement common to all Christ's sheep, an ignoratio elenchi. Even granting the premise, the Church's knowing does not make Scripture known to me, and the means it used are open to me too. Indeed, if the Church judges by Scripture's style, Scripture's own authority, which reveals itself by its style, is the greater. Even if some know Scripture only through the Church, that no more makes the Church's authority greater than John the Baptist's pointing to Christ made John greater than Christ: those sent by John believed more afterwards on account of Christ himself, as those led by the Church believe Scripture better once persuaded by it. The Church 'hands on' and 'judges' the rule of faith only as witness, monitor and minister, taught by the Spirit.",
+    "claims": [
+      "Pope and bishops are not the ones who best know the voice of Christ in Scripture.",
+      "The internal judgement of Scripture is common to all Christians, not proper to pastors.",
+      "The Church's knowledge of Scripture does not by itself give me knowledge of it.",
+      "If the Church recognizes Scripture by its style, Scripture's self-manifesting authority is greater than the Church's.",
+      "Being led to Scripture by the Church no more makes the Church superior than John's witness made him superior to Christ.",
+      "The Church hands on the rule of faith as witness and minister, not as its author."
+    ],
+    "concepts": [
+      "voice of Christ",
+      "style of Scripture",
+      "internal judgement",
+      "external judgement",
+      "ignoratio elenchi",
+      "testimony of the Church",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e365": {
+    "summary": "Stapleton's third proof is that Scripture cannot be proved by Scripture (no text names Paul's epistles, and all proof is from the better known), so it must be proved by the Church, which persuades a doubter to accept these books as he accepted others. Whitaker asks how the doubter came to accept the first books, and notes that no one can believe in Christ while rejecting all Scripture. He then answers in two ways, developing the first here: Scripture can be known and proved from Scripture, because God is its author and his authority shines in it. He cites 2 Tim 3:16 (theopneustos), 2 Pet 1:19-21 (prophecy is 'more sure' and a lamp shining in a dark place) and Ps 119:105: Scripture has light in itself, which those with the eyes of faith can see, as the blind cannot see the sun. As we recognize a friend's voice, those taught by God recognize God speaking in his word (Augustine: God speaks daily to our hearts). Scripture's authority thus rests for us on the Spirit's internal testimony, without which one would never truly assent though told a thousand times. If what we hear is God's word, it must be believed for its own sake; to believe it only because of the Church gives more credit to men than to God, the first truth.",
+    "claims": [
+      "One cannot believe in Christ while rejecting the whole of Scripture.",
+      "Scripture can be known and proved from Scripture, since God is its author and his authority shines in it.",
+      "Scripture possesses its own light, visible to those whose minds God illuminates.",
+      "Those who have the Spirit recognize God's voice in Scripture as one recognizes a friend's voice.",
+      "Scripture's authority is established for us by the internal testimony of the Spirit.",
+      "If Scripture is God's word, it must be believed for its own sake, since God is the first and highest truth."
+    ],
+    "concepts": [
+      "self-authentication of Scripture",
+      "clarity of Scripture",
+      "inspiration",
+      "internal testimony of the Holy Spirit",
+      "illumination",
+      "God as first truth",
+      "proof from the better known"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e116",
+        "wWpoi1-e18902-d1e557",
+        "wWpoi1-e18902-d1e966"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e557": {
+    "summary": "Continuing his first reply, Whitaker argues that the Testaments confirm each other, so that Scripture is as certainly God's word, even if the Church were silent, as God exists. The New confirms the Old in general (Luke 24:44 divides it into Moses, Prophets and Psalms; Luke 16:29-31; John 10:35; John 5:39) and book by book: Christ expounds and cites Moses, the histories are recalled (the Queen of Sheba, the widow of Zarephath, Paul's survey in Acts 13, Hebrews 11, Ruth in Matthew's genealogy), the Psalms and Prophets are quoted constantly, and Stephen cites the book of the twelve minor prophets, bound as one book. Conversely the Old confirms the New, since the New fulfils its figures and prophecies (Deut 18:18 applied in Acts 3 and 7), and Peter confirms Paul's epistles as Scripture (2 Pet 3:16). Such mutual witness, worthless in other causes, is decisive here, because no witness to God and his word is as fit as God in his word. The paragraph is badly garbled by OCR in its middle part.",
+    "claims": [
+      "The Old Testament is confirmed by the New, both in general and book by book.",
+      "The New Testament is confirmed by the Old, which it fulfils.",
+      "Peter's reference to Paul's letters as Scripture confirms them.",
+      "Mutual testimony suffices here because God in his word is the fittest witness to his word.",
+      "Scripture is certainly God's word even if the Church is silent."
+    ],
+    "concepts": [
+      "mutual confirmation of the Testaments",
+      "canon of Scripture",
+      "prophecy and fulfilment",
+      "typology",
+      "self-authentication of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e365"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e696": {
+    "summary": "Whitaker meets the objection that not every book (Esther, Nehemiah, Ezra, many New Testament books) is confirmed by the other Testament, and that the Church is needed for those who accept no book at all. The Church cannot persuade those who despise all Scripture; and the devout who doubt can gather surer evidence from the books themselves than from the Church. He lists, following Calvin (Institutes 1.8), external proofs: the majesty of the doctrine (even in the disputed epistles of Jude, 2 Peter and 2-3 John); the purity and simplicity of style, beyond Plato or Cicero; the antiquity of Moses; prophecies naming Josiah and Cyrus centuries ahead; miracles; the failure of enemies to destroy the books; the martyrs; and the unlettered writers (shepherds, fishermen, a publican, a persecutor) who could not have written so without the Spirit. These arguments can convince but cannot persuade to assent without the Spirit's testimony, which fills the mind with certainty (autopistia) and gives force to the rest; and if they cannot persuade, still less can the Church's authority, which can secure only outward obedience and unity. To the reply that the Spirit's testimony is external to the books, he answers that it is perceived from the doctrine in them, not an enthusiastic spirit: as no one assents to the doctrine of faith without the Spirit, so no one assents to Scripture without him.",
+    "claims": [
+      "Those who reject all Scripture cannot be persuaded by the Church either.",
+      "The books themselves provide surer evidence of their canonicity than the Church's authority.",
+      "Majesty of doctrine, purity of style, antiquity, fulfilled prophecy, miracles, survival under persecution, the martyrs and the unlettered writers all attest Scripture's divinity.",
+      "External proofs can compel but cannot persuade without the internal testimony of the Spirit.",
+      "The Church's authority can produce outward obedience and consent, but not inward assent to Scripture as divine.",
+      "The Spirit's testimony is not separate from the books but perceived through their doctrine."
+    ],
+    "concepts": [
+      "marks of Scripture's divinity",
+      "internal testimony of the Holy Spirit",
+      "autopistia",
+      "assent",
+      "enthusiasm",
+      "external consent",
+      "prophecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e557",
+        "wWpoi1-e18902-d1e896"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e896": {
+    "summary": "Whitaker answers the first of two objections Stapleton (and Campion) raise against the appeal to the Spirit: if the Spirit teaches which books are sacred, why do those who have the Spirit disagree, as Lutherans reject books the Calvinists accept? He replies that it does not follow that either side lacks the Spirit: all who learn a saving truth from the Spirit need not agree on everything, not every error is capital, and the measure of the Spirit differs among believers. Both sides also have precedent in ancient churches, some of which received and others rejected Jude, 2 Peter and 2-3 John, while all remained churches of God. Finally, not all who claim the Spirit have him, and the view of some Lutherans is not that of their whole church; the Catholics wrongly judge a church's view by a few bishops and doctors.",
+    "claims": [
+      "Disagreement over certain books does not prove that either party lacks the Spirit.",
+      "Not every error is capital, and the measure of the Spirit differs among the faithful.",
+      "Ancient churches differed over Jude, 2 Peter and 2-3 John and were all still churches of God.",
+      "A whole church's opinion should not be judged from a few of its teachers."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "disputed books",
+      "antilegomena",
+      "fundamental errors",
+      "measure of the Spirit",
+      "Lutherans and Calvinists"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e696",
+        "wWpoi1-e18902-d1e966"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e966": {
+    "summary": "The second objection: Scripture is not God's voice immediately but his word mediated through others, so it must be known through the Church like other dogmas. Whitaker replies that God inspired the prophets and used their mouths and hands as organs (Heb 1:1; 2 Pet 1:21), so Scripture is immediately the voice of the Spirit. And other dogmas are not learned by the Church's testimony alone but taught by the Spirit; if faith is required to know Scripture as God's word, a testimony surer than the Church's external approval is needed, since the Spirit, not the Church, is the author of faith. That the Spirit's witness is no 'immediate revelation': it springs from the word itself. And he asks how the Church itself knows Scripture to be God's word: by private revelation (which would revive enthusiasm) or through the word. That reason cannot tell canonical from apocryphal books no more makes the canon depend on the Church than the virgin birth or resurrection. Granted that we know Scripture through the Church, it is through its ministry, not its authority, as one who receives news of a prince's gift believes the prince's seal, not the messenger. His second reply: if Scripture cannot be proved by Scripture because it can be ignored or denied, the Church can be denied just as well.",
+    "claims": [
+      "Scripture is immediately God's voice because the prophets and apostles were the Spirit's organs.",
+      "The articles of faith are taught by the Spirit, not by the Church's testimony alone.",
+      "The Spirit, not the Church, is the author of faith; the Church is only an external instrument.",
+      "The Spirit's testimony to Scripture is not an extraordinary revelation but arises from the word itself.",
+      "If the Church knows Scripture by private revelation, the Catholics endorse enthusiasm; if by an ordinary means, it is by the word.",
+      "We receive Scripture through the Church's ministry but believe it on God's authority.",
+      "If Scripture cannot be proved by itself because it can be denied, neither can the Church."
+    ],
+    "concepts": [
+      "inspiration",
+      "word of God",
+      "voice of God",
+      "internal testimony of the Holy Spirit",
+      "enthusiasm",
+      "ministerial means",
+      "author of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e365",
+        "wWpoi1-e18902-d1e896",
+        "wWpoi1-e18902-d1e1125"
+      ]
+    }
+  },
+  "wWpoi1-e18902-d1e1125": {
+    "summary": "Whitaker answers Stapleton's rejoinder that the cases of Church and Scripture differ because no Christian is wholly ignorant of the Church. Neither, he says, is any true Christian ignorant of Scripture; Schwenckfeldians, Anabaptists and Familists who deny Scripture are Christians only equivocally, as Papists are Catholics equivocally. Many Christians have never heard of the Roman Church. The Church professed in the Creed is not a particular or Roman body but the catholic company of the elect from the beginning to the end of the world, and we believe in it on Scripture's authority, as Augustine insisted against the Donatists. The Church is a means of belief, but an external and ministerial one; the word is the principal means and the Spirit the principal cause. If we believe the Church because of the Church, the proof is circular; so we believe it through Scripture and the Spirit. Nor does the Creed exclude Scripture: it is Scripture's epitome, and believing in God includes believing him true in his word. To Stapleton's formula that the formal cause of faith is assent to God revealing through the Church, he answers that God reveals through the Church only externally and properly through the Spirit and Scripture (1 Cor 3:6). He closes the first argument, announcing that Stapleton's remaining arguments flow from it and will be examined one by one.",
+    "claims": [
+      "Those who deny all Scripture are Christians only equivocally.",
+      "Many Christians have been ignorant of the Roman Church without losing salvation.",
+      "The Church of the Creed is the catholic company of the elect, believed on the authority of Scripture.",
+      "The Church is only an external and ministerial means of faith; the word is the principal means and the Spirit the principal cause.",
+      "To believe the Church because of the Church is a circular proof.",
+      "The Creed is an epitome of Scripture, and believing in God includes believing his word.",
+      "Whatever authority the Church has depends wholly on Scripture."
+    ],
+    "concepts": [
+      "Church",
+      "catholic Church",
+      "elect",
+      "Creed",
+      "formal cause of faith",
+      "ministerial means",
+      "circular reasoning",
+      "radical reformers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18902-d1e966"
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:25Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e34321": {
+    "summary": "Chapter 2 establishes what the Catholic side means by 'tradition'. Whitaker shows that the word is generic and in Scripture and the Fathers often denotes written doctrine (Acts 6:14, Cyprian, Basil), while granting that it also denotes unwritten doctrine (Matthew 15, 1 Corinthians 11, Tertullian, Basil). The Catholics use it in the latter sense, dividing God's word into written and unwritten and defining traditions as doctrines not written in the sacred books by their first authors; Whitaker reads this as their admission that their traditions cannot be proved from Scripture.",
+    "claims": [
+      "'Tradition' is a generic term covering doctrine handed on in writing or orally.",
+      "The Fathers often call written scriptural doctrine 'tradition', so patristic appeals to tradition do not automatically mean unwritten doctrine.",
+      "In this controversy the Catholics mean doctrines not written in Scripture by their first authors.",
+      "Their definition concedes that their traditions cannot be proved from Scripture."
+    ],
+    "concepts": [
+      "tradition",
+      "written and unwritten word",
+      "patristic usage",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e34321-d1e109",
+        "wWpoi1-e34321-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e34321-d1e109": {
+    "summary": "Garbled chapter heading ('Quid Papistae Traditionis nomine significent') encoded as a paragraph, into which the first line of the chapter's text has been drawn ('Traditionis nomen generale est, & doctrinam quovis modo tra-'); the sentence continues in the next paragraph. It announces the chapter's subject: what the Catholics mean by the word 'tradition'.",
+    "claims": [
+      "The word 'tradition' is a general term for doctrine handed on in any way."
+    ],
+    "concepts": [
+      "tradition",
+      "definition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34321-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e34321-d1e118": {
+    "summary": "Whitaker analyses the word 'tradition' (continuing a sentence begun in the heading paragraph). It is generic, covering doctrine handed on orally or in writing. Scripture and the Fathers often use it for written doctrine: Acts 6:14 (the customs Moses delivered, all written), Cyprian's letter to Pompey (where the 'holy tradition' is what Gospel and Epistles contain, against Lindanus' misreading), Basil against Eunomius on the tradition of baptism. Whitaker warns that Catholics often cite 'tradition' as if it meant unwritten doctrine when it means written. He grants that the word also means unwritten doctrine (Matthew 15, 1 Corinthians 11:23 before it was written, Tertullian's De corona, Basil's De Spiritu sancto), and disputes with Bellarmine over Cyprian's letter on mixing water with wine, which Cyprian grounds in Scripture, not unwritten tradition. The Catholics use the word in the unwritten sense, dividing the word of God into written and unwritten (after Pseudo-Dionysius) and calling unwritten what was not written in the sacred books by its first authors, as Bellarmine says with infant baptism as example. Whitaker takes this as a frank admission that their traditions cannot be found in or proved by Scripture, and promises to show that infant baptism is scriptural.",
+    "claims": [
+      "'Tradition' denotes doctrine handed on either orally or in writing.",
+      "Many patristic uses of 'tradition' refer to doctrine written in Scripture, so Catholic appeals to these passages are misplaced.",
+      "Cyprian grounds the mixing of water and wine in Scripture and reason, not unwritten tradition.",
+      "The Catholics define unwritten traditions as doctrines not written in the sacred books by their first authors.",
+      "This definition is an admission that their traditions cannot be proved from Scripture.",
+      "Infant baptism is taught in Scripture and is not an unwritten tradition."
+    ],
+    "concepts": [
+      "tradition",
+      "verbum scriptum and non scriptum",
+      "patristic usage",
+      "infant baptism",
+      "mixing of water and wine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34321-d1e109",
+        "wWpoi1-e34200-d1e127"
+      ]
+    }
+  }
+}

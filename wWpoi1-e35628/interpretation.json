@@ -1,0 +1,154 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:47:29Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e35628": {
+    "summary": "Chapter 7 opens the replies to Bellarmine's arguments with his first thesis, that Scripture is neither necessary nor sufficient without traditions, and its first part, that Scripture is not necessary. Whitaker denounces the thesis as blasphemous and rebuts the single argument from three ages of the Church. For the age from Adam to Moses he distinguishes absolute necessity from necessity by hypothesis: once God chose to teach through writing, Scripture became necessary, because oral tradition had proved corruptible. For the age from Moses to Christ he shows that pious gentiles also read Scripture, that what Israelite fathers told their children was the written history, and that priestly negligence or Ezra's editing do not prove Scripture unnecessary. For the age after Christ he denies that the Church lacked Scripture, dates the Gospels early, and shows that Irenaeus' unlettered barbarians held the scriptural creed taught by pastors who drew it from Scripture.",
+    "claims": [
+      "To deny that Scripture is necessary is blasphemous.",
+      "Scripture is necessary not absolutely but by God's ordination, since he willed to teach his Church in writing.",
+      "God committed his word to writing because oral tradition was easily corrupted.",
+      "Israel's oral instruction of children concerned what was written.",
+      "The Church was never without Scripture, and the faith of illiterate believers depends on pastors taught from Scripture."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "hypothetical necessity",
+      "ages of the Church",
+      "oral tradition",
+      "corruption of tradition",
+      "Irenaeus"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e35628-d1e109",
+        "wWpoi1-e35628-d1e116",
+        "wWpoi1-e35628-d1e160",
+        "wWpoi1-e35628-d1e264",
+        "wWpoi1-e35628-d1e376"
+      ]
+    }
+  },
+  "wWpoi1-e35628-d1e109": {
+    "summary": "First part of a garbled chapter heading encoded as a paragraph ('Argumenta Adversariorum, quibus probant Scripturas sine Tradi-'), broken off mid-word; it continues in the next paragraph. It announces the adversaries' arguments that Scripture is neither necessary nor sufficient without traditions.",
+    "claims": [],
+    "concepts": [
+      "necessity of Scripture",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e35628-d1e116": {
+    "summary": "After the garbled end of the chapter heading ('…tionibus esse necessarias nec sufficientes'), Whitaker introduces Bellarmine's case: the Jesuit sets out to prove two things, first that Scripture is neither necessary nor sufficient without traditions, second that there are many apostolic traditions of faith and morals; the first divides into 'not necessary' and 'not sufficient without traditions'. Whitaker is outraged that Bellarmine begins by denying that Scripture is necessary, thus ranking tradition above Scripture as the necessary above the unnecessary, and calls this a beginning in blasphemy that reveals how little the adversaries honour Scripture. Bellarmine's single argument is drawn from the different ages of the Church.",
+    "claims": [
+      "Bellarmine undertakes to prove that Scripture is not necessary and not sufficient without traditions, and that there are many apostolic traditions.",
+      "Denying the necessity of Scripture is blasphemous and exposes the adversaries' low esteem for Scripture."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "sufficiency of Scripture",
+      "blasphemy",
+      "structure of the argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e109",
+        "wWpoi1-e35628-d1e160"
+      ]
+    }
+  },
+  "wWpoi1-e35628-d1e160": {
+    "summary": "First age, Adam to Moses: Bellarmine argues there was no Scripture yet true religion and God's word existed (Genesis 18: Abraham will teach his children), so religion preserved two thousand years without Scripture could be preserved fifteen hundred years after Christ. Whitaker does not contest that there was no Scripture before Moses (Chrysostom, Theophylact), though he notes contrary reports (Augustine on Enoch, Josephus' pillars, Pliny, Sixtus of Siena on the Book of the Wars of the Lord). He identifies two fallacies. First, a fallacy of the consequent: not absolutely necessary does not entail not necessary; Scripture is necessary by hypothesis, given God's will to teach through it, as food is necessary though God could nourish without it. God once spoke familiarly to the patriarchs, then changed his way of teaching and willed his word written. Second, ignoratio elenchi through a change of time: what was once unnecessary need not be so now. God had the doctrine written so that it might be kept purer, since oral teaching was quickly corrupted and had repeatedly to be restored; to deny Scripture's necessity now is to charge God with error.",
+    "claims": [
+      "Whether or not anything was written before Moses, Bellarmine's conclusion does not follow.",
+      "Scripture is necessary by hypothesis, given God's decision to teach through writing, not absolutely.",
+      "Arguing from the patriarchal age to the present ignores the change in God's way of teaching.",
+      "God had his word written so that it would be preserved from corruption, which oral teaching could not ensure.",
+      "To deny Scripture's present necessity is to accuse God of error."
+    ],
+    "concepts": [
+      "hypothetical necessity",
+      "absolute necessity",
+      "patriarchal age",
+      "oral tradition",
+      "corruption of tradition",
+      "fallacy of the consequent",
+      "ignoratio elenchi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e35628-d1e264": {
+    "summary": "Second age, Moses to Christ: Bellarmine argues Scripture was not necessary because (1) it belonged to the Jews while pious gentiles like Job lacked it (Augustine), (2) the Jews used traditions more than Scripture (Psalms 44 and 78, Deuteronomy 6:20, fathers telling children God's works), and (3) the Scriptures were then scattered sheets, priests were negligent (the book of the law found under Josiah, 2 Kings 22), and Ezra later compiled them and added to them (the account of Moses' death). Whitaker replies that pious gentiles also read Scripture (the Ethiopian eunuch) and were few, and members of the Church knew Scripture; that what fathers told their children was the written history, and Deuteronomy 6 commands teaching them Scripture; that priestly negligence proves the priests' sacrilege, not Scripture's dispensability, as Catholic withholding of Scripture today does not; that the book found in the temple was Moses' autograph or Deuteronomy, not the only copy; that the claim of illegible scattered sheets is a fiction; and that the end of Deuteronomy was added by Joshua or by Moses himself.",
+    "claims": [
+      "Pious gentiles before Christ were few and also had access to Scripture.",
+      "What Israelite parents told their children was the content of the written Scriptures.",
+      "Priestly negligence in keeping Scripture shows sacrilege, not that Scripture was unnecessary.",
+      "The discovery of the book of the law under Josiah does not show that Scripture had been lost.",
+      "Ezra's ordering of the books does not mean they were previously unreadable."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "Old Testament age",
+      "Josiah's book of the law",
+      "Ezra",
+      "oral instruction",
+      "withholding of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e160"
+      ]
+    }
+  },
+  "wWpoi1-e35628-d1e376": {
+    "summary": "Third age, after Christ: Bellarmine claims the Church long lacked Scripture after Christ, and appeals to Irenaeus (III.4) on barbarian nations who lived well by traditions without Scripture. Whitaker replies that the faithful always had the whole Old Testament, which in substance teaches the same as the New (promises and fulfilment), and that the New Testament began to be written at once: Matthew in the eighth year after the ascension (Theophylact), or the fifteenth (Nicephorus), or after the twentieth (Eusebius from Irenaeus). Irenaeus' barbarians held, without letters, the apostolic tradition, which Irenaeus spells out as the articles of the creed, not Catholic traditions. That some lacked Scripture for a time no more shows it unnecessary than does the faith of illiterate Christians, whose pastors learned it from Scripture; doctrine cannot safely be kept long without writing, and Scripture was soon translated into barbarian tongues. Bellarmine concludes only that Scripture is not 'simply' necessary, and answers Chrysostom by reducing its necessity to usefulness for well-being; thus, as Irenaeus says, heretics refuted by Scripture turn to accusing Scripture.",
+    "claims": [
+      "The Church after Christ always had the Old Testament, and the New Testament was written soon after the ascension.",
+      "The Old and New Testaments agree in the substance of doctrine as promise and fulfilment.",
+      "The unwritten tradition of Irenaeus' barbarians was the content of the creed, not Catholic traditions.",
+      "Illiterate believers depend on pastors whose knowledge comes from Scripture, so Scripture remains necessary.",
+      "Doctrine cannot be preserved safely for long without writing.",
+      "Reducing Scripture's necessity to usefulness is the move of heretics who accuse Scripture when refuted by it."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "apostolic age",
+      "Irenaeus",
+      "rule of faith",
+      "dating of the Gospels",
+      "translation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e264",
+        "wWpoi1-e35628-d1e160"
+      ]
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e20062": {
+    "summary": "The fourth chapter answers Stapleton's second argument: since some writings of prophets and apostles are not canonical and some canonical books are not by prophets or apostles, the whole canon rests on the Church's judgement. Whitaker replies that private letters of prophets need not be canonical, that whatever they wrote as inspired for the Church's public instruction has been received, and that if a writing was divine the Church would have erred in refusing it. He then goes through Stapleton's examples of 'lost' prophetic histories (Samuel, Nathan, Gad; the acts of Solomon, Abijah, Jehoshaphat), identifying them with the extant books of Samuel and Kings or explaining that some canonical writings simply perished; he shows that Augustine's remark about prophets refers to prophets who wrote nothing. For the apostles, he argues that Col 4:16 refers to a letter from Laodicea, not to a lost Pauline epistle to the Laodiceans, and that the writings attributed to Peter and the Acts of Paul and Thecla were always judged spurious. The Church therefore cannot make prophetic or apostolic writings canonical or non-canonical.",
+    "claims": [
+      "Only what the prophets and apostles wrote as inspired for the Church's public instruction belongs in the canon.",
+      "If a writing was divine, the Church was bound to receive it and would have erred in rejecting it.",
+      "No public prophetic or apostolic writing can be produced that the Church has not received into the canon.",
+      "The histories of Samuel, Nathan, Gad, Iddo and Jehu cited in Chronicles are the extant books of Samuel and Kings, or else perished.",
+      "Col 4:16 refers to a letter from Laodicea, not to a lost Pauline epistle to the Laodiceans.",
+      "The Church has no power to make writings canonical or non-canonical."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "inspiration",
+      "lost books",
+      "Epistle to the Laodiceans",
+      "apocrypha",
+      "authority of the Church",
+      "prophetic histories"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e20062-d1e109",
+        "wWpoi1-e20062-d1e118",
+        "wWpoi1-e20062-d1e140",
+        "wWpoi1-e20062-d1e153",
+        "wWpoi1-e20062-d1e172",
+        "wWpoi1-e20062-d1e194",
+        "wWpoi1-e20062-d1e234",
+        "wWpoi1-e20062-d1e295",
+        "wWpoi1-e20062-d1e360"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled: 'Caput IV, in which Stapleton's second argument is set out', with stray letters at the end.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e118": {
+    "summary": "Whitaker states Stapleton's second argument (book 9, chapter 5): some writings of prophets and apostles lack canonical authority, and some writings not by prophets or apostles are received as canonical; therefore the whole canon depends on and is defined by the Church's judgement, from whose testimony Scripture has its authority.",
+    "claims": [
+      "Stapleton argues that the gap between authorship and canonicity shows the canon rests on the Church's judgement."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "authority of the Church",
+      "apostolic authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e140",
+        "wWpoi1-e18902-d1e1125"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e140": {
+    "summary": "Whitaker's first reply: prophets and apostles may have written private letters to individuals, as David wrote to Joab, and these rightly have no place in the canon; but whatever they wrote as prophets, inspired by God for the public instruction of the Church, has been received into the canon.",
+    "claims": [
+      "Private writings of prophets and apostles do not belong in the canon.",
+      "Everything prophets and apostles wrote as inspired for the Church's public instruction has been received into the canon."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "inspiration",
+      "private writings",
+      "public instruction of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e153": {
+    "summary": "Whitaker's second reply is a dilemma: were the writings in question sacred and divine in themselves or not? If they were, the Church was obliged, as the Catholics themselves admit, to acknowledge and commend them, and erred in not receiving them. If they were not, the prophets and apostles wrote them for some purpose other than inclusion in the canon, so the Church neither could nor should have received them.",
+    "claims": [
+      "If a writing is divine in itself, the Church must receive it and errs if it does not.",
+      "If a writing is not divine, the Church cannot rightly make it canonical.",
+      "The Church's office is to acknowledge and commend sacred Scripture, not to decide its status."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "authority of the Church",
+      "dilemma",
+      "divinity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e118",
+        "wWpoi1-e20062-d1e140"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e172": {
+    "summary": "Whitaker's third reply: no public prophetic or apostolic writing can be produced that the Church has not received. Stapleton tries to prove the contrary by listing prophetic writings never received, beginning with the acts of David written by Samuel, Nathan and Gad (1 Chron 29:29), which are not canonical now; hence, he says, it lies in the Church's choice to receive books as canonical or reject them as apocryphal.",
+    "claims": [
+      "No public prophetic or apostolic writing exists outside the canon.",
+      "Stapleton infers from the acts of David recorded by Samuel, Nathan and Gad that the canon depends on the Church's choice."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "lost books",
+      "prophetic histories",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e118",
+        "wWpoi1-e20062-d1e194"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e194": {
+    "summary": "Whitaker answers Stapleton's examples of lost prophetic books. The history of David by Samuel, Nathan and Gad is the canonical books of Samuel, composed by the three (Samuel died before the end of the first book), which the Church always received; Stapleton supposes another history without proof. The acts of Solomon by Nathan, Ahijah and Iddo (2 Chron 9:29) are the history in Kings, and if another were meant Stapleton cannot show it lacked canonical authority. The paragraph ends by stating Stapleton's third example, the history of Abijah by Iddo (2 Chron 13:22), not in the canon; the answer follows in the next paragraph.",
+    "claims": [
+      "The books of Samuel were written by Samuel, Nathan and Gad and have always been canonical.",
+      "The acts of Solomon recorded by Nathan, Ahijah and Iddo are the history contained in Kings.",
+      "Stapleton cannot prove that any such prophetic history, if it existed, lacked canonical authority."
+    ],
+    "concepts": [
+      "prophetic histories",
+      "books of Samuel",
+      "books of Kings",
+      "canon of Scripture",
+      "authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e172",
+        "wWpoi1-e20062-d1e234"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e234": {
+    "summary": "Whitaker answers the remaining examples: Iddo's history of Abijah and Jehu's history of Jehoshaphat are the accounts in Kings, since the histories of Judges, Ruth, Samuel and Kings were composed by several prophets (Matthew's 'spoken by the prophets', citing Judges, implies multiple authors). That some writings of Solomon are not in the canon is no wonder, since they perished; some canonical writings have been lost, and if they survived Stapleton would still have to prove that their canonicity depended on the Church. Augustine's remark (City of God 17) that few of the many prophets wrote canonical works means that few prophets wrote at all, not that prophets wrote non-canonical books, which shows how carelessly Stapleton cites the Fathers.",
+    "claims": [
+      "The histories cited in Chronicles are the extant historical books, composed by several prophets.",
+      "Some canonical writings have perished, which does not show the Church controls the canon.",
+      "Augustine meant that few prophets wrote anything, not that prophets wrote non-canonical books.",
+      "Stapleton misreads the Fathers he cites."
+    ],
+    "concepts": [
+      "prophetic histories",
+      "lost books",
+      "canon of Scripture",
+      "patristic citation",
+      "authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e194",
+        "wWpoi1-e20062-d1e295"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e295": {
+    "summary": "Turning to the apostles, Whitaker answers Stapleton's claim that Paul wrote an epistle to the Laodiceans (Col 4:16) which is not in the canon. The Greek says 'from Laodicea', not 'to Laodicea'; the error comes from the Vulgate. An epistle by that name once circulated and was mentioned by Epiphanius and others; Faber Stapulensis counted it Pauline and was rebuked by Erasmus; others more plausibly think such a letter existed and perished. Whitaker's own view, following Oecumenius (from Chrysostom) and conceded even by Catharinus, is that the Laodiceans had written to Paul, and he wanted their letter read alongside Colossians. Jerome says the epistle was rejected by all, the Second Council of Nicaea condemned it as spurious, Theophylact took the verse to mean 1 Timothy, and Tertullian Ephesians.",
+    "claims": [
+      "Col 4:16 refers to a letter from Laodicea, not one written to the Laodiceans.",
+      "The Vulgate reading 'epistolam Laodicensium' gave rise to the error.",
+      "The most likely meaning is a letter the Laodiceans wrote to Paul.",
+      "The circulating Epistle to the Laodiceans was rejected as spurious by Jerome and the Second Council of Nicaea."
+    ],
+    "concepts": [
+      "Epistle to the Laodiceans",
+      "Vulgate",
+      "Greek text",
+      "apocrypha",
+      "canon of Scripture",
+      "patristic exegesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e360"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e360": {
+    "summary": "Whitaker disposes of Stapleton's last examples, books attributed to Peter and the Acts of Paul and Thecla: the Church always judged them forged, and Jerome rejected the Petrine books as apocryphal. He applies Augustine's dictum (City of God 18.38) that the purity of the canon excluded such writings not because the authority of godly men was rejected but because the writings were not believed to be theirs. He concludes that it is not in the Church's power to make prophetic or apostolic writings canonical or not, to reject canonical books or accept non-canonical ones.",
+    "claims": [
+      "The writings attributed to Peter and the Acts of Paul and Thecla were always judged spurious.",
+      "Writings are excluded from the canon because they are not genuinely by the prophets or apostles, not by the Church's choice.",
+      "The Church cannot make writings canonical or non-canonical."
+    ],
+    "concepts": [
+      "apocrypha",
+      "pseudepigrapha",
+      "canon of Scripture",
+      "authority of the Church",
+      "authenticity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e295",
+        "wWpoi1-e20062-d1e118"
+      ]
+    }
+  }
+}

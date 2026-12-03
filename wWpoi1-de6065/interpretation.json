@@ -1,0 +1,109 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:51:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de6065": {
+    "summary": "Chapter on Ecclesiasticus (Sirach). The opponents have no special argument for it. Whitaker argues: it survives only in Greek, being Jesus son of Sirach's translation of his grandfather's Hebrew, which never had prophetic authority and is lost, the Greek being full of faults; the translator's prologue asks pardon for the inadequacy of his rendering, which no prophet moved by the Holy Spirit would do; and its claim (ch. 46) that the dead Samuel prophesied is doubtful, since many, following Augustine, Isidore and Aquinas, hold that what appeared to Saul at Endor was a diabolical phantasm, saints' souls cannot be summoned by magic, and Augustine and Aquinas admit Ecclesiasticus can be contradicted because it is not in the Hebrew canon.",
+    "claims": [
+      "Ecclesiasticus is not canonical.",
+      "Ecclesiasticus is only a Greek translation of a lost Hebrew work that never had prophetic authority.",
+      "The translator's request for pardon shows that he was not moved by the prophetic Spirit.",
+      "The souls of the saints cannot be called up by magic, so the apparition at Endor was likely a diabolical phantasm.",
+      "Augustine and Aquinas grant that Ecclesiasticus may be contradicted because it is outside the Hebrew canon."
+    ],
+    "concepts": [
+      "Ecclesiasticus",
+      "Sirach",
+      "translation",
+      "prophetic inspiration",
+      "witch of Endor",
+      "Samuel's apparition",
+      "Hebrew canon",
+      "Augustine",
+      "Aquinas"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de6065-d1e109",
+        "wWpoi1-de6065-d1e120",
+        "wWpoi1-de6065-d1e155"
+      ]
+    }
+  },
+  "wWpoi1-de6065-d1e109": {
+    "summary": "A garbled chapter rubric ('CAPTII QUUIaua') run together with the chapter's opening sentence: the adversaries can bring no particular argument for this book (Ecclesiasticus), and the common arguments need not be answered again.",
+    "claims": [
+      "The opponents have no particular argument for Ecclesiasticus."
+    ],
+    "concepts": [
+      "Ecclesiasticus",
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6065-Hd1e106",
+        "wWpoi1-de5793-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de6065-d1e120": {
+    "summary": "First two arguments against Ecclesiasticus. (1) It was written in Greek: Jesus son of Sirach translated into Greek what his grandfather had written in Hebrew (per the prologue), but the Hebrew never had prophetic authority and is now lost, leaving only a Greek translation full of faults, and Jesus was merely a translator. (2) In the prologue the translator says Hebrew cannot be rendered into Greek adequately and asks pardon if he seems to lack words in places, which shows he was neither a prophet nor endowed with the prophetic Spirit, for the Holy Spirit asks no one's pardon, is never at a loss for words, and always achieves what it intends.",
+    "claims": [
+      "Ecclesiasticus survives only as a Greek translation of a lost Hebrew original lacking prophetic authority.",
+      "The translator's request for pardon shows he was not inspired.",
+      "The Holy Spirit never asks pardon or falls short in expression."
+    ],
+    "concepts": [
+      "Ecclesiasticus",
+      "Greek composition",
+      "translation",
+      "prophetic inspiration",
+      "prologue of Sirach"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6065-d1e109",
+        "wWpoi1-de2895-d1e218"
+      ]
+    }
+  },
+  "wWpoi1-de6065-d1e155": {
+    "summary": "Final argument: what the book says of Samuel (ch. 46, cited here as 49) is doubtful and variously taken. The episode in 1 Sam. 28 seems rather a diabolical spectre, since saints' souls cannot be summoned by magic. Augustine variously says an image of Samuel spoke to Saul (De doctrina christiana), that an easier explanation is a phantasm produced by the devil, who transforms himself into an angel of light (De octo Dulcitii quaestionibus), that the true Samuel would not have told the wicked king he would be with him (De mirabilibus, if genuine), and that it is unworthy to believe a holy man was drawn up by magic (Quaestiones Veteris et Novi Testamenti); Isidore calls it a satanic illusion; and Augustine (De cura pro mortuis) concedes that Ecclesiasticus can be contradicted since it is not in the Hebrew canon. Aquinas offers three answers: divine revelation, a demonic apparition, or that Ecclesiasticus' authority is not received because it is not canonical among the Hebrews.",
+    "claims": [
+      "The souls of the saints cannot be summoned by magical arts.",
+      "The apparition of Samuel to Saul was probably a diabolical illusion.",
+      "Ecclesiasticus' statement that Samuel prophesied after death is therefore doubtful.",
+      "Augustine and Aquinas admit that Ecclesiasticus may be contradicted because it is not in the Hebrew canon."
+    ],
+    "concepts": [
+      "witch of Endor",
+      "Samuel's apparition",
+      "necromancy",
+      "diabolical illusion",
+      "Ecclesiasticus",
+      "Hebrew canon",
+      "Augustine",
+      "Aquinas",
+      "Isidore"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de6065-d1e120"
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:46:35Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e35309": {
+    "summary": "Chapter 5 asks which Catholic doctrines and practices rest on unwritten tradition. Since neither Trent nor any authority has published a list, Whitaker compiles one from Pedro de Soto (sacrifice of the altar, chrism, invocation of saints, prayers for the dead, Roman primacy, the five disputed sacraments, satisfaction, auricular confession), Canisius, Lindanus (including Peter's presence in Rome, the seven sacraments, real presence, communion in one kind, private masses, indulgences, purgatory) and Perez (clerical celibacy). He concludes that nearly every disputed Catholic doctrine depends on tradition by the adversaries' own admission, and that they avoid a fixed catalogue to keep tradition available as a refuge in every controversy.",
+    "claims": [
+      "Catholic authors themselves concede that most distinctively Catholic doctrines cannot be proved from Scripture and rest on tradition.",
+      "The refusal to publish a definite list of traditions is a tactic to keep tradition available in every dispute.",
+      "When Catholics cite Scripture for these doctrines they do so against their own admission."
+    ],
+    "concepts": [
+      "catalogue of traditions",
+      "Catholic doctrines",
+      "sacrifice of the mass",
+      "purgatory",
+      "Roman primacy",
+      "admission of adversaries"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e35309-d1e109",
+        "wWpoi1-e35309-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e35309-d1e109": {
+    "summary": "Garbled chapter heading ('Caput quintum. Quae dogmata a Papistis Traditionum authoritate defendantur') encoded as a paragraph, announcing the chapter on which doctrines the Catholics defend by tradition.",
+    "claims": [],
+    "concepts": [
+      "catalogue of traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35309-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e35309-d1e118": {
+    "summary": "Whitaker sets out to establish which Catholic doctrines and practices are defended by unwritten tradition rather than Scripture. No one has published a catalogue; Catholics say generally that whatever they teach or do that is not in Scripture belongs to tradition, and Trent commands equal reverence for traditions without saying which they are. He gathers lists: Pedro de Soto (against Brenz) calls apostolic traditions all observances whose origin cannot be found in Scripture, such as the sacrifice of the altar, chrism, invocation of saints, prayers for the dead, the Roman primacy, the consecration of baptismal water, confirmation, orders, matrimony, penance and extreme unction, merit, satisfaction and enumeration of sins; Canisius adds images, set fasts, Lent and the whole mass liturgy; Lindanus gives a large farrago including Peter's being in Rome, the seven sacraments (resting on Florence), real presence, communion in one kind, the Eucharist as sacrifice, private masses, confession, indulgences and purgatory (some of his items, like infant baptism and original sin, are actually written); Perez adds clerical celibacy. Whitaker welcomes the admission that none of these rests on sure scriptural authority, notes that Catholics adduce Scripture only for show, and charges them with refusing a fixed catalogue in order to keep free recourse to tradition in every question. He turns to the state of the question.",
+    "claims": [
+      "No authoritative Catholic list of unwritten traditions exists, and Trent did not specify them.",
+      "By Soto's and others' admission nearly all disputed Catholic doctrines rest on tradition rather than Scripture.",
+      "Some items listed as traditions, such as infant baptism and original sin, are in fact written in Scripture.",
+      "The doctrine of seven sacraments rests only on the recent authority of the Council of Florence.",
+      "Catholics withhold a fixed catalogue of traditions in order to retreat to tradition whenever Scripture fails them."
+    ],
+    "concepts": [
+      "catalogue of traditions",
+      "sacraments",
+      "invocation of saints",
+      "purgatory",
+      "indulgences",
+      "clerical celibacy",
+      "polemic"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e244"
+      ]
+    }
+  }
+}

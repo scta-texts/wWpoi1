@@ -1,0 +1,121 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T02:30:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e24381": {
+    "summary": "The opening chapter of Whitaker's fourth question (on the perspicuity of Scripture) states the controversy. From Christ's command to search the Scriptures arises the question whether Scripture is so obscure that it cannot be understood, or clear enough that the people may profitably read it. The Catholic view (Eck, Hosius, the Cologne censors, Andrada, Lindanus, Stapleton, the Rheims annotators, Bellarmine, Prateolus, Sixtus of Siena, Costerus) is that Scripture is so obscure that the unlearned should be kept from it; they falsely attribute to Protestants the claim that everything in Scripture is easy and needs no interpretation. Whitaker sets out the real Protestant view through Luther's distinctions: the things of Scripture (the dogmas) are clear though many words are obscure; obscurity comes from our blindness, not from Scripture; the hidden things of God differ from what Scripture reveals; and Scripture has an external clarity in the ministry of the word and an internal clarity given only by the Spirit. The state of the question is two axioms: Scripture can be read with profit by the people, and everything necessary to salvation is set out in plain words; many places remain obscure and need interpretation by ministers.",
+    "claims": [
+      "Christ's command to search the Scriptures raises the question of their clarity.",
+      "Protestants have never claimed that everything in Scripture is easy or needs no interpretation.",
+      "The Catholic position is that Scripture is so obscure that the unlearned should not read it.",
+      "The dogmas of Scripture are clear even though many words and passages are obscure.",
+      "Scripture's external clarity lies in the ministry of the word; its internal clarity is given only by the Spirit.",
+      "Scripture can be read with profit by the people.",
+      "Everything necessary to salvation is set out in plain words in Scripture."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "obscurity of Scripture",
+      "lay reading of Scripture",
+      "res and signa",
+      "internal and external clarity",
+      "illumination",
+      "necessary to salvation",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e24381-d1e109",
+        "wWpoi1-e24381-d1e122",
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  },
+  "wWpoi1-e24381-d1e109": {
+    "summary": "The printed title, encoded as a paragraph and garbled: 'Controversiae primae quaestio quarta, de perspicuitate Scripturarum', followed by stray letters and the marginal heading 'De statu Quaestionis'. It announces the fourth question, on the clarity of Scripture, beginning with the state of the question.",
+    "claims": [],
+    "concepts": [
+      "perspicuity of Scripture",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e24381-d1e122": {
+    "summary": "Whitaker grounds the question again on John 5:39: since Christ commands us to search the Scriptures, are they so full of obscurity that they cannot be understood, or is there a light and clarity in them that makes reading them useful to the people? This concerns the nature of Scripture. He complains that the Catholics either misunderstand or slander the Protestant view, attributing to it the claim that Scripture is entirely easy, though Protestants openly confess that many places are obscure. Trent defined nothing, so he gathers the Catholic view from its authors: Eck, who mocks the idea that laymen and old women should handle Scripture; Hosius; the Cologne censors against Monheim, who would forbid the unlearned even the Passion narrative; Andrada; Lindanus, who extends to all Scripture what Peter said of some things in Paul (2 Pet 3:16); Stapleton, who makes the Church interpreter because of Scripture's pervasive difficulty; the Rheims annotators, who claim Paul's teaching on justification by faith is the hardest, though Paul states it most plainly; Bellarmine, whose state of the question (whether Scripture suffices without interpretation to end all controversies) fights a position no one holds; Prateolus, Sixtus of Siena and Costerus. Their view is that Scripture is too obscure for the unlearned; the view they ascribe to Protestants, that all is plain and needs no interpretation, is false.",
+    "claims": [
+      "Christ's command to search the Scriptures presupposes that they can be understood.",
+      "Protestants confess that many places of Scripture are obscure and difficult.",
+      "The Council of Trent defined nothing on the clarity of Scripture.",
+      "The Catholic writers hold that Scripture is so obscure that the people should be kept from reading it.",
+      "Peter's remark about hard things in Paul cannot be extended to all Scripture.",
+      "Paul states the doctrine of justification by faith with particular clarity.",
+      "Bellarmine's statement of the question attacks a position Protestants do not hold."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "obscurity of Scripture",
+      "lay reading of Scripture",
+      "Council of Trent",
+      "justification by faith",
+      "status quaestionis",
+      "misrepresentation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-d1e109",
+        "wWpoi1-e24381-d1e329",
+        "wWpoi1-e18191-d1e125"
+      ]
+    }
+  },
+  "wWpoi1-e24381-d1e329": {
+    "summary": "Whitaker sets out the true Protestant view from Luther. In the Assertio Luther calls Scripture most clear and its own interpreter; in De servo arbitrio he says nothing in Scripture is obscure, explaining that while many words and passages are obscure, no dogma is: the Trinity, Christ's passion and reign are plain. Against Stapleton, who reads this as reducing all difficulty to ignorance of grammar and cites Origen and Jerome, Whitaker answers that the grammatical sense is always the best but sometimes very hard to find. Luther adds that the things are in the light even if some signs are dark; where the things seem obscure, the fault is our blindness (the veil of 2 Cor 3:14-16; 'if our Gospel be hid' 2 Cor 4:3), as the blind cannot see the sun. This does not condemn the Fathers, who saw the saving dogmas even if they erred on particular places. Against Erasmus, Luther distinguishes dogmas obscure in themselves but clear as Scripture proposes them, and the hidden things of God (Rom 11:33: the number of the elect, the day of judgement) from the things of Scripture; disputes arise from the sophistry of scholastics, not from Scripture. He also distinguishes internal clarity, which without the Spirit's light is nil even for one iota (Ps 14:1), from external clarity in the ministry of the word, by which all dogmas are clear. This marks the difference between theology and philosophy: historical faith in the articles is possible without the Spirit, as for the wicked and demons, but certain, saving knowledge (plerophoria) is not. Luther admits many obscurities left by God to keep us pupils of the Spirit. The Protestant axioms are: Scripture can be read with profit by the people, and everything necessary to salvation is set out in plain words; yet many places are obscure and need explanation by ministers and the learned.",
+    "claims": [
+      "Scripture is clear and its own interpreter, if this is rightly understood.",
+      "Many words and passages of Scripture are obscure, but no dogma of faith is.",
+      "The grammatical sense is always the true sense but is sometimes hard to find.",
+      "Where the things of Scripture seem obscure, the cause is human blindness, not Scripture.",
+      "The hidden judgements of God differ from the things revealed in Scripture.",
+      "Scripture has an external clarity in the ministry of the word and an internal clarity given only by the Spirit.",
+      "Historical faith is possible without the Spirit; saving certainty (plerophoria) is not.",
+      "Scripture can be read profitably by the people, and all things necessary to salvation are plainly stated.",
+      "Many places are obscure, so ministers and the learned must be heard."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "res and signa",
+      "internal and external clarity",
+      "grammatical sense",
+      "hidden God",
+      "historical faith",
+      "plerophoria",
+      "illumination",
+      "theology and philosophy",
+      "necessary to salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-d1e122",
+        "wWpoi1-e24875-d1e116"
+      ]
+    }
+  }
+}

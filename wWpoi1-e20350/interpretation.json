@@ -1,0 +1,162 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e20350": {
+    "summary": "The fifth chapter answers Stapleton's third argument: the 'deuterocanonical' books, once doubted, were gradually received by the Church's authority, so the canon depends on the Church. Whitaker replies that the Church never received the Old Testament apocrypha (Laodicea and Jerome exclude them) and could not make non-canonical books canonical; that the disputed New Testament books were eventually received because their divine doctrine was recognized, which is a reason open to us too; and that if, as Stapleton says, canonical and spurious books were equal in themselves, the Church erred in treating them unequally. He then rebuts three patristic testimonies: Eusebius lists books 'according to' Church tradition, not 'because of' it, and his list cuts against the Catholics too; Augustine's rule in De doctrina christiana guides beginners to follow the Church at first, while mature faith rests on the Spirit and the majesty of doctrine; and Augustine's Contra Faustum shows that the canon was fixed by the apostles, who acted as extraordinary organs of the Spirit, not as ministers whose power passes to later pastors.",
+    "claims": [
+      "The Church never received the Old Testament apocrypha into the canon, and no ancient council did.",
+      "The Church cannot make canonical a book that is not canonical in itself.",
+      "The disputed New Testament books were received because their divine doctrine was recognized.",
+      "Church tradition is an external argument for the canon; full assurance requires the Spirit's internal testimony.",
+      "The Church's voice is the occasion and rudiment of faith in Scripture; its form and full assurance come from the Spirit.",
+      "The canon was fixed by the apostles as extraordinary organs of the Spirit, an authority not passed on to later pastors."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "deuterocanonical books",
+      "apocrypha",
+      "antilegomena",
+      "tradition",
+      "internal testimony of the Holy Spirit",
+      "apostolic authority",
+      "plerophoria"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e20350-d1e109",
+        "wWpoi1-e20350-d1e118",
+        "wWpoi1-e20350-d1e280",
+        "wWpoi1-e20350-d1e378",
+        "wWpoi1-e20350-d1e477"
+      ]
+    }
+  },
+  "wWpoi1-e20350-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled; only the closing 'and is rejected' survives, i.e. Stapleton's third argument is stated and refuted.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20350-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e20350-d1e118": {
+    "summary": "Whitaker states Stapleton's third argument (book 9, ch. 6): by the Church's authority the 'apocrypha of the first kind', once doubtful, were gradually received into the canon. These deuterocanonical books are, in the Old Testament, Tobit, Judith, Ecclesiasticus and the rest discussed in the first question, and in the New Hebrews, Revelation, 2-3 John, 2 Peter, the story of the adulteress, Jude and James; Stapleton adds Hermas, Barnabas, the Acts of Paul, the Gospel of the Hebrews and the Travels of Paul, holding them all of one nature, so that the only difference is the Church's judgement. Whitaker objects that the Church could not make such a distinction if the books were alike, and gives four replies. The Church never received the Old Testament apocrypha (only recent councils do). It could not, since it can only declare canonical books that are canonical in themselves; Laodicea excluded them and Jerome said no dogma can be proved from them. The disputed New Testament books were received because the Church perceived their inspired doctrine, which can persuade us too. And some churches always received them (Eusebius on James), which cannot be said of Barnabas or the Gospel of the Hebrews; if the books were equal in themselves and the Church made them unequal for us, it erred, for it cannot change a book's quality but only declare it.",
+    "claims": [
+      "If canonical and spurious books were equal in nature, the Church could have no ground for distinguishing them.",
+      "No council but recent ones ever received the Old Testament apocrypha into the canon.",
+      "The Church can only declare canonical what is canonical in itself.",
+      "The disputed New Testament books were received because their doctrine was recognized as divinely inspired.",
+      "The Church cannot change the quality of a book, only pronounce it as it is."
+    ],
+    "concepts": [
+      "deuterocanonical books",
+      "apocrypha",
+      "antilegomena",
+      "canon of Scripture",
+      "authority of the Church",
+      "Council of Laodicea",
+      "inspiration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20350-d1e280",
+        "wWpoi1-e20062-d1e153"
+      ]
+    }
+  },
+  "wWpoi1-e20350-d1e280": {
+    "summary": "Whitaker examines Stapleton's first patristic witness, Eusebius (Church History 3.25), who makes Church tradition the clear mark of canonical books. He replies three ways. Eusebius's tradition excludes books the Catholics hold canonical (Tobit, Judith, Hebrews, James, Revelation), so if it were decisive it would tell against them as much as against Protestants. Church tradition is a genuine but external argument that can convince opponents, as with the Trinity and other articles, but solid assent requires the Spirit's internal testimony backed by Scripture. And Eusebius lists books 'according to' (kata) tradition, not 'because of' (dia) it: we believe through the Church's ministry, not because of its authority.",
+    "claims": [
+      "Eusebius's tradition, if decisive, would exclude books the Catholics accept as canonical.",
+      "Church tradition is an external argument for canonicity that can convince but not produce firm assent.",
+      "Firm assent to the canon requires the internal testimony of the Spirit.",
+      "Believing according to tradition differs from believing because of tradition.",
+      "We believe through the Church's ministry, not on account of its authority."
+    ],
+    "concepts": [
+      "tradition",
+      "Eusebius's canon list",
+      "external argument",
+      "internal testimony of the Holy Spirit",
+      "ministry of the Church",
+      "antilegomena"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20350-d1e118",
+        "wWpoi1-e20350-d1e378"
+      ]
+    }
+  },
+  "wWpoi1-e20350-d1e378": {
+    "summary": "The second testimony is Augustine's rule (De doctrina christiana 2.8) that the faithful should prefer books received by all Catholic churches, then those received by more and weightier churches. Stapleton infers that the whole difference between books depends on the churches' varying judgement; Whitaker calls this absurd, since churches judge variably while Scripture stays the same. Augustine is advising beginners to listen first to the Church as teacher, which is sound; but once one reads and weighs the books, one believes them canonical through the Spirit's testimony and the majesty of their doctrine. Two points follow against the Catholics: Augustine knew no single external Roman judgement binding all Christians, or he would have sent the beginner to Rome; and true churches can differ about some books, so not all who have the Spirit judge alike. In short, the Church's teaching is the occasion and rudiment of faith in Scripture, while its form and plerophoria depend on the Spirit's internal testimony.",
+    "claims": [
+      "Scripture's truth cannot depend on the varying judgement of churches, since Scripture does not vary.",
+      "Augustine's rule guides beginners to follow the Church at first, not mature believers in the ground of their faith.",
+      "Augustine knew no binding external judgement of the Roman Church on the canon.",
+      "True churches have differed on some books without ceasing to be churches.",
+      "The Church's voice is the occasion and rudiment of faith in Scripture; the Spirit gives its form and full assurance."
+    ],
+    "concepts": [
+      "Augustine's canon rule",
+      "tradition",
+      "beginners in faith",
+      "internal testimony of the Holy Spirit",
+      "plerophoria",
+      "Roman Church",
+      "antilegomena"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20350-d1e280",
+        "wWpoi1-e18902-d1e896"
+      ]
+    }
+  },
+  "wWpoi1-e20350-d1e477": {
+    "summary": "The third testimony is Augustine, Contra Faustum 11.5: the excellence of canonical authority, confirmed in the apostles' time and set on high through the succession of bishops and spread of churches. Stapleton reads this as Scripture enthroned by the Church's approval; Whitaker says it shows only that the apostles confirmed the canon and later bishops revered it. Against the Catholics it shows that the canon was fixed in its number in the apostles' time (so recent councils adding Old Testament apocrypha count for nothing), that the New Testament books were written and confirmed by the apostles, and that the Church now has no power to add to the canon. John lived long to confirm the books, Jerome reports a forged Acts of Paul condemned by an apostle, and Tertullian speaks of the apostolic autographs. To the objection that later pastors in council share the apostles' power, he distinguishes the apostles as chief teachers from the apostles as immediate organs chosen by God to write Scripture: they sealed the canon in the latter, extraordinary role, as the Spirit's tongue, so nothing follows for the Church's perpetual authority.",
+    "claims": [
+      "The canon was fixed in its number in the apostolic age.",
+      "Recent councils cannot add books to the canon.",
+      "The apostles sealed the canon as extraordinary, immediate organs of the Holy Spirit, not as ordinary ministers.",
+      "Because the apostles' authority was extraordinary, later pastors do not inherit power to fix the canon.",
+      "Later doubts about some books arose from human weakness, not from any defect in Scripture."
+    ],
+    "concepts": [
+      "apostolic authority",
+      "canon of Scripture",
+      "episcopal succession",
+      "extraordinary ministry",
+      "organs of the Holy Spirit",
+      "councils",
+      "autographs"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20350-d1e378",
+        "wWpoi1-e20350-d1e118"
+      ]
+    }
+  }
+}

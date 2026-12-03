@@ -1,0 +1,476 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:51:16Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e37490": {
+    "summary": "Chapter 10 answers Bellarmine's case that there are in fact true unwritten traditions: his first argument (if Scripture lacks something necessary, there must be an unwritten word) and his second, from scriptural testimonies, borrowed largely from Cano. Whitaker takes the texts in turn: John 16:12 ('many things… you cannot bear now'), John 21:25, Acts 1:3, 1 Corinthians 11 ('the rest I will set in order'), 2 Thessalonians 2:15 ('hold the traditions… by word or by letter'), Timothy's 'deposit', 'form of sound words' and 'commit to faithful men', 2 and 3 John, Cano's 1 Corinthians 11:16, 1 Timothy 6:3 and Galatians 1:9, the Rheims annotators' Jannes and Jambres, Acts 20:35, 1 Corinthians 15:3 and Jude 9, and Lindanus' Jeremiah 31. His recurrent replies are that what was unwritten at a given moment is now written in the completed canon; that 'tradition' in these texts means the whole apostolic doctrine, which is in Scripture, or free ceremonies; that the inference from 'something unwritten' to 'these Catholic traditions' is unproved; and that the Fathers (Augustine, Cyril, Tertullian, Ambrose) read these texts as he does.",
+    "claims": [
+      "God provided sufficiently for his Church by giving it a Scripture containing all doctrine necessary for salvation.",
+      "The 'many things' Christ deferred in John 16 were the same doctrine more fully explained by the Spirit, and Augustine condemns those who claim to know them.",
+      "What was unwritten when an epistle was composed was later written in the completed New Testament canon.",
+      "Paul's 'traditions' in 2 Thessalonians 2:15 mean his whole doctrine, all of which is now in Scripture.",
+      "Unwritten apostolic customs concerned free ceremonies of order and decency, not necessary doctrine.",
+      "Even if something remained unwritten, it does not follow that it is identical with the Catholic traditions.",
+      "Facts known only by tradition, like the names of the magi, are not necessary for salvation."
+    ],
+    "concepts": [
+      "unwritten traditions",
+      "completion of the canon",
+      "apostolic deposit",
+      "2 Thessalonians 2:15",
+      "John 16:12",
+      "free ceremonies",
+      "exegesis of proof texts"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e37490-d1e109",
+        "wWpoi1-e37490-d1e120",
+        "wWpoi1-e37490-d1e142",
+        "wWpoi1-e37490-d1e355",
+        "wWpoi1-e37490-d1e491",
+        "wWpoi1-e37490-d1e556",
+        "wWpoi1-e37490-d1e650",
+        "wWpoi1-e37490-d1e780",
+        "wWpoi1-e37490-d1e913",
+        "wWpoi1-e37490-d1e987",
+        "wWpoi1-e37490-d1e1092",
+        "wWpoi1-e37490-d1e1179",
+        "wWpoi1-e37490-d1e1218",
+        "wWpoi1-e37490-d1e1260",
+        "wWpoi1-e37490-d1e1305",
+        "wWpoi1-e37490-d1e1371",
+        "wWpoi1-e37490-d1e1408",
+        "wWpoi1-e37490-d1e1438",
+        "wWpoi1-e37490-d1e1564"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e109": {
+    "summary": "Garbled chapter heading encoded as a paragraph, partly in corrupted Greek, ending '…Bellarminus probat, esse aliquas veras Traditiones'; it announces the arguments by which Bellarmine proves that there are some true traditions.",
+    "claims": [],
+    "concepts": [
+      "unwritten traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e120": {
+    "summary": "Bellarmine now seeks to show that true traditions exist in fact. His first argument rests on what precedes: if Scripture does not contain everything necessary, there must be an unwritten word, otherwise God would not have provided well for his Church. Whitaker replies that God provided excellently by giving Scripture, which contains full and perfect doctrine for salvation; everything Bellarmine adduced is either in Scripture or not necessary.",
+    "claims": [
+      "God provided for his Church by giving it Scripture containing all doctrine necessary for salvation.",
+      "Everything Bellarmine adduced as unwritten is either in Scripture or not necessary."
+    ],
+    "concepts": [
+      "providence",
+      "sufficiency of Scripture",
+      "unwritten word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e142": {
+    "summary": "Second argument, from Scripture; first text, John 16:12 ('I have yet many things to say to you, but you cannot bear them now'). Whitaker answers in four points. (1) The 'many things' were the same as Christ had already taught, to be repeated and explained because the disciples were slow; the Spirit would teach and recall what Christ had said (John 14:26), as when they later understood the saying about the temple (John 2:22); the Catholic Jansenius agrees, and Christ says he made known all he heard from the Father (John 15:15). (2) The Spirit taught them all things, which they delivered to the churches and also committed to writing; inferring 'so not all is written' from 'I will not say it now' is ignoratio elenchi. (3) Inferring that the unsaid things are the Catholic traditions is a fallacy of the consequent; Catholic traditions (rites, ceremonies, fasts, images) are so easy and childish that any dull person could grasp them, so they cannot be what exceeded the apostles' capacity. (4) The Catholics imitate the ancient heretics, who according to Augustine (In Ioannem tract. 96–97) all used this verse to pass off their inventions; Augustine says it is rash to claim to know what Christ did not say, and thought the things were higher mysteries. The Catholics would have to prove both that these things remain unwritten and that they are their traditions.",
+    "claims": [
+      "The 'many things' of John 16:12 were the same doctrine Christ had taught, to be explained more fully by the Spirit.",
+      "The Spirit taught the apostles all things, which they also committed to writing.",
+      "From 'Christ did not say these things then' it does not follow that they remain unwritten.",
+      "Catholic traditions are too trivial to be the things the apostles could not yet bear.",
+      "Using John 16:12 to support one's own additions is the method of the ancient heretics, as Augustine says.",
+      "Augustine judged it rash to claim knowledge of what Christ left unsaid."
+    ],
+    "concepts": [
+      "John 16:12",
+      "teaching of the Holy Spirit",
+      "unwritten traditions",
+      "fallacy of the consequent",
+      "heretical method",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e355": {
+    "summary": "Second text, John 21:25 (if all Jesus did were written the world could not contain the books), from which Bellarmine infers much is unwritten. Whitaker finds three errors. (1) John speaks of Christ's deeds (signs and miracles), not his doctrine (cf. John 20:30); the written miracles sufficiently prove his divinity and seal his doctrine, and the expression is a familiar scriptural hyperbole answering curious questions about the rest of Christ's life. (2) 'Not all is written, therefore not all necessary things are written' does not follow: John 20:30–31 says what is written suffices for faith and life, and Augustine (tract. 49) and Cyril (In Ioannem XII) say the things chosen for writing suffice for the salvation of believers, both for morals and doctrine. (3) If the unwritten things were Catholic traditions, these would be infinite and beyond enumeration.",
+    "claims": [
+      "John 21:25 concerns Christ's deeds, not his doctrine.",
+      "The written miracles suffice to confirm Christ's divinity and doctrine.",
+      "John 20:31 teaches that what is written suffices for faith and eternal life.",
+      "Augustine and Cyril hold that what was written was chosen as sufficient for salvation in doctrine and morals.",
+      "If this text referred to Catholic traditions, they would be infinite."
+    ],
+    "concepts": [
+      "John 21:25",
+      "sufficiency of Scripture",
+      "miracles",
+      "hyperbole",
+      "patristic exegesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e142"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e491": {
+    "summary": "Third text, Acts 1:3: Christ spent forty days with the disciples speaking of the kingdom of God, and Bellarmine says he surely then told them what he had withheld (the mass, sacraments, ordination), which they delivered to the Church. Whitaker grants that the apostles faithfully delivered what they received but denies the inference: Bellarmine's 'no doubt' is an assertion, not an argument, and assuming that these were his traditions begs the question; Christ was with them only intermittently (Oecumenius; John 20:26). What he said can be learned from Matthew 28, Mark 16, Luke 24, John 20–21 and Acts 1: he opened the Scriptures, gave authority over demons and over sins, attested his resurrection and commanded preaching to all nations, so no conjecture is needed.",
+    "claims": [
+      "Bellarmine's claim that Christ taught Catholic traditions during the forty days is an unproved assertion that begs the question.",
+      "What Christ said in the forty days can be learned from the written Gospels and Acts."
+    ],
+    "concepts": [
+      "Acts 1:3",
+      "forty days",
+      "petitio principii",
+      "unwritten traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e142"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e556": {
+    "summary": "Next testimony, 1 Corinthians 11, where Bellarmine says Paul begins both his topics, the manner of praying and of receiving the Eucharist, from tradition; first, 'I praise you that you remember me in all things and keep the traditions' (11:2), concerning unwritten things, as Chrysostom, Theophylact and Epiphanius say. Whitaker concedes these things may not be written, but if they are free and indifferent ceremonies of external decorum, they do not touch the Protestant claim, which concerns necessary doctrine, not changeable rites. If 'tradition' means Paul's whole doctrine, as Whitaker thinks, part necessary and part free, it does not follow that because not all was written when 1 Corinthians was composed, it is not all written now in the completed canon. The rule about men praying uncovered and women covered is itself a changeable custom not kept even by the Catholics.",
+    "claims": [
+      "Protestants do not claim that all free ceremonies are written in Scripture, only all necessary doctrine.",
+      "Ceremonies of external decorum vary with times and persons and are not perpetual.",
+      "That not all apostolic doctrine was written when 1 Corinthians was composed does not show it is unwritten now.",
+      "Head-covering in worship is a changeable custom not binding on all churches."
+    ],
+    "concepts": [
+      "1 Corinthians 11",
+      "free ceremonies",
+      "adiaphora",
+      "completion of the canon",
+      "necessary doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e650",
+        "wWpoi1-e35444-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e650": {
+    "summary": "Bellarmine's second appeal to 1 Corinthians 11: Paul delivers what he received from the Lord about the Eucharist, and promises 'the rest I will set in order when I come' (11:34), which Catholics rightly think included ordination, the sacrifice of the altar and the matter and form of the other sacraments, nor can heretics show the contrary. Whitaker replies that what Paul received he wrote there, as do three evangelists. The 'rest' concerns lighter external matters of order (the verb diatassomai), as Chrysostom reads it: either fuller explanation of what is written or minor things. Even if necessary, are they written nowhere else, and are they the Catholic traditions? He accepts Bellarmine's challenge to show the contrary: Paul says the Corinthians were already enriched in all word and knowledge (1:5) and had received the gospel by which they are saved (15:1–2), so all necessary doctrine had been delivered before the letter; hence either the Catholic items are not necessary or Paul is contradicted. Bellarmine improperly shifts the burden of proof and rests the gravest Catholic doctrines on 'Catholics rightly think', which is conjecture, not proof.",
+    "claims": [
+      "What Paul received from the Lord about the Eucharist is written in 1 Corinthians and the Gospels.",
+      "'The rest I will set in order' concerns minor matters of external order, as Chrysostom suggests.",
+      "The Corinthians had already received all necessary doctrine before Paul wrote, so the deferred matters cannot be necessary Catholic doctrines.",
+      "Bellarmine wrongly shifts the burden of proof and rests major doctrines on mere conjecture."
+    ],
+    "concepts": [
+      "1 Corinthians 11:34",
+      "Eucharist",
+      "burden of proof",
+      "conjecture",
+      "sacrifice of the mass",
+      "church order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e556"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e780": {
+    "summary": "Next testimony, 2 Thessalonians 2:15 ('stand fast and hold the traditions you were taught, whether by word or by our letter'), the Catholics' strongest text. Whitaker rejects reading it as minor rites, since the context (the coming devastation of Antichrist) shows that 'traditions' means Paul's whole doctrine, delivered orally and in writing. One Protestant answer is that the spoken and written teachings were the same; Bellarmine objects that 'eite… eite' is disjunctive (Whitaker shows from 1 Corinthians 13:8 that it can be conjunctive) and that 1 Thessalonians does not contain a hundredth of necessary doctrine. Whitaker grants the last point and deems that answer weak, though many Protestants rest in it. His own answer: when Paul wrote, the New Testament canon was not yet composed, scarcely any New Testament book existed (by Irenaeus' dating even Matthew was later, the letter being written 17 or 18 years after the ascension); so it does not follow that what was then unwritten is unwritten now, since we have more books than the Thessalonians. Bellarmine attacks this answer in two ways.",
+    "claims": [
+      "In 2 Thessalonians 2:15 'traditions' means Paul's whole doctrine, not minor rites.",
+      "The particle 'eite' can be conjunctive, so the verse need not distinguish two different contents.",
+      "The answer that Paul's oral and written teaching were identical is weak, since 1 Thessalonians does not contain all necessary doctrine.",
+      "When 2 Thessalonians was written, the New Testament canon did not yet exist, so the verse does not show that necessary doctrine remains unwritten now.",
+      "Later Christians have more Scripture than the Thessalonians had."
+    ],
+    "concepts": [
+      "2 Thessalonians 2:15",
+      "completion of the canon",
+      "apostolic tradition",
+      "oral and written teaching",
+      "dating of New Testament books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e913",
+        "wWpoi1-e37490-d1e987"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e913": {
+    "summary": "Bellarmine's first objection to Whitaker's answer: Paul told the Thessalonians something not found elsewhere in Scripture, namely the time of Antichrist's coming (2 Thessalonians 2:5), as Augustine (City of God XX.19) says they knew and we do not. Whitaker says he abuses both texts. Had Paul given a date, they would not have expected Christ's coming at once; 'I told you these things' refers to the sequence just described (Antichrist revealed, sitting in God's temple), not a date. If Paul had given a date as tradition, the Catholics, who claim all apostolic traditions, could tell it, which they deny anyone can. Augustine says only that the Thessalonians knew what was delaying Antichrist's coming (whether the Roman empire or the unfinished preaching of the gospel), which we can ignore without loss to faith.",
+    "claims": [
+      "Paul did not teach the Thessalonians the time of Antichrist's coming.",
+      "2 Thessalonians 2:5 refers to the sequence of events Paul has just described.",
+      "If the date were an apostolic tradition, Catholics who claim to possess all traditions should know it.",
+      "Augustine says only that the Thessalonians knew what restrained Antichrist, knowledge not necessary to faith."
+    ],
+    "concepts": [
+      "Antichrist",
+      "2 Thessalonians 2",
+      "Augustine",
+      "eschatology",
+      "unwritten traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e780"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e987": {
+    "summary": "Bellarmine's second objection: even if everything is written in other books, Paul did not promise that the apostles would write the rest but said 'hold the traditions'. Whitaker replies that the other apostles wrote as the Spirit commanded, and that much found elsewhere in Scripture (Christ's birth, death, resurrection, ascension, return and the whole mystery of redemption) was not yet written for the Thessalonians; Paul mentions traditions precisely because these were not yet written. Against Basil, Chrysostom and Theophylact he sets Ambrosiaster, who reads 'traditions' as the gospel doctrine fully set out in Scripture. He adds three points: (1) the Catholics must prove that the unwritten things are their traditions; (2) by the same formula some necessary things would not have been delivered orally, which they deny; (3) Paul addresses all the Thessalonians, so these cannot be secret traditions entrusted to a few perfect men, as Cano (from Hilary and Origen on Moses' secret law given to Joshua) claims the apostles did.",
+    "claims": [
+      "The other apostles wrote what the Holy Spirit commanded, completing what was not yet written.",
+      "Paul mentions traditions because essential gospel doctrine was not yet written for the Thessalonians.",
+      "Ambrosiaster takes 'traditions' in 2 Thessalonians 2:15 as the gospel doctrine contained in Scripture.",
+      "The text, by parity, would also imply that some necessary things were not delivered orally.",
+      "Paul's traditions were given to the whole church, not secret doctrines entrusted to a few."
+    ],
+    "concepts": [
+      "2 Thessalonians 2:15",
+      "completion of the canon",
+      "secret tradition",
+      "esotericism",
+      "Ambrosiaster"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e780"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1092": {
+    "summary": "Fourth testimony, Paul's charges to Timothy; first, 'keep the deposit' (1 Timothy 6:20), which Bellarmine says means a treasury of unwritten doctrine. Whitaker notes that Cajetan takes the deposit as the flock committed to Timothy, which would overturn the argument, though he does not adopt it. Granting it means the treasury of sound doctrine, it does not follow that this doctrine is unwritten: urging someone to keep the Catholic faith does not imply it cannot be drawn from Scripture. To Bellarmine's jibe that Scripture is better kept in libraries and papers, Whitaker retorts that Paul means inward keeping in the heart, revealing the Jesuit's profane mind. Against the Fathers Bellarmine cites he sets Tertullian (De praescriptione), who takes the deposit as the doctrine written in that very epistle, and himself adds that the deposit includes Timothy's office and the Spirit's gifts for it.",
+    "claims": [
+      "The 'deposit' of 1 Timothy 6:20 is sound doctrine, which does not imply unwritten doctrine.",
+      "Exhortation to keep sound doctrine does not imply that it cannot be drawn from Scripture.",
+      "Paul speaks of keeping doctrine in the heart, not of the custody of books.",
+      "Tertullian takes the deposit as the doctrine written in the epistle itself.",
+      "The deposit also includes Timothy's office and the gifts of the Spirit for it."
+    ],
+    "concepts": [
+      "deposit of faith",
+      "1 Timothy 6:20",
+      "sound doctrine",
+      "Tertullian",
+      "Cajetan"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1179",
+        "wWpoi1-e37490-d1e1218"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1179": {
+    "summary": "Second text, 2 Timothy 1:13 ('hold the pattern of sound words which you heard from me, in faith and love'). Whitaker explains hypotyposis as an exact image, so Timothy must change the apostolic doctrine neither in matter nor in form. Nothing follows for traditions: Paul names the heads of sound words, faith and love, and both can be drawn from Scripture, since love hangs on the two commandments on which all the law and prophets depend (Matthew 22:37–40), and faith extends no further than love.",
+    "claims": [
+      "Timothy must preserve apostolic doctrine unchanged in both matter and form.",
+      "Faith and love, the heads of sound doctrine, can both be drawn from Scripture.",
+      "The whole content of love is contained in the law and the prophets."
+    ],
+    "concepts": [
+      "2 Timothy 1:13",
+      "pattern of sound words",
+      "faith and love",
+      "double commandment of love"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1092"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1218": {
+    "summary": "Third text, 2 Timothy 2:2 ('what you heard from me before many witnesses, commit to faithful men able to teach others'), which Bellarmine says must mean traditions, since otherwise Paul would have said 'what I wrote'. Whitaker answers that Paul commends sound doctrine, but none other than that contained in Scripture; the command to pass it on means it should be proclaimed and not buried in books, as learned theologians today teach others what they draw from Scripture. The inference from 'hand on what you heard' to 'it cannot be found in Scripture' is the weakest possible.",
+    "claims": [
+      "2 Timothy 2:2 commends sound doctrine contained in Scripture.",
+      "The command to hand on doctrine concerns its public teaching, not its unwritten status.",
+      "Teaching orally what one heard does not imply that it is absent from Scripture."
+    ],
+    "concepts": [
+      "2 Timothy 2:2",
+      "teaching office",
+      "oral teaching",
+      "sound doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1092"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1260": {
+    "summary": "Fifth testimony, 2 John 12 and 3 John 13 (John had much to write but preferred to speak face to face), from which Bellarmine infers that John told disciples things not in Scripture. Whitaker replies that not everything is in those very brief letters, but this says nothing about the rest of Scripture; arguing from so small a part to the whole is like saying that because the finger is not the whole body, the body's nature is not in its parts. What John deferred was surely what Scripture elsewhere sets out plainly: Christ's benefits and nature, the mysteries of religion, the way of salvation. He notes that these testimonies come from Cano (De locis III.3).",
+    "claims": [
+      "The brevity of John's short letters says nothing about the sufficiency of Scripture as a whole.",
+      "What John deferred to oral conversation was doctrine elsewhere set out in Scripture.",
+      "Bellarmine took these proof texts from Cano."
+    ],
+    "concepts": [
+      "2 and 3 John",
+      "part and whole",
+      "oral teaching",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1305"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1305": {
+    "summary": "Whitaker turns to the additional texts in Cano (De locis III.6). First, 1 Corinthians 11:16 ('if anyone seems contentious, we have no such custom, nor the churches of God'), from which Cano argues that church tradition refutes those whom neither Scripture nor nature could, and so is stronger than both. Whitaker calls this declamation unworthy of a theologian: Paul does not oppose custom to those who despise Scripture and nature, but says the churches have no custom of contentiousness; he restrains the contentious by the Church's authority rather than confirming a doctrine by custom alone, and the custom of avoiding strife is itself abundantly attested in Scripture.",
+    "claims": [
+      "1 Corinthians 11:16 does not set church custom above Scripture and nature.",
+      "Paul says the churches have no custom of contentiousness, and restrains the contentious by church authority.",
+      "The custom of avoiding strife in the Church is itself grounded in Scripture."
+    ],
+    "concepts": [
+      "1 Corinthians 11:16",
+      "church custom",
+      "authority of tradition",
+      "contentiousness",
+      "Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e556"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1371": {
+    "summary": "Cano's second text, 1 Timothy 6:3 (whoever teaches otherwise and does not consent to the sound words of our Lord Jesus Christ), where Cano says Paul speaks of 'words', not Scriptures. Whitaker replies that by that logic traditions would also be excluded, since they too are written somewhere; 'words' means sound doctrine, not because it is unwritten but because it should not be hidden in books, but brought into the light, held in mind and mouth, and spread.",
+    "claims": [
+      "The term 'words' in 1 Timothy 6:3 does not exclude Scripture.",
+      "Sound doctrine is called 'words' because it is to be proclaimed, not because it is unwritten."
+    ],
+    "concepts": [
+      "1 Timothy 6:3",
+      "sound doctrine",
+      "proclamation",
+      "Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1305"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1408": {
+    "summary": "Cano's third text, Galatians 1:9 (if anyone preaches another gospel than what you received, let him be accursed), stressing 'received', not 'I wrote'. Whitaker, deferring fuller treatment, replies that 'they received' does not imply 'they did not receive it in writing', and that even if the Galatians received much orally, it does not follow that we now hold much only by tradition.",
+    "claims": [
+      "Receiving the gospel orally does not imply that it was not also written.",
+      "What early churches received orally need not be held only by tradition today."
+    ],
+    "concepts": [
+      "Galatians 1:9",
+      "reception of the gospel",
+      "oral and written teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1305"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1438": {
+    "summary": "Texts adduced by the Rheims annotators. (1) 2 Timothy 3:8: Paul learned the names of the magicians Jannes and Jambres from tradition, like the names of the three kings (Melchior, Gaspar, Balthasar), the good thief (Dismas) and the soldier Longinus (a name Whitaker derives from lonche, the lance). Whitaker grants Paul may have known these names from tradition, but such knowledge is not necessary for salvation, or the evangelists would have recorded it; even much of Christ's genealogy came from tradition, yet faith only requires believing Christ descended from Abraham and David, which Scripture confirms. (2) Acts 20:35 ('it is more blessed to give than to receive'), a saying of Christ not in the Gospels: its equivalent is found there (Luke 16:9; 6:35, 38), and not every saying of Christ is written, only every necessary one. (3) 1 Corinthians 15:3 ('I delivered what I received'): the verse continues 'according to the Scriptures', showing Paul drew all he delivered from Scripture; let the Catholics deliver their traditions according to the Scriptures. (4) Jude 9 (Michael's dispute with the devil), known only by tradition: true, but the duty not to speak evil of rulers is taught elsewhere in Scripture. He declines to follow their use of every occurrence of 'paradosis'.",
+    "claims": [
+      "Some facts known by tradition, like names of figures, are not necessary for salvation.",
+      "Whatever in the genealogies of Christ is necessary for faith is confirmed by Scripture.",
+      "The saying in Acts 20:35 has equivalents in the Gospels.",
+      "Not every saying of Christ is written, but every necessary one is.",
+      "Paul's repeated 'according to the Scriptures' in 1 Corinthians 15 shows that what he delivered was drawn from Scripture.",
+      "The moral lesson of Jude 9 is taught elsewhere in Scripture."
+    ],
+    "concepts": [
+      "Rheims New Testament",
+      "non-necessary traditions",
+      "genealogy of Christ",
+      "agrapha",
+      "1 Corinthians 15:3",
+      "Jude 9"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1564"
+      ]
+    }
+  },
+  "wWpoi1-e37490-d1e1564": {
+    "summary": "Other Catholic texts: Lindanus argues from Jeremiah 31:32–33 that since the new covenant is written in hearts, not on stone tablets, the gospel is written in hearts, not books. Whitaker replies that 'I will write in hearts' does not imply 'not on tablets'; the gospel is written in both. The difference between the covenants is comparative, not absolute: under the old most had only the tablets without the covenant inscribed in their hearts, whereas the new would bring fuller gifts of the Spirit and many more with the covenant imprinted on their minds. This closes the treatment of the adversaries' second argument, from Scripture.",
+    "claims": [
+      "The new covenant's being written in hearts does not mean it is not written in books.",
+      "The contrast between old and new covenants in Jeremiah 31 is comparative, concerning the abundance of the Spirit."
+    ],
+    "concepts": [
+      "new covenant",
+      "Jeremiah 31",
+      "law written on the heart",
+      "gifts of the Spirit",
+      "Lindanus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e1438"
+      ]
+    }
+  }
+}

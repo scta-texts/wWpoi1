@@ -1,0 +1,318 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e12980": {
+    "summary": "Chapter 12 answers Bellarmine's defence of the Vulgate New Testament against Chemnitz and Calvin. Whitaker examines twelve places (Matt 9:13 'to repentance'; John 14:26 'dixero' for 'dixi', used to make councils oracles of the Spirit; Rom 1:4 'praedestinatus' for 'declared'; Rom 1:32; Rom 4:2 'legis'; Rom 11:6 omitted clause; Eph 5:32 'sacramentum' for 'mystery'; Eph 6:13; Heb 9:28; Heb 13:16 'promeretur' and merit; Jas 5:15 and extreme unction; 1 John 5:13), then lists many more errors across the NT, and concludes with Erasmus and Clarius (8000 corrections) that the Vulgate is incurably faulty: Protestants return to the Greek fountains.",
+    "claims": [
+      "The Vulgate NT contains many errors, several used to support Roman doctrines (conciliar authority, marriage as sacrament, merit, extreme unction).",
+      "The Greek text is purer than the Vulgate.",
+      "The church should return to the sacred fountains, as Augustine, Jerome and old papal decrees advise."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "Novum Testamentum Graecum",
+      "meritum",
+      "sacramentum",
+      "authoritas conciliorum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e12980-d1e109",
+        "wWpoi1-e12980-d1e131",
+        "wWpoi1-e12980-d1e186",
+        "wWpoi1-e12980-d1e238",
+        "wWpoi1-e12980-d1e281",
+        "wWpoi1-e12980-d1e351",
+        "wWpoi1-e12980-d1e377",
+        "wWpoi1-e12980-d1e423",
+        "wWpoi1-e12980-d1e447",
+        "wWpoi1-e12980-d1e489",
+        "wWpoi1-e12980-d1e525",
+        "wWpoi1-e12980-d1e564",
+        "wWpoi1-e12980-d1e595",
+        "wWpoi1-e12980-d1e628",
+        "wWpoi1-e12980-d1e1053"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e109": {
+    "summary": "Garbled chapter title ('CAPVT DVOBECIUV') run into the opening: finally Bellarmine defends the old Latin NT against Chemnitz and Calvin; Whitaker will refute this defence and show the Greek fountains purer. The drop initial is misread ('DOsiremo' for 'Postremo').",
+    "claims": [
+      "The Greek NT is purer than the Vulgate."
+    ],
+    "concepts": [
+      "Novum Testamentum Graecum",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e131": {
+    "summary": "Matt 9:13: the Vulgate omits 'to repentance'. Bellarmine says some Latin copies have it, it is probably superfluous in the Greek, and it is unnecessary. Replies: the Louvain text and the new missal lack it; Chrysostom, Theophylact, Stephanus' manuscripts and the Complutensian have it; Luke 5:32 has it undisputed; and calling sinners is not the same as calling them to repentance.",
+    "claims": [
+      "Matt 9:13 should read 'to repentance', as the Greek witnesses and Luke 5:32 show."
+    ],
+    "concepts": [
+      "poenitentia",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e186": {
+    "summary": "John 14:26: the Vulgate 'quaecunque dixero' for the Greek 'what I said', abused to make conciliar definitions oracles of the Spirit. Christ promised the Spirit would recall what he had already said, not new teaching; both the translation and Bellarmine's exposition ('what I shall now say') are false.",
+    "claims": [
+      "The Spirit recalls what Christ already taught, not new doctrines.",
+      "John 14:26 does not make conciliar decrees oracles of the Spirit."
+    ],
+    "concepts": [
+      "Spiritus Sanctus",
+      "authoritas conciliorum",
+      "traditio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e131"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e238": {
+    "summary": "Rom 1:4: 'praedestinatus' for 'horistheis' (declared). Against Bellarmine's claim that the verb never means 'declare', Chrysostom, Oecumenius, Theodoret and Theophylact so explain it; it never means 'predestine'. The Latin Fathers followed the Vulgate, which Erasmus, Faber and Cajetan fault.",
+    "claims": [
+      "In Rom 1:4 Christ is declared, not predestined, Son of God."
+    ],
+    "concepts": [
+      "praedestinatio",
+      "filiatio Christi",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e186"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e281": {
+    "summary": "Rom 1:32: the Vulgate makes the punishment fall on doers and also consenters, against the Greek, which says they not only do them but approve those who do. Bellarmine prefers the Latin since doing is worse than consenting; Whitaker answers that approving and delighting in sins is almost the summit of sin, as the Greek commentators explain, the Greek has no variants, and Catharinus himself prefers the Greek.",
+    "claims": [
+      "Approving others' sins is among the gravest sins.",
+      "The Greek of Rom 1:32 is the true text."
+    ],
+    "concepts": [
+      "peccatum",
+      "consensus in peccato",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e238"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e351": {
+    "summary": "Rom 4:2: older Latin copies added 'legis' (works of the law), as if Paul spoke of ceremonies; Bellarmine says modern copies lack it, true now but not of the copies used by Lyra, Aquinas and Denis. Which works are excluded from justification will be treated elsewhere.",
+    "claims": [
+      "The addition 'legis' in Rom 4:2 narrowed Paul's exclusion of works to ceremonies."
+    ],
+    "concepts": [
+      "iustificatio",
+      "opera legis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e281"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e377": {
+    "summary": "Rom 11:6: the Vulgate omits 'but if of works, it is no more grace; otherwise work is no more work'. Bellarmine says only Theophylact knows it; false, since Oecumenius, Theodoret and Chrysostom have it (Bellarmine trusted Erasmus); Greek manuscripts and the Syriac confirm it, and the antithesis of the argument requires it.",
+    "claims": [
+      "Rom 11:6 contains the clause excluding works from grace.",
+      "Grace and works are mutually exclusive as grounds of election."
+    ],
+    "concepts": [
+      "gratia",
+      "opera",
+      "electio",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e351"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e423": {
+    "summary": "Eph 5:32 'sacramentum hoc magnum est': the Greek 'mysterion' never means a sacrament in the proper sense, so the scholastics absurdly prove marriage a sacrament from it; Cajetan agrees and was attacked by Catharinus for it.",
+    "claims": [
+      "Eph 5:32 does not prove that marriage is a sacrament."
+    ],
+    "concepts": [
+      "sacramentum",
+      "mysterium",
+      "matrimonium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e377"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e447": {
+    "summary": "Eph 6:13 'in omnibus perfecti stare' for 'having overcome all', as Chrysostom and Oecumenius explain; Aquinas's exposition of a twofold perfection, though true, arises from the false version.",
+    "claims": [
+      "False versions produce false expositions."
+    ],
+    "concepts": [
+      "perfectio",
+      "expositio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e423"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e489": {
+    "summary": "Heb 9:28 'ad multorum exhaurienda peccata' for 'to bear (take away) the sins of many': sins are taken away when forgiven in this life, but exhausted only when no remnant remains, which is not of this life. 'Anapherein' never means exhaust; cf. 1 Pet 2:24, where the Vulgate renders it 'bore'.",
+    "claims": [
+      "Sins are forgiven in this life, but their remnants are not wholly removed until the next."
+    ],
+    "concepts": [
+      "remissio peccatorum",
+      "reliquiae peccati"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e447"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e525": {
+    "summary": "Heb 13:16 'talibus hostiis promeretur Deus' for 'with such sacrifices God is pleased'. Bellarmine says to merit well of someone is to do what pleases him. Whitaker: merit has place among men, not before God, to whom we owe all and remain unprofitable servants; if merit meant only pleasing God, there would be no dispute, for Protestants grant good works please God.",
+    "claims": [
+      "There is no merit before God, since all we do is already owed.",
+      "The good works of the saints please God, but are not meritorious."
+    ],
+    "concepts": [
+      "meritum",
+      "bona opera",
+      "servi inutiles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e489"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e564": {
+    "summary": "Jas 5:15 'alleviabit' for 'shall raise him up': no capital error, but James does not speak of the papal extreme unction, as Cajetan proves with three arguments from the text.",
+    "claims": [
+      "Jas 5:15 does not refer to the sacrament of extreme unction."
+    ],
+    "concepts": [
+      "extrema unctio",
+      "sacramentum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e525"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e595": {
+    "summary": "1 John 5:13: the readings differ (Stephanus, Complutensian), but the sense does not; Bellarmine's reason for preferring the Latin (no need to urge believers to do what they already do) is unworthy, for believers must constantly be urged to grow and persevere in faith.",
+    "claims": [
+      "Believers must be exhorted to persevere and grow in faith."
+    ],
+    "concepts": [
+      "fides",
+      "perseverantia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e564"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e628": {
+    "summary": "Bellarmine thinks he has answered, but these are a fraction of the Vulgate NT's errors. Whitaker lists dozens more, book by book from Matthew to Revelation: wrong tenses (Matt 3:2), mistranslations (Matt 6:7 battologein; 'supersubstantialem'; Luke 1:28 'gratia plena' for 'graciously favoured'; Luke 15:8 'evertit' for 'everrit', expounded allegorically by Gregory a thousand years ago; Luke 16:22 'sepultus est in inferno'; John 21:22 'sic eum volo manere', fostering the belief John still lives; Rom 7:25; 13:1; 14:5; 1 Cor 15:51), and omissions (Matt 14:3 Philip; Acts 18:21; 1 Cor 6:20; Heb 1:3 'by himself'; 1 Pet 4:14).",
+    "claims": [
+      "The Vulgate NT contains innumerable mistranslations and omissions against the Greek.",
+      "Some errors have given rise to false interpretations for centuries (Luke 15:8, Luke 16:22, John 21:22).",
+      "Luke 1:28 'kecharitomene' means graciously favoured, not full of grace."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "gratia plena",
+      "Novum Testamentum Graecum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e595"
+      ]
+    }
+  },
+  "wWpoi1-e12980-d1e1053": {
+    "summary": "Concludes: these few of many show the boundless and inveterate faults of the Vulgate NT. Erasmus thought it better to translate anew from the Greek than to emend it; Clarius lamented its state and corrected 8000 places. Such is the edition Trent orders to be received as authentic; let them keep it, Protestants return to the fountains, as reason, Augustine, Jerome and old papal decrees advise.",
+    "claims": [
+      "The Vulgate is so faulty that a new translation from the Greek is preferable to emending it.",
+      "Scripture must be sought in the original fountains."
+    ],
+    "concepts": [
+      "fontes",
+      "editio authentica",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e12980-d1e628"
+      ]
+    }
+  }
+}

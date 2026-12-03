@@ -1,0 +1,126 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e21177": {
+    "summary": "The seventh chapter answers Stapleton's fifth argument: heretics who reject or doubt canonical books are refuted by the Church's authority and tradition, so it belongs to the Church to seal the canon. Whitaker calls the inference a fallacy of the consequent: that an argument works does not make it the only one, as atheists are refuted by the Church but more surely by creation and most surely by the Spirit. He distinguishes compelling people to acknowledge Scripture, which the Church's authority, Scripture's phrasing and the agreement of the Testaments can do, from persuading them of its truth, which only the Spirit speaking inwardly does; the Spirit's testimony is private and persuades oneself, not opponents. Augustine's 'I must believe Acts if I believe the Gospel, since catholic authority commends both' is an argument suited to obstinate heretics, as his De utilitate credendi shows by offering other arguments to the teachable and explaining that Scripture can be attacked popularly but not popularly defended.",
+    "claims": [
+      "That the Church's authority refutes heretics does not make it the only or surest argument for the canon.",
+      "Compelling assent to Scripture differs from persuading of its truth.",
+      "The Church's authority, Scripture's style and the agreement of the Testaments can compel acknowledgement; only the Spirit persuades.",
+      "The Spirit's testimony is private and internal and is not used to refute others.",
+      "Augustine used the argument from the Church's authority chiefly against obstinate heretics and for popular defence."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "heretics",
+      "fallacy of the consequent",
+      "compulsion and persuasion",
+      "internal testimony of the Holy Spirit",
+      "Augustine",
+      "popular apologetics"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e21177-d1e109",
+        "wWpoi1-e21177-d1e116",
+        "wWpoi1-e21177-d1e141",
+        "wWpoi1-e21177-d1e272"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled beyond recovery ('CAPUTTTII Qeuuuaua II'), i.e. 'Caput VII'.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e116": {
+    "summary": "Whitaker states Stapleton's fifth argument (book 9, ch. 9): heretics who reject part of Scripture or doubt a canonical book are refuted by the Church's authority and tradition; therefore it belongs to the Church to seal the canon. He notes that Stapleton piles up testimonies from Augustine which do not weaken the Protestant case but prove something else.",
+    "claims": [
+      "Stapleton argues from the Church's refutation of heretics to its power to seal the canon.",
+      "Stapleton's Augustinian testimonies do not touch the Protestant position."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "heretics",
+      "tradition",
+      "canon of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e141"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e141": {
+    "summary": "Whitaker replies that the inference 'heretics are refuted by the Church's authority, therefore there is no firmer argument for the canon' is a fallacy of the consequent. Atheists too are refuted by the Church's constant confession of one God, yet creation proclaims God more surely (Ps 19:1), and surest of all is the Spirit's testimony, without which all other arguments are vain. The Fathers rightly used the Church's authority against heretics, who lack the Spirit and are moved more by human testimony than by God or Scripture. But compelling people to acknowledge Scripture differs from persuading them of its truth: the Church's authority, Scripture's phrasing and the agreement of the Testaments can compel, but only the Spirit speaking in the heart persuades, just as natural arguments can force a man to admit God exists without persuading his conscience. The Spirit's testimony persuades ourselves and is not used to refute others, whom Protestants answer with common arguments from the books and the Church's judgement. Protestants do not abolish the argument from the Church, as the Catholics claim, but hold that there are surer ones.",
+    "claims": [
+      "To infer that an argument is the only argument is a fallacy of the consequent.",
+      "Creation proves God more surely than the Church's testimony, and the Spirit's testimony most surely.",
+      "Heretics, lacking the Spirit, are moved most by human authority.",
+      "To compel acknowledgement of Scripture is different from persuading of its truth.",
+      "Only the voice of the Spirit speaking inwardly persuades the heart of Scripture's truth.",
+      "The Spirit's private testimony is not used to refute others; common arguments from the books and the Church serve that purpose.",
+      "Protestants accept the argument from the Church's authority as good but not the strongest."
+    ],
+    "concepts": [
+      "fallacy of the consequent",
+      "compulsion and persuasion",
+      "internal testimony of the Holy Spirit",
+      "natural knowledge of God",
+      "heretics",
+      "authority of the Church",
+      "assent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e116",
+        "wWpoi1-e21177-d1e272"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e272": {
+    "summary": "Whitaker grants the truth of Stapleton's testimonies and takes up the strongest: Augustine's statement, in Contra epistolam fundamenti 5, that he must believe Acts (which the Manichees rejected) if he believes the Gospel, since catholic authority commends both. Stapleton infers that we believe the canonical books only on the Church's authority. Whitaker answers that the Church's authority compels belief, especially of obstinate heretics, but the honest and teachable can be persuaded by many other reasons, as Augustine himself shows in De utilitate credendi: the order of things, the reasons for words and deeds, and the agreement of the two Testaments to the last letter. Augustine says he could easily persuade a fair-minded person of a book's canonicity, and explains that he used the Church's authority because Scripture can be attacked popularly but not popularly defended: the Manichees stirred popular hatred of the Old Testament over David's adultery and Jacob's marriages, and Augustine answered with the equally popular argument from the Church's common authority.",
+    "claims": [
+      "Augustine's appeal to catholic authority for Acts is directed against obstinate Manichees.",
+      "The teachable can be persuaded of Scripture by the order of things, the reasons of words and deeds, and the agreement of the Testaments.",
+      "Augustine relied on the Church's authority because Scripture can be attacked but not defended in popular terms.",
+      "The argument from the Church's authority is a popular argument suited to popular controversy."
+    ],
+    "concepts": [
+      "Augustine",
+      "Manichees",
+      "authority of the Church",
+      "agreement of the Testaments",
+      "popular apologetics",
+      "heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e141",
+        "wWpoi1-e21435-d1e116"
+      ]
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e27629": {
+    "summary": "Prolegomena to the state of the question: three preliminary theses on which the whole dispute depends. First, against the Jesuit's (Bellarmine's) doctrine of a literal sense plus three spiritual senses (allegorical, tropological, anagogical), Whitaker holds that Scripture has only one true, proper and genuine sense, the literal, which arises from the words understood properly or figuratively; allegory, tropology and anagogy are applications, accommodations or corollaries of that sense, and typological readings unite sign and thing signified into one full literal sense (with Aquinas's own admission that the literal sense is what the divine author intends). He also corrects Bellarmine's definition of the literal sense as what the words immediately signify. Second, firm arguments can be drawn only from the literal sense, as the opponents concede, so only it is genuine; mystical readings are certain only when the Spirit himself declares them. Third, no private interpretation is admissible, only one agreeing with the mind of the Holy Spirit, the author of Scripture; what that mind is, is the controversy itself.",
+    "claims": [
+      "Scripture has a single genuine sense, the literal.",
+      "The literal sense is what the words, taken properly or figuratively, mean, not what they immediately signify.",
+      "Allegorical, tropological and anagogical readings are applications of the one sense, not further senses.",
+      "Only the literal sense furnishes firm arguments.",
+      "Interpretation must agree with the mind of the Holy Spirit, not be private."
+    ],
+    "concepts": [
+      "literal sense",
+      "spiritual senses",
+      "allegory",
+      "tropology",
+      "anagogy",
+      "typology",
+      "symbolic theology is not argumentative",
+      "private interpretation"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e27629-d1e109",
+        "wWpoi1-e27629-d1e118",
+        "wWpoi1-e27629-d1e214",
+        "wWpoi1-e27629-d1e286",
+        "wWpoi1-e27629-d1e376",
+        "wWpoi1-e27629-d1e424",
+        "wWpoi1-e27629-d1e558",
+        "wWpoi1-e27629-d1e626"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e109": {
+    "summary": "Rubric paragraph for chapter 2, announcing the prolegomena necessary for understanding the state of the question; badly garbled by OCR (Greek 'proleg(omena)' and 'statum' corrupted). No argument.",
+    "claims": [],
+    "concepts": [
+      "prolegomena"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e27629-d1e118": {
+    "summary": "First prolegomenon: the multiplicity of the senses of Scripture. Whitaker reports the Fathers' fourfold scheme (history, aetiology, analogy, allegory, from Augustine, De utilitate credendi 3), the later tropological/allegorical/anagogical triad, and Bellarmine's twofold division into literal (what the words immediately signify) and mystical or spiritual sense (subdivided into the three), together with Aquinas and Gregory on things as well as words signifying in Scripture, Nazianzen's body-soul image and Bellarmine's analogy with the two natures of the incarnate Word. He does not wholly reject these readings, but denies that they are many senses: Scripture has one true, proper and genuine sense, the literal, arising from the words truly understood, of which allegories, tropologies and anagogies are collections, applications or accommodations.",
+    "claims": [
+      "Allegory, anagogy and tropology are found in Scripture.",
+      "They are not several senses of Scripture.",
+      "Scripture has one true, proper and genuine sense, the literal, arising from the words truly understood.",
+      "The so-called spiritual senses are applications or collections from the one sense."
+    ],
+    "concepts": [
+      "fourfold sense of Scripture",
+      "literal sense",
+      "mystical sense",
+      "allegory",
+      "tropology",
+      "anagogy",
+      "accommodation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e214": {
+    "summary": "Refutation of Bellarmine's definition of the literal sense as what the words immediately signify. Psalm 91:13 (treading on asp and lion), Isaiah 11 (the wolf dwelling with the lamb) and Matthew 5:29-30 (pluck out the offending eye) would then either have no literal sense or a false one, which the opponents will not grant, since they hold every passage has a literal sense; Origen's literal reading of Matthew 5 shows the absurdity. The literal sense is rather that which arises from the words taken properly or figuratively; figurative speech is not to be expounded as the words immediately sound. Alphonsus de Castro defines it better (what either the words or the things they express signify): the literal sense of the protevangelium is that Christ will vanquish Satan, though the devil is neither a serpent nor has a head.",
+    "claims": [
+      "Bellarmine's definition of the literal sense as what the words immediately signify is false.",
+      "The literal sense is what arises from the words, whether taken properly or figuratively.",
+      "Figurative speech is not to be expounded according to the immediate sound of the words."
+    ],
+    "concepts": [
+      "literal sense",
+      "figurative speech",
+      "proper and figurative signification",
+      "protevangelium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e286": {
+    "summary": "On the three spiritual senses, and first allegory. It is inept to say Scripture has as many senses as the ways its words can be applied; there is one sense, the literal, which can be variously accommodated. Paul's allegory of Abraham's two wives (Galatians 4:24) does not posit two senses of the history but accommodates it, more properly typically than allegorically (the term is a catachresis, since type and allegory differ); the full sense lies partly in the type and partly in the thing done, and only joined do they make the complete sense. The same holds wherever Scripture interprets allegorically. Allegories may be used sparingly for delight but not to press arguments; the David and Goliath example shows a legitimate typical accommodation (Christ and Satan) and a moral one (overcoming the passions), neither of which is 'the sense' of the history.",
+    "claims": [
+      "The possibility of varied applications does not make varied senses.",
+      "Paul's allegory in Galatians 4 is a typical accommodation, not a second sense.",
+      "In a type the full sense consists of sign and thing signified together.",
+      "Allegories may be used for delight, not for proof."
+    ],
+    "concepts": [
+      "allegory",
+      "type",
+      "accommodation",
+      "catachresis",
+      "literal sense",
+      "sign and thing signified"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e376": {
+    "summary": "Tropology is even less a new sense, since it flows necessarily and openly from the words and context: it is simply the ethical handling of Scripture, gathering lessons for life (from Abraham's small band, David's idleness, Noah's drunkenness, the unmuzzled ox as Paul applies it in 1 Corinthians 9 and 1 Timothy 5, Peter's denial; Christ's use of the Ninevites and the Queen of Sheba in Matthew 12). The greatest part of the ministry consists in such admonition and exhortation, but all of it is drawn from the words, so it is one and the same with the literal sense.",
+    "claims": [
+      "Tropology is the ethical application of Scripture and is not a distinct sense.",
+      "Moral lessons follow from the words and context and so belong to the literal sense.",
+      "Moral application makes up the greatest part of the ministry of preaching."
+    ],
+    "concepts": [
+      "tropology",
+      "moral application",
+      "literal sense",
+      "preaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e118",
+        "wWpoi1-e27629-d1e286"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e424": {
+    "summary": "On type or anagoge, and conclusion of the first prolegomenon. 'Rest' in Psalm 95 means both Canaan and, typically, heaven, yet this is not a double sense: when sign is referred to the thing signified, what lay hidden in the sign is brought to light, and the whole sense consists in the relation of sign and signified. Paul's typological use of Israel's history (1 Corinthians 10:11), the Old Testament sacraments (cloud, sea, rock, manna) and our own sacraments all show one sense placed in the comparison of signs and things. To feign many senses because many consequences follow from the words is madness; these are corollaries. Aquinas (ST I q.1 a.10) virtually concedes the point by saying that, since the literal sense is what God the author intends, there may be several senses within the literal sense; Alphonsus de Castro likewise places the sense of a parable within the literal sense.",
+    "claims": [
+      "Typological reading does not add a second sense; it completes the one sense by joining sign to thing signified.",
+      "Consequences drawn from rightly understood words are corollaries, not new senses.",
+      "Whatever sense the Holy Spirit intends is the literal sense.",
+      "Aquinas's definition of the literal sense as the author's intention supports this view."
+    ],
+    "concepts": [
+      "anagogy",
+      "type",
+      "sign and thing signified",
+      "sacraments",
+      "authorial intention",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e118",
+        "wWpoi1-e27629-d1e286"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e558": {
+    "summary": "Second prolegomenon: firm and valid arguments can be drawn only from the literal sense, as the adversaries concede; hence it alone is the genuine sense, and tropology, allegory and anagoge, if true senses, are literal. The reason is that we are always certain the sense elicited from the words is the Spirit's, but not certain of a mystical sense unless the Spirit teaches it, as he does for Hosea 11:1 and Exodus 12:46 applied to Christ; those who read them only of Israel or the paschal lamb give part of the sense, the whole consisting in the accommodation of sign to signified. Hence the commonplace that metaphorical and symbolic theology is not argumentative (Aquinas, from Augustine against Vincentius; Jerome; Dionysius), with Alphonsus and Andrada agreeing that only the literal sense supplies arguments for dogma.",
+    "claims": [
+      "Only the literal sense yields firm arguments.",
+      "A mystical reading is certain only when the Holy Spirit himself declares it.",
+      "Symbolic theology is not argumentative."
+    ],
+    "concepts": [
+      "literal sense",
+      "theological argument",
+      "symbolic theology",
+      "type",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e118",
+        "wWpoi1-e27629-d1e424"
+      ]
+    }
+  },
+  "wWpoi1-e27629-d1e626": {
+    "summary": "Third prolegomenon: no private senses or interpretations are to be brought, only those agreeing with the mind and dictate of the Holy Spirit, since he is the author of Scripture; the adversaries concede this, on reason and on 2 Peter 1:20 (no Scripture is of private interpretation). But what the Spirit's sense is, with which all interpretations must agree, is the whole controversy, and so Whitaker turns to the disputation.",
+    "claims": [
+      "Interpretation must follow the mind of the Holy Spirit, Scripture's author.",
+      "No Scripture is of private interpretation.",
+      "The real controversy is how the Spirit's sense is known."
+    ],
+    "concepts": [
+      "private interpretation",
+      "Holy Spirit as author",
+      "mind of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27629-d1e109"
+      ]
+    }
+  }
+}

@@ -1,0 +1,567 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T02:30:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e26036": {
+    "summary": "The fourth and last chapter of the fourth question sets out twelve Protestant arguments that Scripture is clear enough to be read with fruit by the laity: nine from Luther and Brenz, defended against Bellarmine, and three of Whitaker's own. Scripture calls itself near and not hidden (Deut 30:11-14), a lamp and light (Ps 19, Ps 119, Prov 6), and the prophetic word a lamp in a dark place (2 Pet 1:19); the apostles are the light of the world; the Gospel is hidden only to those who perish (2 Cor 4:3); the sum of Scripture (Decalogue, Creed, Lord's Prayer, sacraments) is plainly attested; the New Testament is an open book where the Old was sealed. The Fathers proved their views from Scripture, which must therefore be clearer than their writings, and the early Church read Scripture without commentaries. The Holy Spirit wrote Scripture to be understood and would otherwise fail of his end; the faithful understand everything necessary to salvation; and the Fathers (Augustine, Chrysostom, Justin, Irenaeus, Clement, Jerome, Ambrose, Basil, Epiphanius, Cyril, Fulgentius, Gregory, Bernard) and Catholic writers (Andrada, Catharinus, Sixtus of Siena) testify to Scripture's clarity in necessary things. Whitaker concludes that Scripture is not easy in everything but clear in the chief and necessary matters, so the people should not be denied it.",
+    "claims": [
+      "God's word is near and not hidden, so his will is plainly revealed in Scripture.",
+      "Scripture is a lamp that has light in itself and illuminates those who do not shut their eyes.",
+      "The Gospel is hidden only to unbelievers; obscurity comes from human blindness and malice.",
+      "All things necessary to salvation, the knowledge of Christ and the mysteries of redemption, are plain in Scripture.",
+      "Scripture is clearer than the writings of the Fathers, who proved their views from it.",
+      "Scripture was understood before any commentaries existed.",
+      "The Holy Spirit wrote Scripture to be understood by all the faithful and did not fail of his purpose.",
+      "The Fathers and even Catholic writers concede that the chief articles of faith and precepts of life are plain in Scripture.",
+      "Since the necessary things are plain, the people may not be denied the reading of Scripture."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "lay reading of Scripture",
+      "necessary to salvation",
+      "Scripture as lamp",
+      "clarity of the Gospel",
+      "commentaries",
+      "purpose of Scripture",
+      "patristic testimony",
+      "concessions of adversaries"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e26036-d1e109",
+        "wWpoi1-e26036-d1e171",
+        "wWpoi1-e26036-d1e195",
+        "wWpoi1-e26036-d1e211",
+        "wWpoi1-e26036-d1e221",
+        "wWpoi1-e26036-d1e232",
+        "wWpoi1-e26036-d1e282",
+        "wWpoi1-e26036-d1e412",
+        "wWpoi1-e26036-d1e519",
+        "wWpoi1-e26036-d1e591",
+        "wWpoi1-e26036-d1e740",
+        "wWpoi1-e26036-d1e812",
+        "wWpoi1-e26036-d1e888",
+        "wWpoi1-e26036-d1e953",
+        "wWpoi1-e26036-d1e1001",
+        "wWpoi1-e26036-d1e1038",
+        "wWpoi1-e26036-d1e1167",
+        "wWpoi1-e26036-d1e1347",
+        "wWpoi1-e26036-d1e1395",
+        "wWpoi1-e26036-d1e1450",
+        "wWpoi1-e26036-d1e1476",
+        "wWpoi1-e26036-d1e1511"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e109": {
+    "summary": "After the chapter title (encoded in the same paragraph), Whitaker introduces the Protestant arguments: nine used by Luther and Brenz against the older Catholics and answered by Bellarmine, plus three of his own, twelve in all. The thesis is that Scripture is not so difficult that attentive readers, including laymen and common people, cannot draw great profit from it. The first argument is Deut 30:11-14: the commandment is not hidden or far off, not in heaven or beyond the sea, but very near, in your mouth and heart; so Scripture is easy to understand. Bellarmine answers first that the Fathers (Tertullian, Origen, Ambrose, Chrysostom on Romans 10) read the passage of the ease of fulfilling, not understanding, God's commands, which tells against Lutherans who deny the law can be kept. The garbled opening of the Deuteronomy quotation has lost its first words.",
+    "claims": [
+      "Scripture is not so difficult that the laity cannot read it with great profit.",
+      "Deut 30:11-14 says God's commandment is not hidden but near.",
+      "Bellarmine reads the passage as about ease of fulfilment, following some Fathers."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "lay reading of Scripture",
+      "Deuteronomy 30",
+      "fulfilment of the law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-Hd1e106",
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e171": {
+    "summary": "Whitaker's first reply: he will not dispute the sense of the passage or Paul's use of it in Romans 10, but only whether it shows Scripture is easy. It does: the command is not hidden; one need not ascend to heaven or cross the sea to learn it, which removes the excuses men make; and it is near, in mouth and heart, so it was not unknown. The sense is that God's will was so open in Scripture that they could not plead ignorance.",
+    "claims": [
+      "The passage says God's command is not hidden and needs no search in distant places.",
+      "God's will is so plainly revealed in Scripture that ignorance is no excuse."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "excuse of ignorance",
+      "Deuteronomy 30"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e195": {
+    "summary": "Second reply: if the Fathers are right that the commands are easy to fulfil, the Protestant claim follows all the more, since understanding God's precepts is easier than doing them, and no one can do what he does not understand. The true sense, however, is that God's will is plainly revealed in Scripture.",
+    "claims": [
+      "Understanding God's commands is easier than fulfilling them.",
+      "No one can fulfil what he does not understand.",
+      "If God's commands are easy to fulfil, they are easier still to understand."
+    ],
+    "concepts": [
+      "fulfilment of the law",
+      "understanding",
+      "argument from the greater"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e171"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e211": {
+    "summary": "Third reply: Lutherans do indeed deny that we can fulfil God's law, and so do the Fathers Bellarmine cites, as will appear when that controversy is reached.",
+    "claims": [
+      "The law of God cannot be fulfilled by us.",
+      "The Fathers cited by Bellarmine also deny that the law can be fulfilled."
+    ],
+    "concepts": [
+      "fulfilment of the law",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e109",
+        "wWpoi1-e26036-d1e195"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e221": {
+    "summary": "Bellarmine's second answer, a sign that he distrusts the first: the passage concerns only the ease of understanding the Decalogue, not all Scripture, since its precepts are natural and the Jews had heard Moses explain them.",
+    "claims": [
+      "Bellarmine restricts Deut 30:11-14 to the Decalogue, whose precepts are natural."
+    ],
+    "concepts": [
+      "Decalogue",
+      "natural law",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e109",
+        "wWpoi1-e26036-d1e232"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e232": {
+    "summary": "Whitaker replies that Moses speaks of God's whole will declared in his word, urging the people to keep all his commands, ceremonies and judgements, which Moses wrote down so that they would be better understood (Deut 31:9). And granting the Decalogue is clear, the historical and prophetic books, which are virtually commentaries on it, must be clearer still, since no one says the text is easier than the commentary. Augustine's questions on Deuteronomy, Lyra and the Catholic Oleaster confirm that Moses speaks of the whole law, Oleaster adding that God made the things necessary to salvation easy to understand, to say and to do, and reduced them to a small number.",
+    "claims": [
+      "Moses speaks of the whole will of God, not only the Decalogue.",
+      "If the Decalogue is clear, the historical and prophetic books that expound it are clearer still.",
+      "God made the things necessary to salvation easy to understand and few in number."
+    ],
+    "concepts": [
+      "Decalogue",
+      "whole law",
+      "commentaries",
+      "necessary to salvation",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e221"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e282": {
+    "summary": "Second argument: God's word is called bright (Ps 19:9), a lamp to the feet and light to the path (Ps 119:105), and the commandment a lamp and the law a light (Prov 6:22); so it is clear, not obscure. Bellarmine says these texts concern the precepts only; Whitaker answers that Ps 119 praises the whole word, Ps 19 pairs creation with the whole word under many names (law, testimony, statutes, precepts, fear of the Lord), perfect and giving wisdom to the simple, and that Genebrard, Jerome and Lyra read it of all Scripture. Bellarmine's second answer is that Scripture is called a lamp not because it is easy to understand but because it illuminates once understood. Whitaker replies that a lamp has light in itself and lights everyone in the house unless they are blind or turn away (Ambrose and Augustine on Ps 118 apply the verse to the word contained in all Scripture). Scripture is clear whether or not men are lit by it; it can be understood by all who seek it diligently, as a lamp can be seen by all who open their eyes; and it does more than a lamp, since it dispels the blindness of our minds and gives light to the simple (Ps 119:130).",
+    "claims": [
+      "The texts calling God's word a lamp and light refer to the whole of Scripture.",
+      "Scripture has light in itself, whether or not men perceive it.",
+      "Scripture can be understood by all who seek it diligently.",
+      "Unlike a lamp, Scripture also removes our blindness and gives sight to the simple."
+    ],
+    "concepts": [
+      "Scripture as lamp",
+      "light of the word",
+      "illumination",
+      "perspicuity of Scripture",
+      "Psalm 119"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e232",
+        "wWpoi1-e18902-d1e365"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e412": {
+    "summary": "Third argument (Brenz against Soto): Christ calls the apostles the light of the world (Matt 5:14), so apostolic doctrine, and hence Scripture, has light in itself. Bellarmine says this concerns the light of example, as 'let your light so shine' shows. Whitaker grants it applies to conduct but insists it applies to doctrine, since the apostles are also called salt by reason of their preaching, and doctrine is the apostle's chief work and fruit (as the fruits of false prophets in Matt 7:20 are their teachings). Bellarmine's fallback that doctrine is light only when understood is as futile as saying the sun has no light unless the blind see it. Hosius answers differently: the apostles' preaching was clear but their writings are more obscure, as Demosthenes' speeches lose much in writing. Whitaker notes that Bellarmine silently dropped this answer, and replies that the living voice moves the affections more, but the sum of Gospel doctrine is as plain in the writings; and if the prophetic word is a lamp (2 Pet 1:19), the apostolic word must be clearer still.",
+    "claims": [
+      "The apostles are the light of the world by their doctrine as well as their example.",
+      "Doctrine is the apostle's chief work and fruit.",
+      "Scripture is like the sun, which has its light whether or not the blind see it.",
+      "The sum of Gospel doctrine is as clear in the apostles' writings as in their preaching.",
+      "If the prophetic word is a lamp, the apostolic word is clearer still."
+    ],
+    "concepts": [
+      "light of the world",
+      "apostolic doctrine",
+      "written and spoken word",
+      "Hosius",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e282",
+        "wWpoi1-e26036-d1e519"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e519": {
+    "summary": "Fourth argument, from 2 Pet 1:19: the prophetic word is like a lamp shining in a dark place, so it is clear. Bellarmine repeats that the prophets' words are called a lamp because they illuminate when understood and lead to Christ the sun of righteousness. Whitaker answers that a lamp is so called because it has light in itself, visible to all but the blind and those who close their eyes. Bellarmine here departs from Hosius, who said the prophetic word is a lamp because much in it is clear and its shadows are now explained in the Gospel, which concedes that much in Scripture is clear to anyone; Bellarmine's alternative is sillier, as if one lit a lamp to look at the sun. Peter called Scripture a lamp even while the shadows were not yet dispelled; it shines in a dark place and drives away darkness by proposing clear doctrine that refutes errors and shows the way of truth.",
+    "claims": [
+      "The prophetic word is called a lamp because it has light in itself.",
+      "Hosius's reading concedes that much in Scripture is clear to anyone.",
+      "Scripture dispels the mind's darkness by proposing clear doctrine.",
+      "Even the Old Testament prophetic word was a lamp before the shadows were dispelled."
+    ],
+    "concepts": [
+      "more sure word of prophecy",
+      "Scripture as lamp",
+      "Hosius",
+      "perspicuity of Scripture",
+      "illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e412"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e591": {
+    "summary": "This paragraph holds two arguments. Fifth argument, from 2 Cor 4:3: if our Gospel is hidden, it is hidden to those who perish; so the Gospel and Gospel Scripture are plain except to those rushing to destruction. Bellarmine says Paul speaks of knowing Christ, not of understanding Scripture; Whitaker answers that verse 2 shows Paul speaks of his whole sincere preaching of the Gospel, and that if Christ is plainly known from Scripture, everything necessary to salvation is, so the people should read Scripture to know Christ. Chrysostom, Ambrose, Oecumenius, Theophylact, Aquinas, Cajetan and Catharinus all ascribe men's failure to understand to their unbelief, not to the Gospel's obscurity. Sixth argument: the sum of Scripture (Decalogue, Creed, Lord's Prayer, sacraments) has plain testimonies in Scripture, so Scripture is clear. Bellarmine denies that it follows that all Scripture is clear; Whitaker accepts the denial if 'all' means every place, but holds the whole sum of necessary doctrine is clear. To the objection that there would not be so many controversies if the articles were plain, he replies that even God's omnipotence, creation and the virgin birth are disputed, so controversy springs from human perversity and curiosity, and from the devil blinding unbelievers, not from obscurity.",
+    "claims": [
+      "The Gospel is hidden only to those who perish.",
+      "If Christ is plainly known from Scripture, everything necessary to salvation is.",
+      "The people should read Scripture in order to know Christ.",
+      "Even Catholic commentators ascribe failure to understand the Gospel to unbelief, not obscurity.",
+      "The sum of necessary doctrine is plainly attested in Scripture.",
+      "The existence of controversies does not prove obscurity, since even the plainest articles are disputed.",
+      "Controversies arise from human perversity, curiosity and satanic blindness."
+    ],
+    "concepts": [
+      "clarity of the Gospel",
+      "knowledge of Christ",
+      "necessary to salvation",
+      "Decalogue",
+      "Creed",
+      "controversy",
+      "blindness of unbelievers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e519",
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e740": {
+    "summary": "Seventh argument: the Old Testament is like a closed and sealed book (Isa 29:11), the New like an open book (Revelation). The point is not that all Scripture was obscure to the Jews but that Christian knowledge is much clearer. Bellarmine grants this only of the mysteries of our redemption; Whitaker replies that this concedes everything, since if the mysteries of redemption are open, everything necessary to salvation is, and the people should have Scripture in their hands to know Christ's benefit. Jerome on Ezekiel 44 says the law, prophets and all knowledge of Scripture were closed until Christ's death tore the veil and opened all things; where Jerome elsewhere puts a veil over the apostles and evangelists too, he means the difficulty of believing without the Spirit, not of understanding.",
+    "claims": [
+      "Christian knowledge of Scripture is clearer than the Jews' was under the old covenant.",
+      "If the mysteries of redemption are open in Scripture, everything necessary to salvation is.",
+      "Christ's death removed the veil from Scripture.",
+      "The veil that remains concerns believing without the Spirit, not understanding."
+    ],
+    "concepts": [
+      "Old and New Testaments",
+      "sealed book",
+      "mysteries of redemption",
+      "veil",
+      "necessary to salvation",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e591"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e812": {
+    "summary": "Eighth argument (Luther's): the Fathers proved their views from Scripture, so Scripture is clearer than their writings, since no one proves the unknown by the more unknown. Bellarmine says Scripture is clearer in truth but not in words. Whitaker calls the distinction inept: if its truth is clearer, its words cannot be more obscure, since truth comes from words. Scripture is no harder than the Fathers: John and Paul are as clear as Tertullian, Irenaeus, Origen or Jerome, and the scholastics are far more obscure. Even if Scripture's words were harder, that would call for attentive reading, not none. And Scripture speaks of necessary things as plainly as any Father, since the Spirit excels in every virtue of speech: no Father says more plainly than the evangelists and apostles that Christ freed us by his blood; whoever does not understand the necessary things in Scripture will not learn them from any commentary.",
+    "claims": [
+      "The Fathers proved their positions from Scripture, so Scripture is clearer than their writings.",
+      "If Scripture's truth is clearer, its words cannot be more obscure.",
+      "The scholastics are far more obscure than Scripture.",
+      "Greater difficulty would call for attentive reading, not for withholding Scripture.",
+      "Scripture states necessary truths more plainly than any Father."
+    ],
+    "concepts": [
+      "patristic authority",
+      "clarity of Scripture",
+      "scholastic theology",
+      "proof from the better known",
+      "necessary to salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e888"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e888": {
+    "summary": "Ninth argument (Luther's): in the earliest Church there were no commentaries, yet Scripture was understood, so it is clear in itself. Bellarmine says the first Fathers learned the sense from the apostles, and cites Jerome that Justin and Irenaeus soon wrote commentaries on Revelation. Whitaker answers that no commentaries can be shown before Origen, about two hundred years after Christ; that Jerome says only that Justin and Irenaeus interpreted Revelation, and how well appears from their chiliasm; that Revelation is a small part of Scripture; and that the Jews understood the prophets without commentaries. Learned commentaries deserve gratitude, but Scripture was understood before them and would be if none remained.",
+    "claims": [
+      "The Church read and understood Scripture for about two centuries without commentaries.",
+      "Justin and Irenaeus interpreted Revelation only in part, and erred into chiliasm.",
+      "The Jews understood the prophets without commentaries.",
+      "Commentaries help, but Scripture could be understood without them."
+    ],
+    "concepts": [
+      "commentaries",
+      "early Church",
+      "chiliasm",
+      "perspicuity of Scripture",
+      "Origen"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e812"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e953": {
+    "summary": "Whitaker adds three arguments of his own. The tenth: if Scripture were too obscure for the people to read with profit, it would be because the Spirit could not or would not write more plainly. No one says he could not; that he would not contradicts the purpose of writing, for whatever was written was written for our learning (Rom 15:4), that is, for the whole multitude of the faithful, not just the learned. God does not mock us when he commands us to read; Scripture is called the rule and norm set before all eyes, so it must be plain. Either it was written so as to be understood, or the Spirit failed of his end, which is impious to think.",
+    "claims": [
+      "The Spirit could have written plainly, and his purpose required that he did.",
+      "Scripture was written for the learning of all the faithful, not only the learned.",
+      "God's command to read Scripture implies that it can be understood.",
+      "A rule set before all must be plain.",
+      "To deny that Scripture can be understood is to say the Spirit failed of his purpose."
+    ],
+    "concepts": [
+      "purpose of Scripture",
+      "Holy Spirit as author",
+      "rule of faith",
+      "lay reading of Scripture",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e888"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1001": {
+    "summary": "Eleventh argument: to unbelievers everything is obscure, but the faithful understand everything whose ignorance would lose salvation: Christ's sheep hear his voice (John 10:27), all will know the Lord (Jer 31:34), to the disciples it is given to know the mysteries (Luke 8:10), we have the mind of Christ (1 Cor 2:16). Scripture by its own light turns all eyes to itself, making itself understood and believed, and gives illumination as well as light (2 Cor 4:6), opening the eyes of those blind by nature.",
+    "claims": [
+      "To unbelievers all is obscure; the faithful understand everything necessary to salvation.",
+      "Scripture's light makes it both understood and believed.",
+      "Scripture opens the eyes of those blind by nature."
+    ],
+    "concepts": [
+      "faithful and unbelievers",
+      "necessary to salvation",
+      "illumination",
+      "Christ's sheep",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e953"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1038": {
+    "summary": "The twelfth and last argument is from the Fathers, weak in itself but strong against opponents who prize such arguments. Augustine says God brought Scripture down to the capacity of infants (on Ps 8), and that the Spirit tempered Scripture so that plainer places satisfy hunger and obscure ones prevent disdain, almost nothing being drawn from the obscure that is not said plainly elsewhere (De doctrina christiana 2.6). To Bellarmine's stress on 'almost', Whitaker replies that what is said only obscurely can be unknown without loss of salvation, while the plain places satisfy the hunger that only knowledge of the necessary things removes; Augustine also says we are fed by the plain places and exercised by the obscure. In De doctrina christiana 2.9 he says all that concerns faith and morals is found among what is plainly set down, which Whitaker analyses into four points: what is necessary (right faith and holy life), where it is learned (Scripture), whether all of it is there (yes), and whether plainly (yes). He adds De peccatorum meritis 2.36 (what cannot be unknown without loss of salvation is backed by Scripture's clearest authority), De utilitate credendi 6 (no one who approaches devoutly fails to draw enough), and Contra Julianum 5.1, where Augustine rebukes the Pelagian for exaggerating Scripture's difficulty. Those who withhold Scripture from the people are enemies of their salvation and more like heretics than catholic doctors.",
+    "claims": [
+      "God accommodated Scripture to the capacity of the simple.",
+      "Scripture's plain places satisfy the hunger for what is necessary to salvation.",
+      "What Scripture says only obscurely can be unknown without loss of salvation.",
+      "Everything concerning faith and morals is plainly set down in Scripture.",
+      "Whoever approaches Scripture devoutly can draw from it what suffices.",
+      "Withholding Scripture from the people under the pretext of obscurity is impious and heretical."
+    ],
+    "concepts": [
+      "Augustine",
+      "accommodation",
+      "necessary to salvation",
+      "faith and morals",
+      "lay reading of Scripture",
+      "Pelagians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1001",
+        "wWpoi1-e25015-d1e657"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1167": {
+    "summary": "Chrysostom is the second patristic witness. In the third homily on Lazarus he says that even without understanding everything, reading brings holiness; that the Spirit tempered Scripture so that publicans, fishermen, tentmakers and shepherds could be saved by it, and the craftsman, servant, widow and most ignorant person profit from hearing it; and that the philosophers wrote obscurely for glory, while the prophets and apostles wrote plainly for all, so that anyone could learn by reading. Bellarmine's reply that Chrysostom was merely rousing the sluggish who could read with profit concedes that many can, and the comparison with philosophers shows he means the unlearned. Whitaker approves Chrysostom's advice to re-read obscure places and consult the learned. Chrysostom also says all necessary things in Scripture are clear and plain (on 2 Thessalonians), so that sermons are needed only because of our sloth, not merely in the historical books as Bellarmine claims; that diligent reading leaves nothing more to seek (prologue to Romans); that ignorance of Scripture is the mother of all errors and heresies; that John wrote without darkness, unlike the philosophers; and that Scripture is easy for the servant, the peasant, the widow and the child (first homily on Matthew). So Scripture is clear and should not be taken from the people. The Greek quotations and parts of the Latin are garbled.",
+    "claims": [
+      "The Spirit tempered Scripture so that the unlearned could be saved by it.",
+      "The prophets and apostles wrote plainly for all, unlike the philosophers who wrote obscurely for glory.",
+      "All things necessary to salvation are clear in Scripture; sermons are needed because of our sloth.",
+      "Ignorance of Scripture is the mother of errors and heresies.",
+      "Scripture is easy to understand for servants, peasants, widows and children.",
+      "Obscure places should be re-read and the learned consulted."
+    ],
+    "concepts": [
+      "Chrysostom",
+      "lay reading of Scripture",
+      "philosophers and apostles",
+      "necessary to salvation",
+      "ignorance of Scripture",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1038",
+        "wWpoi1-e25015-d1e527"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1347": {
+    "summary": "Further Fathers: Justin Martyr, in the Dialogue with Trypho, says the Scriptures he will cite need only to be heard, not explained, and the Greek shows he means the Scriptures themselves; Irenaeus (3.15) calls apostolic doctrine manifest and firm, omitting nothing, so both clear and complete; Clement of Alexandria says the word is hidden from none, a light common to all, with no Cimmerian darkness in it; Jerome on Ps 86 says Plato wrote for few, while the apostles and prophets wrote for the whole people; and Ambrose says Paul so often explains himself that an expositor has nothing to add except as a grammarian.",
+    "claims": [
+      "Scripture needs only to be heard, not explained (Justin).",
+      "Apostolic doctrine is clear and complete (Irenaeus).",
+      "The word is a common light hidden from no one (Clement).",
+      "The apostles and prophets wrote for the whole people, unlike Plato (Jerome).",
+      "Paul usually explains himself (Ambrose)."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "perspicuity of Scripture",
+      "sufficiency of Scripture",
+      "philosophers and apostles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1167"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1395": {
+    "summary": "Basil, asked whether someone who neglects to learn God's will can plead ignorance (Luke 12:47-48), answers that such a person pretends ignorance falsely and faces sure judgement, since Scripture everywhere declares God's will; he will be condemned with the deaf adder that stops its ears. Basil also calls Scripture a common dispensary of the soul from which everyone can choose the remedy for his illness and be his own physician. Epiphanius says all things are clear in divine Scripture to those who approach it with devout reasoning.",
+    "claims": [
+      "Scripture everywhere declares God's will, so neglect of it leaves no excuse of ignorance.",
+      "Scripture is a common dispensary from which each can take the remedy he needs.",
+      "All things in Scripture are clear to those who approach it devoutly."
+    ],
+    "concepts": [
+      "Basil",
+      "Epiphanius",
+      "excuse of ignorance",
+      "Scripture as medicine",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1347"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1450": {
+    "summary": "Cyril of Alexandria, answering Julian's objection to Scripture's plain style, says the prophetic and Mosaic writings were written in common, familiar speech on purpose, so that they would be known to small and great and exceed no one's capacity; and elsewhere that nothing in Scripture is difficult for those who handle it properly, though it is inaccessible to Julian and his kind.",
+    "claims": [
+      "Scripture was written in common speech so that it would be understood by all.",
+      "Nothing in Scripture is difficult to those who approach it rightly."
+    ],
+    "concepts": [
+      "Cyril of Alexandria",
+      "simplicity of style",
+      "accommodation",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1395"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1476": {
+    "summary": "Fulgentius says God's commandments abound in spiritual delights, with enough for the perfect to eat and the little one to suck, milk for infants and solid food for the mature, something for every age and calling, precepts to do and promises to hope for. Gregory the Great (letter to Leander) compares Scripture to a river in which an elephant may swim and a lamb may walk.",
+    "claims": [
+      "Scripture offers milk for beginners and solid food for the mature.",
+      "Scripture suits every age and condition.",
+      "Scripture is a river where an elephant may swim and a lamb may wade."
+    ],
+    "concepts": [
+      "Fulgentius",
+      "Gregory the Great",
+      "accommodation",
+      "depths and shallows of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1450"
+      ]
+    }
+  },
+  "wWpoi1-e26036-d1e1511": {
+    "summary": "Bernard calls the Lord's ways straight, beautiful, full and plain, without difficulty. Catholics also concede the point: Andrada says even the uneducated must hold the chief articles of faith explicitly, which implies they are plainly set out in Scripture; Catharinus that Scripture makes itself easy and familiar to the faithful; Sixtus of Siena that one class of Scripture is clear, containing the first principles of belief and chief precepts and examples of life. Whitaker accepts this: Protestants never said everything in Scripture is plain, only that the chief and necessary matters are, so that the people can read it with profit; yet the Catholics grant this and still forbid the people to read. Moreover Catholics in every controversy boast of the 'clearest, plainest' Scripture texts against Protestants, thereby confessing Scripture's clarity. This ends the fourth question.",
+    "claims": [
+      "Catholic writers concede that the chief articles of faith and precepts of life are plain in Scripture.",
+      "Protestants hold that Scripture is clear in the chief and necessary matters, not in everything.",
+      "It is unjust to grant that Scripture is clear in necessary things and still forbid the people to read it.",
+      "Catholics' own appeals to 'clear' Scripture texts confess Scripture's perspicuity."
+    ],
+    "concepts": [
+      "concessions of adversaries",
+      "explicit and implicit faith",
+      "necessary to salvation",
+      "lay reading of Scripture",
+      "perspicuity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e26036-d1e1476",
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  }
+}

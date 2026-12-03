@@ -1,0 +1,151 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:49:21Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de5088": {
+    "summary": "Chapter on the additions to Daniel: the Song of the Three Children, Susanna, and Bel and the Dragon. Whitaker notes that Papists have no special argument for them beyond patristic citation as 'Scripture', which only means they were read publicly for moral example. He then proves them spurious by three arguments: Jerome's explicit judgment that they are not in the Hebrew and that he included them under an obelus only to avoid the charge of mutilation; the Catholic Driedo's admission that Susanna is not canonical but, like the acts of the martyrs, not to be despised, and that it comes from Theodotion's Greek translation; and the Greek wordplay in Susanna (schinos/schisei, prinos/prisei), which shows Greek composition. He rejects the Origenian reply that the translator changed Hebrew names to imitate an original pun, and points out that Bellarmine must posit a second, Levite Daniel for Bel and the Dragon, which detaches the story from the prophet.",
+    "claims": [
+      "The Song of the Three Children, Susanna, and Bel and the Dragon are spurious and apocryphal.",
+      "Patristic use of the word 'Scripture' for these pieces reflects public reading, not equal authority.",
+      "Jerome explicitly judged these additions not to be in the Hebrew and marked them as apocryphal.",
+      "The Greek wordplay in Susanna proves it was written in Greek and so not by Daniel or a prophet.",
+      "The Daniel of Bel and the Dragon, on the Papists' own account, is not the prophet Daniel."
+    ],
+    "concepts": [
+      "additions to Daniel",
+      "Susanna",
+      "Bel and the Dragon",
+      "Song of the Three Children",
+      "Hebrew original",
+      "Greek wordplay",
+      "Jerome",
+      "Driedo",
+      "Theodotion",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de5088-d1e109",
+        "wWpoi1-de5088-d1e116",
+        "wWpoi1-de5088-d1e155",
+        "wWpoi1-de5088-d1e186",
+        "wWpoi1-de5088-d1e209"
+      ]
+    }
+  },
+  "wWpoi1-de5088-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and reduced by OCR to unreadable characters ('CAPI eaaaλγaa').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5088-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de5088-d1e116": {
+    "summary": "States that the Papists have no specific argument for the additions to Daniel. Patristic citation of them as 'Scripture' is weak: the Fathers call them Scriptures because they were read publicly for moral examples and preferred to the books of ordinary writers (Augustine), not because they are canonical like Moses and the Prophets, and this does not show equal authority with the truly canonical book. Whitaker announces that he will treat the Song of the Three Children and the stories of Susanna, Bel and the Dragon, joined to Daniel in the Vulgate, and demonstrate them spurious and apocryphal.",
+    "claims": [
+      "The Papists have no peculiar argument for the additions to Daniel.",
+      "The Fathers called these pieces 'Scripture' because they were publicly read for moral example, not because they were canonical.",
+      "The additions to Daniel are spurious and apocryphal."
+    ],
+    "concepts": [
+      "additions to Daniel",
+      "patristic citation",
+      "public reading",
+      "equal authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de4438-d1e149",
+        "wWpoi1-de5088-d1e155"
+      ]
+    }
+  },
+  "wWpoi1-de5088-d1e155": {
+    "summary": "First argument: Jerome's explicit judgment in his prefaces to Daniel that the Hebrew Daniel has neither Susanna, the Hymn of the Three Children, nor the fables of Bel and the Dragon, which he appended under an obelus only lest he seem to the unlearned to have cut off much of the volume. Whitaker draws five inferences: none of this is in the Hebrew, which argues it is spurious; Jerome judged it worthy of the obelus marking apocrypha; it was nonetheless widely circulated and read; Jerome would have omitted it but for fear of calumny; and only the unlearned think these are parts of Daniel.",
+    "claims": [
+      "None of the additions to Daniel is found in the Hebrew.",
+      "Jerome marked these additions as apocryphal and included them only to avoid calumny.",
+      "Only the unlearned regard the additions as parts of Daniel."
+    ],
+    "concepts": [
+      "Jerome",
+      "Jerome's obelus",
+      "Hebrew original",
+      "additions to Daniel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5088-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de5088-d1e186": {
+    "summary": "Second argument: the Catholic theologian John Driedo does not call Susanna canonical but only 'not to be despised', saying that one who believes it true is not perniciously deceived, as with the acts of the martyrs, from which arguments in matters of faith are not drawn. Whitaker accepts that assessment and explains why Driedo could not judge more highly: the fragments are not in the Hebrew sacred volumes but come from the Greek translation of Theodotion, whom he calls worthless and faithless.",
+    "claims": [
+      "Driedo, a Catholic, regards Susanna as not canonical but edifying, like the acts of the martyrs.",
+      "Arguments in matters of faith cannot be drawn from such writings.",
+      "The additions to Daniel derive from Theodotion's Greek translation, not from the Hebrew."
+    ],
+    "concepts": [
+      "Driedo",
+      "Susanna",
+      "acts of the martyrs",
+      "Theodotion",
+      "matters of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5088-d1e155"
+      ]
+    }
+  },
+  "wWpoi1-de5088-d1e209": {
+    "summary": "Third argument: the paronomasia noted by Jerome in Susanna, where Daniel puns on the trees named by the elders (schinos/schisei, prinos/prisei), shows the story was composed in Greek, since no such wordplay exists in Hebrew; so it was not written by Daniel or any prophet. Whitaker rejects the reply attributed to Origen (letter to Julius Africanus) that the translator altered Hebrew names to reproduce an original pun: what Origen wrote is uncertain and the recently published letter of doubtful authenticity; no Hebrew tree names supplying such a pun can be named; the Holy Spirit does not alter names, especially when the refutation of the charge depends on them; and the argument from differing trees is itself a weak conviction. He adds that, per Jerome, Origen, Eusebius and Apollinaris admitted these visions are not in the Hebrew and lack scriptural authority. Finally, Papists disagree about who the Daniel of Bel and the Dragon was: Bellarmine, following the Septuagint's note of a Levite priest Daniel, posits a different Daniel, but then the story is falsely attached to the prophet's book, and Scripture knows only one prophet Daniel.",
+    "claims": [
+      "The Greek wordplay in Susanna proves that it was written in Greek.",
+      "The hypothesis that a translator altered Hebrew names to imitate the pun is futile.",
+      "The Holy Spirit does not alter names, especially where an argument turns on them.",
+      "Origen and other Greek Fathers, according to Jerome, admitted these additions lacked scriptural authority.",
+      "If the Daniel of Bel and the Dragon is a different Daniel, the story does not belong to the prophet's book."
+    ],
+    "concepts": [
+      "Susanna",
+      "Greek wordplay",
+      "paronomasia",
+      "Origen",
+      "Julius Africanus",
+      "Bel and the Dragon",
+      "Bellarmine",
+      "Hebrew original"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de5088-d1e155",
+        "wWpoi1-de1627-d1e306"
+      ]
+    }
+  }
+}

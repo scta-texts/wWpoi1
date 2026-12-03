@@ -1,0 +1,236 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e32148": {
+    "summary": "Opening of the second part of the question, on the means of finding the sense of Scripture. Since Scripture has no living voice and the apostles are gone, the Church must use means, and Whitaker lists eight, which if used rightly keep one from error: prayer; knowledge of the original languages, with examples of Vulgate readings the Romanists misuse; distinguishing proper from figurative speech (the eucharistic words); attention to scope, circumstances and context; comparison of obscure with clearer passages (James 2 with Romans 4 on justification); comparing like with like and unlike with unlike (John 6 with John 4 and with 'thou shalt not kill'); conformity with the analogy of faith, the constant sense of the clear passages summed up in the creed, Lord's Prayer, decalogue and catechism (against transubstantiation, consubstantiation and justification by works); and, for the unskilled, consulting the learned and their commentaries without surrendering judgement to them. Used thus, with prejudice set aside, these means let one understand Scripture in most places in time.",
+    "claims": [
+      "Since Scripture has no living voice, certain means must be used to find its sense.",
+      "Prayer is the first means and foundation of the others.",
+      "Knowledge of Hebrew and Greek refutes many errors arising from the Vulgate.",
+      "Figurative speech must not be taken properly.",
+      "Context, scope and circumstances, and comparison of passages, disclose the sense.",
+      "Every exposition must agree with the analogy of faith.",
+      "The learned are to be consulted, but their interpretations received only as grounded in Scripture or reason."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "prayer",
+      "original languages",
+      "proper and figurative signification",
+      "context",
+      "collation of passages",
+      "analogy of faith",
+      "Vulgate",
+      "eucharistic controversy",
+      "justification"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e32148-d1e109",
+        "wWpoi1-e32148-d1e118",
+        "wWpoi1-e32148-d1e203",
+        "wWpoi1-e32148-d1e340",
+        "wWpoi1-e32148-d1e361",
+        "wWpoi1-e32148-d1e446",
+        "wWpoi1-e32148-d1e494",
+        "wWpoi1-e32148-d1e538",
+        "wWpoi1-e32148-d1e588"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e109": {
+    "summary": "Rubric paragraph for chapter 9, mostly garbled ('CAPUTTTTII CAPUTII pturae sensum'); it evidently announced the means of finding the sense of Scripture. No content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e32148-d1e118": {
+    "summary": "Transition to the second part, on the means of finding the sense. Having shown that supreme authority belongs to the Spirit speaking in Scripture, not to Fathers, councils or Pope, Whitaker notes that Scripture has no living voice and its authors cannot be consulted, so means must be used; the Church has always used them, and he will list the Protestant ones, which keep from error if used lawfully. First means: prayer, as David, Matthew 7:7 and James 1:5 teach; a Father progressed more by praying than studying; Origen (Homily 12 on Exodus) urges prayer that the Lamb open the sealed book; the work 'On the ladder of paradise' (cited as Augustine) sets out reading, meditation, prayer and contemplation; Jerome to Laeta alternates reading and prayer. Prayer is the foundation of the other means.",
+    "claims": [
+      "Because Scripture lacks a living voice, means must be used to find its sense.",
+      "The Church has always used certain means in interpreting Scripture.",
+      "Prayer is the first means and the foundation of the rest."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "prayer",
+      "illumination",
+      "lectio divina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e109",
+        "wWpoi1-e30832-d1e1110"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e203": {
+    "summary": "Second means: understanding the words the Spirit used, hence knowledge of the original languages, Hebrew for the Old Testament and Greek for the New; one must go to the fountains, not stay in the rivulets of versions. Augustine urges these studies and the Council of Vienne decreed chairs of the languages. Examples of errors refuted from the originals: 'men of good will' (Luke 2:14), from which the Rheims translators drew free will, where eudokia means God's gracious favour; 'created in good works' (Ephesians 2:10), where the Greek means 'for'; the 'epistle to the Laodiceans' (Colossians 4:16), which the Greek shows to be 'from Laodicea'; the one who 'supplies the place of the unlearned' (1 Corinthians 14:16), used for the server answering for the people, which the Greek shows means one who occupies the place of the laity; Augustine's eucharistic reading of 1 Samuel 21:13 from a faulty version; and Bellarmine's proof of the Church's visibility from 'he set his tabernacle in the sun' (Psalm 19), which Jerome's Hebrew rendering removes.",
+    "claims": [
+      "Understanding the sense requires understanding the words, hence the original languages.",
+      "Hebrew and Greek, not the versions, are to be consulted.",
+      "Many errors, especially Roman ones, rest on faults of the Vulgate and are removed by the originals."
+    ],
+    "concepts": [
+      "original languages",
+      "Vulgate",
+      "Hebrew text",
+      "Greek text",
+      "translation",
+      "free will",
+      "visibility of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e340": {
+    "summary": "Third means: distinguishing proper from figurative words, since figurative expressions are not to be interpreted properly; Augustine calls it a miserable servitude of the soul to take signs for things. This is the source of the long controversy over the words of the Supper, which the Papists take properly and Protestants figuratively. How to tell which is which leads to the fourth means.",
+    "claims": [
+      "Figurative words are not to be interpreted properly.",
+      "The eucharistic controversy turns on whether the words of institution are proper or figurative."
+    ],
+    "concepts": [
+      "proper and figurative signification",
+      "signs and things",
+      "words of institution",
+      "eucharistic controversy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e203"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e361": {
+    "summary": "Fourth means: considering each passage's scope, end, matter, circumstances (persons, place, time) and what precedes and follows. Examples: 1 Peter 4:8 ('charity covers a multitude of sins'), which the Rheims translators use for justification by charity, concerns, by context and by its source in Proverbs 10:12, brotherly love that suppresses offences among brethren; Matthew 19:17 ('keep the commandments'), used for merit, was addressed to a self-righteous questioner to drive him to the law; Job 21:13, misread by the ancients as describing the damnation of the rich, means the wicked die without lingering pain. This leads to the fifth means.",
+    "claims": [
+      "Scope, circumstances and context must be considered to find a passage's sense.",
+      "1 Peter 4:8 concerns brotherly love, not justification by charity.",
+      "Christ's 'keep the commandments' was meant to show a self-righteous man his distance from perfect righteousness."
+    ],
+    "concepts": [
+      "context",
+      "scope of a passage",
+      "circumstances",
+      "justification",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e340"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e446": {
+    "summary": "Fifth means: comparing passages, obscurer with clearer. James 2:21 (Abraham justified by works) seems to favour the Papists, but compared with Romans 4:2, where Paul denies Abraham was justified by works, even works after his calling, as the timing of Genesis 15 and the example of David show, it appears that 'justify' is used in different senses: in James, to declare and show righteous (as Aquinas admits on the passage), in Paul, to absolve from all sins and account righteous before God.",
+    "claims": [
+      "Obscure passages are to be interpreted by clearer ones.",
+      "James and Paul use 'justify' in different senses.",
+      "In James, justification is the demonstration of righteousness; in Paul, absolution and imputation of righteousness before God."
+    ],
+    "concepts": [
+      "collation of passages",
+      "justification",
+      "faith and works",
+      "imputation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e361"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e494": {
+    "summary": "Sixth means: in comparing passages, compare not only like with like but also unlike with unlike. Like with like: John 6:53 (eat the flesh, drink the blood) with John 4:14 (the water Christ gives): as that drinking is spiritual, so is the eating of Christ's flesh. Unlike with unlike: John 6:53 with 'thou shalt not kill': if killing a man is a crime, eating him is worse, so, as Augustine says (De doctrina christiana 3.16), the words must be figurative, otherwise they would command a crime.",
+    "claims": [
+      "Like passages are to be compared with like, and unlike with unlike.",
+      "Eating Christ's flesh in John 6 is spiritual, as drinking the water of John 4 is.",
+      "A passage that, taken literally, would command a crime must be figurative."
+    ],
+    "concepts": [
+      "collation of passages",
+      "figurative speech",
+      "spiritual eating",
+      "eucharistic controversy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e446"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e538": {
+    "summary": "Seventh means: all expositions must agree with the analogy of faith (Romans 12:6), which is the constant sense of Scripture in its clear passages, such as the articles of the creed, the Lord's Prayer, the decalogue and the whole catechism; any exposition contrary to it is false. Both transubstantiation (Papist) and consubstantiation (Lutheran) contradict it, since Christ has a body like ours, is in heaven, and will come to judgement from heaven, 'not from the pyx'. Justification by works also contradicts it, since in the Lord's Prayer and the creed we always ask for and believe the forgiveness of our own sins.",
+    "claims": [
+      "Every exposition must agree with the analogy of faith.",
+      "The analogy of faith is the constant sense of Scripture's clear passages, summed up in the creed, Lord's Prayer, decalogue and catechism.",
+      "Transubstantiation and consubstantiation contradict the analogy of faith.",
+      "Justification by works contradicts the article of the forgiveness of sins."
+    ],
+    "concepts": [
+      "analogy of faith",
+      "creed",
+      "catechism",
+      "transubstantiation",
+      "consubstantiation",
+      "justification",
+      "forgiveness of sins"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e494"
+      ]
+    }
+  },
+  "wWpoi1-e32148-d1e588": {
+    "summary": "Eighth means: since the unskilled cannot use these means well, they should consult the more learned, read commentaries and dispute with others, as Jerome and Augustine did; but without attributing too much to them, receiving interpretations because they rest on Scripture or reason, not because of their authors, and so keeping one's liberty. Whoever uses the means thus, laying aside prejudice and partisanship, will understand Scripture in most places, if not at once then eventually.",
+    "claims": [
+      "The unlearned should consult the learned and their commentaries.",
+      "Interpretations are to be received for their grounds in Scripture or reason, not for their authors.",
+      "Used without prejudice, these means lead to understanding Scripture in most places."
+    ],
+    "concepts": [
+      "learned interpreters",
+      "commentaries",
+      "liberty of judgement",
+      "means of interpretation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32148-d1e538"
+      ]
+    }
+  }
+}

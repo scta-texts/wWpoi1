@@ -1,0 +1,147 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e28181": {
+    "summary": "Statement of the controversy on the authority to interpret. Whitaker grants that the Church interprets Scripture and that the gift of interpretation resides in the Church, but denies that it is bound to particular persons or to a see and succession. He sets out Stapleton's fourteen 'cautions' and mocks them as a long detour that ends, through the Roman Church and its pastors, in the Pope alone, whom Protestants accuse as a false interpreter and as Antichrist; then Bellarmine's briefer sequence (Fathers when they agree, a council confirmed by the Pope, the Pope with a council of pastors), whose hesitation he exposes, noting the old council-versus-pope dispute and that the cardinals have no real voice, so the authority finally rests with the Pope alone. The Roman party affirms that interpretation belongs to the Church so understood; Whitaker denies it. His own position: the supreme right and judgement of interpreting belongs to the Holy Spirit (internal persuasion) and to Scripture interpreting itself (external persuasion of others). Two theses follow: the Pope cannot claim this power, and Scripture is to be interpreted by Scripture.",
+    "claims": [
+      "The gift of interpreting Scripture resides in the Church but is not bound to particular persons, see or succession.",
+      "Stapleton's and Bellarmine's cautions finally place the authority of interpretation in the Pope alone.",
+      "The supreme authority to interpret belongs to the Holy Spirit and to Scripture itself.",
+      "The Spirit gives internal persuasion; Scripture interpreting itself gives external persuasion."
+    ],
+    "concepts": [
+      "authority to interpret",
+      "Church",
+      "papal authority",
+      "council",
+      "consent of the Fathers",
+      "Holy Spirit",
+      "Scripture as its own interpreter",
+      "internal and external persuasion"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e28181-d1e109",
+        "wWpoi1-e28181-d1e116",
+        "wWpoi1-e28181-d1e166",
+        "wWpoi1-e28181-d1e418",
+        "wWpoi1-e28181-d1e506"
+      ]
+    }
+  },
+  "wWpoi1-e28181-d1e109": {
+    "summary": "Rubric paragraph for chapter 3, illegible in the OCR ('CAPUTII Ee; asauggaggugagguig'). No content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e28181-d1e116": {
+    "summary": "Opening of the first part of the question (the authority to interpret). The adversaries attribute this authority to the Church, following Trent's fourth session as Stapleton expounds it (book 10, ch. 11). Whitaker agrees that the Church interprets Scripture and holds the gift of interpretation, but denies it belongs to certain men or is tied to a particular see and succession of persons; so the sense of the Roman axiom must be determined. Stapleton, Trent's fullest expositor, says not every Catholic bishop's or pastor's sense is Scripture's and lays down a set of cautions, which follow.",
+    "claims": [
+      "The Church interprets Scripture and holds the gift of interpretation.",
+      "This gift is not tied to particular persons or to a see and succession.",
+      "Stapleton qualifies the Church's authority to interpret with a series of cautions."
+    ],
+    "concepts": [
+      "authority to interpret",
+      "Church",
+      "episcopal succession",
+      "Council of Trent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27527-d1e127",
+        "wWpoi1-e28181-d1e166"
+      ]
+    }
+  },
+  "wWpoi1-e28181-d1e166": {
+    "summary": "Whitaker sets out and ridicules Stapleton's fourteen cautions on interpretation: enemies of the Church are not to be heard (but which is the Church?); a private Catholic, however learned, is not necessarily to be believed; bishops' interpretations are to be considered and received, if they remained in unity with the Pope and agreed with all their fellow bishops (unverifiable, since most bishops' writings are lost); doubts are to be referred to a council, then, since councils are hard to convene and can err, to the supreme pastor; the sense is to be held in the degree the Church wills, with criteria for what the Church holds de fide; obiter remarks of bishops bind no one; scholastics, and non-episcopal Fathers like Origen, Jerome and Bernard, have no certain authority; bishops bind only teaching ex cathedra; not every patristic interpretation yields a certain argument; we swear by no doctor; and finally we must flee to the Church. Each step multiplies uncertainty and the chain ends in the Roman Church, its pastors, and at last the Pope alone. It is unjust, Whitaker says, to demand submission to the judgement of the one Protestants accuse of being a false interpreter and Antichrist, and the demand betrays distrust of their own cause.",
+    "claims": [
+      "Stapleton's cautions make patristic and episcopal interpretation uncertain and unverifiable.",
+      "The chain of cautions ends in the Pope as sole interpreter.",
+      "It is unjust to make the accused party, the Pope, judge of the controversy.",
+      "Appeal to the Pope betrays the Roman party's inability to prove its cause."
+    ],
+    "concepts": [
+      "Stapleton's cautions",
+      "consent of the Fathers",
+      "ex cathedra teaching",
+      "council",
+      "papal authority",
+      "judge in his own cause",
+      "Antichrist"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28181-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e28181-d1e418": {
+    "summary": "Bellarmine's briefer version: seek the sense in the Fathers when they agree (but they rarely agree, and why trust their agreement more than Scripture agreeing with itself?), then in a council confirmed by the Pope, then in the Pope with a council of pastors. Whitaker notes Bellarmine's timidity in not attributing interpretive authority to the Pope alone, recalls the old question whether council or pope is greater (decided for the council before, and for the Pope after, Constance and Basel), and Alphonsus de Castro's view that the council alone represents the Church, with the apostolic see (Pope with the college of cardinals) next. But cardinals are not all pastors, have no voice in defining, and the Pope can define against all of them; so the authority is really the Pope's alone. The question is thus whether authority to interpret belongs to the Church so understood: the Papists affirm, Whitaker denies.",
+    "claims": [
+      "The Fathers rarely agree, and their agreement deserves less credit than Scripture's agreement with itself.",
+      "Bellarmine hesitates to attribute interpretive authority to the Pope alone, though he means it.",
+      "The cardinals have no real voice in defining, so authority rests in the Pope alone.",
+      "The question is whether the Church, so understood, holds the authority to interpret."
+    ],
+    "concepts": [
+      "consent of the Fathers",
+      "conciliarism",
+      "papal authority",
+      "college of cardinals",
+      "state of the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28181-d1e166"
+      ]
+    }
+  },
+  "wWpoi1-e28181-d1e506": {
+    "summary": "Whitaker's own thesis: the supreme right, authority and judgement of interpreting belongs to the Holy Spirit and to Scripture itself, and these do not conflict. The Spirit is supreme interpreter because without his illumination we never reach the full assurance (plerophoria) of the faithful, whatever means we use; but this is internal persuasion affecting only ourselves. For external persuasion of others, Scripture is its own interpreter, and we must appeal to its external judgement using the means to be described. He utterly denies that interpretation is bound to a fixed see and succession. Two things are to be proved: that the Pope cannot claim the power of interpreting, and that Scripture is to be interpreted by Scripture.",
+    "claims": [
+      "The supreme authority to interpret belongs to the Holy Spirit and to Scripture itself.",
+      "The Holy Spirit gives the internal persuasion of the true sense.",
+      "Scripture is its own interpreter for persuading others.",
+      "Interpretation is not bound to any see or succession.",
+      "The Pope cannot claim the power of interpreting Scripture."
+    ],
+    "concepts": [
+      "Holy Spirit as interpreter",
+      "Scripture interprets Scripture",
+      "internal persuasion",
+      "external persuasion",
+      "plerophoria",
+      "illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28181-d1e116",
+        "wWpoi1-e28181-d1e418"
+      ]
+    }
+  }
+}

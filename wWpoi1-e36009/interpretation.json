@@ -1,0 +1,124 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:47:54Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e36009": {
+    "summary": "Chapter 8 gives Whitaker's own brief proof that Scripture is necessary, in six arguments: Scripture contains the necessary doctrine of law and gospel, which God now teaches only through it; it preserves true doctrine from corruption and oblivion (Hosea 8, Luke 1); Christ ascribes error to ignorance of Scripture and Peter, Abraham, John and David make it the sure rule; we cannot do without what God gave; ministers are commanded to read it (1 and 2 Timothy, Romans 15); and Chrysostom expressly calls Scripture necessary for us, whose dullness God met with writing. Bellarmine's reduction of necessity to usefulness is rejected.",
+    "claims": [
+      "Scripture is necessary because it contains the doctrine of law and gospel without which no one is saved.",
+      "God no longer teaches by visions and oracles but by Scripture alone.",
+      "God had his word written to keep it from corruption, loss and oblivion.",
+      "Ignorance of Scripture is the cause of error, and Scripture is the surest word.",
+      "Ministers are bound to diligent reading of Scripture.",
+      "Chrysostom teaches that Scripture is necessary for us, not merely useful."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "law and gospel",
+      "preservation of doctrine",
+      "certainty of Scripture",
+      "reading of Scripture",
+      "Chrysostom"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e36009-d1e109",
+        "wWpoi1-e36009-d1e116",
+        "wWpoi1-e36009-d1e249",
+        "wWpoi1-e36009-d1e295"
+      ]
+    }
+  },
+  "wWpoi1-e36009-d1e109": {
+    "summary": "Garbled chapter heading ('Caput octavum. Scripturas esse necessarias') encoded as a paragraph, announcing Whitaker's own proof that Scripture is necessary.",
+    "claims": [],
+    "concepts": [
+      "necessity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e36009-d1e116": {
+    "summary": "Whitaker's first four arguments for the necessity of Scripture, given briefly with fuller treatment promised later. (1) Scripture contains the doctrine of law and gospel needed for salvation: the law is learned from Scripture (Romans 7: I had not known concupiscence…), and the gospel, more remote from our understanding and nature, still more so; and God no longer teaches by visions, dreams and oracles, but by Scripture alone. (2) Scripture preserves God's doctrine from corruption, loss and oblivion; that is why God had it written (Hosea 8:12), and Luke wrote so that Theophilus, already instructed, might know its certainty (Luke 1:3–4), since oral teaching is less firm. (3) Christ tells the Sadducees they err not knowing the Scriptures (Matthew 22:29; Mark 'therefore you err'); Peter calls the prophetic word more sure (2 Peter 1:19); Abraham says 'they have Moses and the prophets' (Luke 16); John says these things are written that you may believe (John 20:31); Christ approves the Jews' belief that eternal life is in the Scriptures (John 5:39); David praises Scripture as law (Psalms 19, 119), and if law is needed in the commonwealth, much more in the Church to avoid will-worship. (4) We cannot do without Scripture; if we could, why did God give it?",
+    "claims": [
+      "Scripture contains the doctrine of law and gospel necessary for salvation.",
+      "God now teaches his Church only through Scripture, not through new revelations.",
+      "God had his word written to protect it from corruption and oblivion, and written teaching is more certain than oral.",
+      "Ignorance of Scripture causes error, and Scripture is the surest foundation of faith.",
+      "As civil life needs fixed laws, so the Church needs the fixed rule of Scripture to avoid will-worship.",
+      "God would not have given Scripture if the Church could do without it."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "law and gospel",
+      "preservation of doctrine",
+      "certainty of Scripture",
+      "will-worship",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e109",
+        "wWpoi1-e35628-d1e160"
+      ]
+    }
+  },
+  "wWpoi1-e36009-d1e249": {
+    "summary": "Fifth argument: ministers are commanded to read Scripture diligently, though traditions are best known to them, so Scripture is necessary. Paul bids Timothy attend to reading (1 Timothy 4:13) and specifies the holy letters which make wise unto salvation (2 Timothy 3:14–15); Chrysostom comments that if this was said to one who raised the dead, how much more to us. Romans 15:4 (what was written was written for our learning) shows that God put his doctrine in writing for our sake, not his own, as Thomas Aquinas also says on that verse.",
+    "claims": [
+      "Ministers, of all people, are bound to diligent reading of Scripture.",
+      "If Scripture was necessary for Timothy, it is much more necessary for us.",
+      "God had Scripture written for our sake, as Aquinas also concedes."
+    ],
+    "concepts": [
+      "reading of Scripture",
+      "ministry",
+      "necessity of Scripture",
+      "Chrysostom",
+      "Aquinas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36009-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e36009-d1e295": {
+    "summary": "Sixth argument: Chrysostom (Homily 1 on Matthew, cited as 11) states that Scripture is necessary and answers the Jesuit's objection from the patriarchs: they and the apostles were purer in mind, so God spoke to them without writing, but we are duller, so God willed to teach us through Scripture. Bellarmine saw the passage and says 'necessary' there means 'useful'; Whitaker replies that Scripture is so useful as to be necessary, and nothing is more useful than the necessary. He ironically notes how well Bellarmine has fulfilled his promise and defers patristic testimony to its place.",
+    "claims": [
+      "Chrysostom teaches that Scripture is necessary for later generations who are less able to receive God's word without writing.",
+      "Bellarmine's reduction of 'necessary' to 'useful' fails, since Scripture is useful precisely as necessary."
+    ],
+    "concepts": [
+      "necessity of Scripture",
+      "Chrysostom",
+      "usefulness and necessity",
+      "patriarchal age"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e376",
+        "wWpoi1-e35628-d1e160"
+      ]
+    }
+  }
+}

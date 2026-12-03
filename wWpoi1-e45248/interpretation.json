@@ -1,0 +1,269 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:10:13Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e45248": {
+    "summary": "Chapter 16 turns from scriptural testimony to four rational arguments against unwritten traditions, the ones Bellarmine (De verbo Dei 4.12) tries to answer. (1) Unwritten things perish. Bellarmine's appeal to divine providence fails: God promised to preserve the Church, not traditions. The patriarchal period is no parallel, since God then renewed the doctrine by repeated revelation. Moses' commission to write proves that writing is God's remedy for corruption. No custodian of the traditions can be named, whether the discordant Fathers or the pope. Experience and Scripture (Isaiah 30, Job 19, Psalm 102, Luke 1, Exodus 17) show that only what is written lasts. Bellarmine's four further means of preservation (ecclesiastical writings, continuous use, mute monuments, the vigilance aroused by heresy) are each refuted. (2) Scripture was given as the rule of faith and so must be adequate to faith. Against Bellarmine's view that Scripture is only a reminder (commonitorium), or a partial rule, Whitaker appeals to the name 'canonical', to Scripture's own claims, to the Fathers, to Aquinas and even to Andrada, and he answers each of Bellarmine's reasons. (3) Traditions are uncertain and contradictory, as the examples of Papias, Christ's age at death, the Easter controversy, fasting, standing at prayer, infant communion and the Assumption show; Bellarmine's appeal to the Church's discernment begs the question. (4) Secret apostolic traditions are a mark of heretics (Irenaeus, Tertullian); Christ commanded that what he said in the dark be proclaimed from the housetops, and he taught nothing in secret.",
+    "claims": [
+      "Unwritten traditions cannot be preserved for long, and God never promised to preserve them.",
+      "Writing is God's chosen remedy against the corruption and forgetting of doctrine.",
+      "None of Bellarmine's proposed means of preservation (ecclesiastical writings, use, monuments, heresy) secures traditions.",
+      "Scripture is the rule of faith, and a rule must be complete and adequate to what it measures; it is not a mere reminder or a partial rule.",
+      "Traditions are uncertain and conflicting, even among the Fathers, and many alleged apostolic traditions are no longer kept by the Catholics themselves.",
+      "Claiming secret traditions handed down privately is characteristic of heretics, and Christ's doctrine was entirely public."
+    ],
+    "concepts": [
+      "unwritten traditions",
+      "divine providence",
+      "preservation of doctrine",
+      "rule of faith",
+      "canonical Scripture",
+      "commonitorium",
+      "uncertainty of tradition",
+      "secret tradition",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e45248-d1e109",
+        "wWpoi1-e45248-d1e415",
+        "wWpoi1-e45248-d1e470",
+        "wWpoi1-e45248-d1e507",
+        "wWpoi1-e45248-d1e530",
+        "wWpoi1-e45248-d1e563",
+        "wWpoi1-e45248-d1e724",
+        "wWpoi1-e45248-d1e984",
+        "wWpoi1-e45248-d1e1179"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e109": {
+    "summary": "After the scriptural testimonies, Whitaker gives the first of four reasons, those Bellarmine (lib. 4 cap. 12) tries to answer: unwritten traditions cannot be kept long, because of human perversity, negligence and forgetfulness. Bellarmine replies that their preservation rests on God, who kept traditions from Adam to Moses and Scripture since. Whitaker answers in four points. (1) Providence can preserve anything, but that argument would make Scripture itself unnecessary. God promised to preserve the Church, but he never promised to preserve traditions. (2) Before Moses only a few kept the doctrine, and God repeatedly appeared to the patriarchs to renew it; those times are unlike ours. (3) That Moses was commanded to write tells against traditions: God saw religion corrupted and chose writing as the remedy once the Church was gathered. (4) God guards Scripture against Satan, who through tyrants (Antiochus, Maximinus, Diocletian) tried to destroy the books and never troubled about traditions. Then he asks who has kept the traditions. The Fathers disagree among themselves, and the pope keeps them neither in a book nor in his mind, since they would die with him and a new pope brings no illuminated mind. Experience confirms the argument: Lycurgus' laws, Pythagoras' unwritten teachings, the Druids' discipline and the Jewish traditions Bellarmine invokes have perished unless written down ('vox audita perit, litera scripta manet'). Scripture itself ties perpetuity to writing (Isaiah 30:8, Job 19:23–24, Psalm 102:18, Exodus 17:14). Luke wrote to give Theophilus certainty against corrupters (Luke 1:1–4, with Theophylact), Paul writes the same things as a safeguard (Philippians 3:1, with Aquinas), and Aquinas, following Jerome, gives memory and protection against heretics as the causes of Matthew's writing. The Greek quotations from Theophylact are badly garbled.",
+    "claims": [
+      "Unwritten traditions cannot long survive human negligence and forgetfulness.",
+      "God promised to preserve the Church, not unwritten traditions; the analogy between them fails.",
+      "The patriarchal age is no model, since God then repeatedly renewed the doctrine by direct revelation.",
+      "Moses' commission to write shows that God chose writing as the remedy for the corruption of religion.",
+      "Satan attacked the Scriptures, not traditions, which shows where religion's safety lies.",
+      "No suitable custodian of the traditions exists: the Fathers disagree and the pope cannot hold them in book or mind.",
+      "What is not written perishes, as profane examples and Scripture's own commands to write show."
+    ],
+    "concepts": [
+      "unwritten traditions",
+      "divine providence",
+      "preservation of doctrine",
+      "custodian of tradition",
+      "papal authority",
+      "writing as remedy",
+      "memory",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e415": {
+    "summary": "Bellarmine adds four further causes by which traditions are preserved; the first is 'scripture', meaning not Holy Scripture but the ancient ecclesiastical writings in which traditions are recorded. Whitaker replies: (1) if God wanted traditions written by anyone, he would have had the apostles and evangelists write them rather than Dionysius, Clement, Irenaeus or Augustine; (2) the answer puts ecclesiastical ('classical') writers on a level with the prophets and apostles, since the Catholics prove traditions apostolic from the Fathers' authority alone; (3) the Fathers disagree about which traditions are apostolic, which leaves the whole category doubtful.",
+    "claims": [
+      "Had God wanted traditions written, he would have had the apostles write them.",
+      "Proving traditions from the Fathers gives the Fathers apostolic authority.",
+      "The Fathers' disagreements about traditions make the whole category doubtful."
+    ],
+    "concepts": [
+      "ecclesiastical writers",
+      "patristic authority",
+      "apostolic tradition",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e470": {
+    "summary": "Bellarmine's second cause is continuous use, by which vernacular languages are kept without grammars. Whitaker calls this the most futile answer of all: (1) some traditions are hidden, far from daily use and practised by few at certain times; (2) vernacular languages, though in constant use, change in almost every age, as English and Italian show. If what the whole people uses daily changes, much more will practices remote from common use, unless they are fixed by scriptural rules.",
+    "claims": [
+      "Some traditions are hidden and rarely practised, so use cannot preserve them.",
+      "Even languages in constant use change from age to age; traditions known to few will change faster."
+    ],
+    "concepts": [
+      "continuous use",
+      "vernacular languages",
+      "change",
+      "tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248-d1e415"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e507": {
+    "summary": "Bellarmine's third cause is ancient monuments, illustrated by an altar in Flanders that heretics were tearing down as a novelty until old inscriptions showed it to be ancient. Whitaker calls the argument inept: not all traditions can have external monuments, and if traditions were carved in mute monuments, why were they not rather inscribed in Scripture?",
+    "claims": [
+      "External monuments cannot preserve all traditions.",
+      "If traditions were to be fixed in monuments, they should rather have been fixed in Scripture."
+    ],
+    "concepts": [
+      "monuments",
+      "inscriptions",
+      "altars",
+      "tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248-d1e415"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e530": {
+    "summary": "Bellarmine's fourth cause is heresy: heretics rouse the Church to seek out and guard its traditions, as litigants guard their title deeds. Whitaker answers that by this reasoning nothing needed writing, since heretics are always present. And if the Fathers rightly said the gospel was written because heretics would attack it, traditions too should have been written, since heretics attack them as well. Luke himself wrote because corrupters had attempted the sacred history, as Jerome and others interpret Luke 1. Bellarmine's reasons are therefore refuted.",
+    "claims": [
+      "If heresy were a sufficient safeguard, nothing would have needed to be written.",
+      "The reason the gospel was written, namely the threat of heresy, applies equally to traditions, so they too should have been written.",
+      "Luke wrote precisely to defend the sacred history against corrupters."
+    ],
+    "concepts": [
+      "heresy",
+      "writing of the gospel",
+      "Luke 1",
+      "preservation of tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248-d1e109",
+        "wWpoi1-e45248-d1e415"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e563": {
+    "summary": "Second reason: Scripture was given as the rule of faith (Augustine, Contra Faustum and De civitate Dei), and a rule must be adequate to what it measures, so Scripture suffices. Bellarmine replies that Scripture's proper end is not to be a rule but a reminder (commonitorium) of doctrine handed down orally. Whitaker answers: (1) the common name 'canonical' means that Scripture contains the canon or rule of faith and life, which Bellarmine's view would turn into 'commonitory'; (2) a reminder would not need so many books; (3) Scripture has been shown to be perfect (Deuteronomy 4, Psalm 19), it directs our steps (Psalm 119:133), ignorance of it causes error (Matthew 22:29), 'they have Moses and the prophets' (Luke 16:29), it was written for our learning (Romans 15:4), and it makes the man of God perfect (2 Timothy 3:16–17), so it teaches and does not merely remind; to call it a mere reminder borders on blasphemy; (4) the Fathers call it a rule: Cyprian, Basil (canon and norm of truth), Chrysostom (exact rule), Augustine (the divine balance, De baptismo 2.6; the rule of our doctrine, De bono viduitatis 1; the canon by which all other writings are judged, Contra Cresconium 2.31). Aquinas (on 1 Timothy 6) calls Scripture 'as it were' the rule of faith, a 'quasi' of comparison, not diminution, and adds that nothing may be added to or taken from it (Deuteronomy 4:2; Revelation 22:18–19). Some reference numbers are corrupted (e.g. 'August. 11. Lib. 5. cap.', '19. Lib. 18. cap.').",
+    "claims": [
+      "Scripture was given as the rule of faith, and a rule must be adequate to faith.",
+      "The name 'canonical' shows that Scripture is a rule, not merely a reminder.",
+      "Scripture teaches, corrects and perfects; it does more than remind of oral doctrine.",
+      "The Fathers and Aquinas call Scripture the rule by which all doctrine is to be judged."
+    ],
+    "concepts": [
+      "rule of faith",
+      "canon",
+      "commonitorium",
+      "canonical Scripture",
+      "sufficiency of Scripture",
+      "divine balance",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e724": {
+    "summary": "Whitaker examines Bellarmine's reasons for calling Scripture a reminder rather than a rule. (1) A rule should contain only necessary things, but Scripture holds unnecessary histories and greetings. Reply: the Old Testament histories of the Church's origin and the promises of the Messiah are necessary; all are at least useful 'ad melius esse' of faith; and a rule need not contain only strictly necessary things. Repetition makes it more a rule, not less. (2) Scripture lacks necessary things: Whitaker has already shown these are useless trifles. (3) Scripture is not one continuous body: its many human writers were governed by one Spirit, so it forms one body of doctrine. (4) Romans 15:4 and 2 Peter 1:12 and 3:1: doctrine is wider than reminding, and Peter both reminds and teaches. Bellarmine's fallback, that Scripture is a partial rule and the whole Word of God (written and unwritten) the total rule, takes back what it concedes. A rule must match what it measures and admit no addition or subtraction, as Varinus, Theophylact, Basil against Eunomius, Chrysostom, Photius in Oecumenius and Vincent of Lérins show, and even Andrada calls Scripture the fullest canon of piety. All the reasons for which Scripture was written (memory, protection from corruption, certainty) require that all necessary things be written. Augustine places Scripture on a throne that every faithful mind must serve (Contra Faustum 11.5), and says faith is conceived from the canonical Scriptures (De civitate Dei 18). Bellarmine also contradicts himself, since written plus unwritten word is even less one continuous body. The Greek quotations are badly garbled, and the text has numerous OCR errors (e.g. 'Iertia ratio Bellarinini', 'lib. 115. contra Faust.').",
+    "claims": [
+      "A rule may contain more than what is strictly necessary and still be a rule.",
+      "The Old Testament histories are necessary or at least highly profitable to faith.",
+      "Scripture is one continuous body of doctrine because one Spirit governed all its writers.",
+      "Scripture both teaches and reminds.",
+      "A rule must be total and admit no addition; a 'partial rule' is no rule.",
+      "The purposes for which Scripture was written require that all necessary doctrine be written.",
+      "Bellarmine contradicts himself in calling written and unwritten word together a rule while denying Scripture is one continuous body."
+    ],
+    "concepts": [
+      "rule of faith",
+      "partial rule",
+      "total rule",
+      "commonitorium",
+      "unity of Scripture",
+      "Holy Spirit",
+      "necessity",
+      "purposes of Scripture",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248-d1e563"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e984": {
+    "summary": "Third reason: traditions bring the harm of uncertainty, since they are various and uncertain, while faith must be certain. Examples follow. Papias, 'parent of traditions', filled his five books with fables (Eusebius 3.39), invented chiliasm, told a story of Judas surviving his hanging, and first taught that Peter was at Rome, on which the papal primacy rests. Tertullian and Clement put Christ's death at age thirty, Irenaeus near fifty, and both claim tradition. West and East appealed to Peter and Paul, and to John and Philip, in the Easter controversy. Fixed fasts were attributed to the apostles, but Augustine denies it and Apollonius names Montanus as their author, which Tertullian the Montanist confirms. Practices called apostolic by Tertullian, Basil and Nicaea canon 20, such as standing at prayer on Sundays and from Easter to Pentecost, giving the Eucharist to infants, and eating only bread and salt before Easter (Epiphanius), are not kept by the papists. Jerome (or Leo or Maximus) did not know whether the feast commemorated Christ's birth or baptism. Jerome (or Sophronius) calls the bodily Assumption of the Virgin apocryphal, though the Rhemists praise the feast. Bellarmine answers that the Church can discern true from false traditions; Whitaker says that this begs the question, since that same Church has long passed off false traditions as apostolic.",
+    "claims": [
+      "Traditions are various and uncertain, while the doctrine of faith requires certainty.",
+      "Many alleged traditions (Papias' fables, Christ's age at death, the Easter date, fixed fasts) were false or disputed.",
+      "Several practices the Fathers called apostolic traditions are no longer kept by the Roman Church.",
+      "Bellarmine's appeal to the Church's power to discern traditions begs the question."
+    ],
+    "concepts": [
+      "uncertainty of tradition",
+      "Papias",
+      "chiliasm",
+      "Petrine residence at Rome",
+      "Easter controversy",
+      "fasting",
+      "Montanism",
+      "standing at prayer",
+      "infant communion",
+      "Assumption"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248"
+      ]
+    }
+  },
+  "wWpoi1-e45248-d1e1179": {
+    "summary": "Fourth reason, from the custom of heretics: heretics claim that Christ and the apostles taught some things publicly and others secretly to a few (Irenaeus on the Basilidians and Carpocratians; Tertullian, De praescriptione). Bellarmine answers, after Cyprian, that heretics ape Catholics: they hide their mysteries for their obscenity, while Catholics conceal theirs because disclosure is unnecessary or not all can grasp them. Whitaker replies that true Catholics hide no part of sound doctrine. Irenaeus himself says Christ did not teach some things openly and others secretly, and Tertullian calls it the heretics' claim that the apostles did not deliver all things to all, which is the papists' position now. Irenaeus and Tertullian would not have rebuked heretics for secrecy if Catholics practised it. Christ commands proclaiming from the housetops what was said in the dark (Matthew 10:27). Bellarmine glosses this 'if necessary', a gloss that would equally empty 'Feed my sheep' and 'Teach all nations'; Theophylact reads it as a command to teach with full boldness. In John 18:20 Christ says he spoke openly and said nothing in secret, which Bellarmine restricts to the content, not the manner. Whitaker concludes that all of Christ's doctrine was public and meant for all Christians. Book references are corrupted ('Lib. 12. Cap. 24', 'L. 32. Cap. 15').",
+    "claims": [
+      "Claiming secret apostolic traditions handed down to a few is the mark of heretics.",
+      "Catholic teachers conceal no part of sound doctrine.",
+      "Matthew 10:27 commands public proclamation of all Christ taught, without Bellarmine's 'if necessary' restriction.",
+      "Christ taught nothing in secret (John 18:20); his whole doctrine was public and for all."
+    ],
+    "concepts": [
+      "secret tradition",
+      "heretics",
+      "Gnostics",
+      "public teaching",
+      "Matthew 10:27",
+      "John 18:20",
+      "biblical interpretation",
+      "Bellarmine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e45248"
+      ]
+    }
+  }
+}

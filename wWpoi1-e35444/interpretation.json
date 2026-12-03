@@ -1,0 +1,84 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:47:28Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e35444": {
+    "summary": "Chapter 6 states the question. Whitaker first concedes what is not in dispute: Christ and the apostles said and did much that is not written, seven apostles wrote nothing, and the apostles set unwritten local rites for order and decency, which are free and changeable. What Protestants affirm is that everything necessary for faith and life is clearly and abundantly set out in Scripture, so that the sum of the unwritten apostolic preaching is contained in it; Bellarmine's charge of inconsistency against Brenz and Chemnitz therefore fails. He then corrects Bellarmine's formulation of the state of the question: the necessary doctrine need not be in Scripture 'expressly' in so many words, but is either stated there or follows necessarily from it (Gregory Nazianzen's fourfold distinction), so that traditions are not required.",
+    "claims": [
+      "Not every word and deed of Christ and the apostles is written, and the apostles set unwritten rites that are indifferent and changeable.",
+      "Everything necessary for faith and morals is plainly contained in Scripture.",
+      "The unwritten apostolic preaching agrees in substance with what is written.",
+      "Doctrine is 'in Scripture' if it is stated there or follows necessarily from what is stated.",
+      "The controversy is whether all necessary doctrine can be learned from Scripture without unwritten traditions."
+    ],
+    "concepts": [
+      "state of the question",
+      "sufficiency of Scripture",
+      "necessary consequence",
+      "adiaphora",
+      "unwritten apostolic preaching"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e35444-d1e109",
+        "wWpoi1-e35444-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-e35444-d1e109": {
+    "summary": "Garbled heading ('Caput sextum. Status Quaestionis proponitur') run together with the first section of the chapter, which sets out what Protestants concede and what they affirm. They concede that not everything the apostles taught or did is written (seven of the twelve wrote nothing; John 21:25 says not all Christ's deeds are written), and that the apostles set unwritten rites in particular churches for order and decency, which were free and changeable (1 Corinthians 11, 14 give only the general rule of edification and decorum). They affirm that all things necessary for faith or life are clearly and abundantly explained in Scripture, so that the sum of religion is written and is identical with the teaching of the apostles who wrote nothing: all preached the same Christ and the same way of salvation, and though not every word is written, the substance is. Bellarmine therefore wrongly accuses Brenz and Chemnitz of inconsistency for both admitting unwritten teaching and calling it impudent to equate unwritten with written; they rightly reject any doctrine not written being made equal to Scripture. Bellarmine's charges of 'lies' against Chemnitz and Calvin are deferred.",
+    "claims": [
+      "Christ and the apostles said and did many things that are not written.",
+      "The apostles prescribed some unwritten rites for order and decency, which are free and changeable.",
+      "All things necessary for faith and life are clearly and fully set out in Scripture.",
+      "The apostles who wrote nothing taught the same gospel as those who wrote, so their preaching is contained in substance in Scripture.",
+      "It is consistent to admit unwritten apostolic sayings and to deny that any unwritten doctrine equals Scripture in authority."
+    ],
+    "concepts": [
+      "state of the question",
+      "sufficiency of Scripture",
+      "adiaphora",
+      "unwritten apostolic preaching",
+      "church order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35444-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-e35444-d1e211": {
+    "summary": "Whitaker examines Bellarmine's own statement of the question: Catholics hold that not all necessary doctrine of faith and morals is contained 'expressly' in Scripture, so that the unwritten word (divine and apostolic traditions) is required besides; the 'heretics' say everything is contained in the written word. Whitaker says 'expressly' is ambiguous: if it means stated in so many words, Bellarmine misstates the Protestant position; if it means what follows necessarily from Scripture, Protestants accept it, since what follows necessarily from a truth is true. He cites Gregory Nazianzen's fourfold distinction (things that are not but are said, like God's sitting; things that are but are not said in so many words, like the deity of the Holy Spirit; things neither; things both) and the example that 'twice five' says 'ten'. Infant baptism and original sin are not stated verbatim but follow necessarily. The question is thus whether all matters of faith and morals can be learned from Scripture so that traditions are not required.",
+    "claims": [
+      "Bellarmine's word 'expressly' is ambiguous and misrepresents the Protestant position if taken as 'verbatim'.",
+      "What follows necessarily from Scripture is contained in Scripture.",
+      "The deity of the Holy Spirit, infant baptism and original sin are not stated verbatim but follow necessarily from Scripture.",
+      "Protestants hold that everything pertaining to faith and morals can be learned from Scripture, so traditions are not required."
+    ],
+    "concepts": [
+      "state of the question",
+      "necessary consequence",
+      "express and implicit teaching",
+      "deity of the Holy Spirit",
+      "infant baptism",
+      "original sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35444-d1e109"
+      ]
+    }
+  }
+}

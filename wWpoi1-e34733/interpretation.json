@@ -1,0 +1,159 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:46:35Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e34733": {
+    "summary": "Chapter 4 examines and rejects Bellarmine's five rules for telling true apostolic traditions from false ones (De verbo Dei IV.9). Rule 1 (what the universal Church holds as dogma but is not in Scripture is apostolic) presupposes an undefined 'universal Church', cannot be verified for any Catholic tradition, and is contradicted by Catholic novelties such as the immaculate conception and Stapleton's claim that the Church can add to the canon. Rules 2 and 3 (universal practices only God could institute, or kept in all ages) are illustrated by examples that are in fact scriptural (infant baptism, non-rebaptism) or that were observed in varying ways (Lent, minor orders). Rule 4 (what Church doctors teach as apostolic) is illustrated by Nicaea II on images, which Whitaker says decreed against Scripture, councils and Gregory the Great. Rule 5 (what churches with unbroken episcopal succession hold as apostolic) reduces to the authority of Rome, whose succession is itself broken, while true succession is of doctrine.",
+    "claims": [
+      "None of Bellarmine's five rules yields a reliable test for unwritten apostolic traditions.",
+      "Universal reception cannot be shown for any Catholic tradition, and the Church may subsist in a few.",
+      "Bellarmine's examples of unwritten traditions are often actually written or were not uniformly observed.",
+      "Rule 5 amounts to making the Roman Church the judge of traditions, and Roman succession is neither unbroken nor decisive, since true succession is of doctrine."
+    ],
+    "concepts": [
+      "rules for discerning tradition",
+      "universal consent",
+      "indefectibility of the Church",
+      "apostolic succession",
+      "Lent",
+      "veneration of images",
+      "immaculate conception"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e34733-d1e109",
+        "wWpoi1-e34733-d1e118",
+        "wWpoi1-e34733-d1e294",
+        "wWpoi1-e34733-d1e411",
+        "wWpoi1-e34733-d1e527"
+      ]
+    }
+  },
+  "wWpoi1-e34733-d1e109": {
+    "summary": "Garbled chapter heading encoded as a paragraph ('… adulterinis distinguant', i.e. by what rules the Catholics distinguish true traditions from adulterated ones); it announces the chapter on Bellarmine's rules.",
+    "claims": [],
+    "concepts": [
+      "rules for discerning tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e34733-d1e118": {
+    "summary": "Bellarmine's first rule: whatever the universal Church holds as a dogma of faith and is not found in Scripture is certainly apostolic, because the Church, as pillar of truth against which the gates of hell shall not prevail, cannot err. Deferring the question of the Church's inerrancy, Whitaker answers (1) that it is unclear what 'universal Church' means: widely held customs need not belong to the whole Church, as the Pharisees' long-standing traditions (Matthew 15, Mark 7) show, and the Church sometimes consists of very few; (2) that no Catholic tradition can be shown to have been kept in all churches, not even the canon of Scripture, which many churches doubted. He then turns Bellarmine's own claim (from Cano) that the Church is not ruled by new revelations against Catholic practice: the immaculate conception, once a free opinion, is now required (Paris and Spanish universities exact an oath, per Canisius), and Stapleton argues the present Church can add a book to the canon. Finally the Pauline authorship of Hebrews, held by Catholics as apostolic tradition, was doubted by many churches including Rome (Jerome on Gaius). So either Rome erred or the rule fails.",
+    "claims": [
+      "It is unclear what Bellarmine means by the 'universal Church'; widespread custom does not prove universal reception.",
+      "The true Church may at times consist of very few people.",
+      "No Catholic tradition, not even the canon, can be shown to have been received by all churches.",
+      "Catholic novelties such as the dogma of the immaculate conception contradict the claim that the Church holds only what it received from the apostles.",
+      "Stapleton's claim that the Church can add books to the canon contradicts Bellarmine's denial of new revelations.",
+      "The Roman church once doubted the Pauline authorship of Hebrews, so the first rule is not reliable."
+    ],
+    "concepts": [
+      "universal Church",
+      "indefectibility of the Church",
+      "immaculate conception",
+      "canon of Scripture",
+      "new revelation",
+      "Pharisaic traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e294"
+      ]
+    }
+  },
+  "wWpoi1-e34733-d1e294": {
+    "summary": "Bellarmine's second rule: what the universal Church observes that only God could institute, though nowhere written, must come from Christ and the apostles, since the Church cannot err in practice any more than in belief; he invokes Augustine (Ep. 54/118) that it is insane to dispute what the whole Church does. Whitaker replies that Augustine speaks of truly universal practices, which no Catholic unwritten tradition is, and that Bellarmine's examples, infant baptism and the non-rebaptism of those baptised by heretics, are written traditions because they can be proved from Scripture though not in so many words. Augustine calls infant baptism an apostolic tradition but proves it from circumcision; the covenant 'I will be thy God and the God of thy seed' (Genesis 17) grounds it. Reformed churches refuted the Anabaptists from Scripture, which would be impossible on tradition alone, while Catholics claimed only tradition could refute them. On rebaptism, Augustine refuted Cyprian from the Gospel and Ephesians 4 ('one baptism'), and praised Cyprian's appeal to the 'fountain of apostolic tradition', meaning Scripture. Both examples are therefore irrelevant to unwritten traditions.",
+    "claims": [
+      "Augustine's maxim about practices of the whole Church applies only to truly universal practices, which Catholic unwritten traditions are not.",
+      "Infant baptism can be proved from Scripture, notably from circumcision and the covenant of Genesis 17.",
+      "If infant baptism rested only on unwritten tradition, Anabaptists could not be refuted.",
+      "Augustine refuted rebaptism of those baptised by heretics from Scripture, not from unwritten tradition.",
+      "Traditions that can be gathered from Scripture are written, not unwritten, traditions."
+    ],
+    "concepts": [
+      "infant baptism",
+      "rebaptism",
+      "Anabaptists",
+      "universal practice",
+      "written traditions",
+      "covenant"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e118",
+        "wWpoi1-e34321-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e34733-d1e411": {
+    "summary": "Bellarmine's third rule: what the universal Church has observed in all ages is apostolic even if the Church could have instituted it, with Augustine's De baptismo IV.24 as support. Whitaker accepts Augustine's rule only with two cautions: the practice must have been observed in the same way always, and as necessary rather than indifferent (the Church may prescribe free ceremonies); no Catholic tradition meets both. Bellarmine's example, Lent, which he traces back from Bernard through Gregory, Augustine, Jerome, Chrysostom and others to Ignatius and Clement, fails: the same witnesses show Lent was kept differently in days, manner of fasting and food; Platina credits Telesphorus (about a century after Christ) with instituting it, and a fast instituted by Christ would not have needed restoring so soon; the Ignatian letter to the Philippians is spurious, the Clementine book apocryphal and condemned, the Apostolic Canons supposititious. The second example, the ecclesiastical orders, also fails: the Apostolic Canons and Ambrosiaster list only five orders, omitting exorcist, porter and acolyte.",
+    "claims": [
+      "A practice proves apostolic origin only if it was always observed uniformly and as necessary.",
+      "The Church may institute indifferent ceremonies, but these are not apostolic traditions.",
+      "Lent was observed in different ways in antiquity, and its earliest known author is Telesphorus, not the apostles.",
+      "The pseudo-Ignatian letter, the Clementine Constitutions and the Apostolic Canons are spurious witnesses.",
+      "Early sources do not attest all the minor orders, so they are not a universal apostolic tradition."
+    ],
+    "concepts": [
+      "Lent",
+      "adiaphora",
+      "uniformity of observance",
+      "ecclesiastical orders",
+      "spurious writings",
+      "apostolic origin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e294",
+        "wWpoi1-e34475-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e34733-d1e527": {
+    "summary": "Bellarmine's fourth and fifth rules. Rule 4: what doctors of the Church, in council or individually, affirm to be apostolic is apostolic; his example is Nicaea II's teaching that images are to be venerated. Whitaker says that council decreed against Scripture, against an earlier council of Constantinople, and against Gregory the Great, who allowed images but forbade their worship; worship of images is thus antichristian, not apostolic. For individual Fathers Bellarmine admits that unanimous testimony is rare and proposes that one Father of great name suffices if others do not dissent; Whitaker asks how dissent can be excluded when many works are lost and many Fathers wrote nothing, notes that Fathers taught things even Catholics deny are apostolic, and objects that Catholics count as great whoever favours them (Pseudo-Dionysius, the papal decretals). Rule 5: what is held as apostolic in churches with unbroken succession of bishops from the apostles; this, Whitaker says, simply means what the Roman church says, as Bellarmine's restriction of intact succession to Rome and Lindanus' appeal to the Church's judgement show. He replies that Roman succession was broken by long vacancies and schisms, that succession of doctrine and faith, not of places and persons, is what counts, and that Constantinople (per Nicephorus, from Andrew) has a less interrupted succession than Rome. The Catholics rely on this rule most because no tradition fits the others.",
+    "claims": [
+      "The Second Council of Nicaea decreed image veneration against Scripture, an earlier council and Gregory the Great.",
+      "The testimony of one eminent Father cannot establish an apostolic tradition, since the silence of others cannot be verified.",
+      "Catholics count as authoritative whatever Fathers or texts favour them, including spurious ones like Pseudo-Dionysius and the decretals.",
+      "Bellarmine's fifth rule reduces to the authority of the Roman church.",
+      "The Roman succession has been broken by vacancies and schisms.",
+      "The succession that matters is succession of doctrine and faith, not of sees and persons.",
+      "Constantinople can claim an episcopal succession as good as or better than Rome's."
+    ],
+    "concepts": [
+      "Second Council of Nicaea",
+      "veneration of images",
+      "patristic consensus",
+      "apostolic succession",
+      "succession of doctrine",
+      "Roman primacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e118"
+      ]
+    }
+  }
+}

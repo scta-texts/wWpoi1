@@ -1,0 +1,70 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e27527": {
+    "summary": "Opening chapter of the fifth question of Controversy 1, on the interpretation of Scripture. Under an (OCR-garbled) title paragraph, Whitaker grounds the question in Christ's command to search the Scriptures: Scripture consists in its sense rather than its bare words, so the command concerns the true sense. He then states the controversy with the 'Papists' as where the true interpretation is to be sought, sets out Trent's decree that interpretation belongs to the Church and the unanimous consent of the Fathers, announces that Bellarmine and Stapleton will be his guides to the Roman position, and divides the question into two parts (the supreme authority to interpret, and the means of interpreting), preceded by some preliminary notes.",
+    "claims": [
+      "Scripture consists in its true sense, not its bare words.",
+      "The question with the Roman party is from where the true interpretation of Scripture is to be sought.",
+      "The question has two parts: who holds the supreme authority to interpret, and by what means Scripture is to be interpreted."
+    ],
+    "concepts": [
+      "interpretation of Scripture",
+      "sense of Scripture",
+      "authority to interpret",
+      "means of interpretation",
+      "Council of Trent"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e27527-d1e109",
+        "wWpoi1-e27527-d1e127"
+      ]
+    }
+  },
+  "wWpoi1-e27527-d1e109": {
+    "summary": "Title paragraph for Controversy 1, Question 5 ('De interpretatione Scripturarum'), with the chapter rubric; the rubric, which should read something like 'Caput primum. De statu quaestionis', is badly garbled by OCR ('CAPVT PAIMUM DestauQuesfigis'). The paragraph has no argumentative content.",
+    "claims": [],
+    "concepts": [
+      "interpretation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e27527-d1e127": {
+    "summary": "Programmatic opening of the question. From John 5:39 ('search the Scriptures') Whitaker argues, with Basil (Against Eunomius) and Jerome (on Galatians 1), that Scripture lies not in the surface of the words but in their sense, which is its soul; hence Christ's command concerns searching out the true sense. This yields the question disputed with the Papists: whence the true interpretation is to be sought. He reports Trent's fourth session (no one may interpret against the sense held by holy mother Church, whose it is to judge, or against the unanimous consent of the Fathers), but notes that this leaves open which Church and which Fathers are meant, so he will consult Bellarmine and Stapleton for the real state of the question. He divides the treatment into the authority and supreme judgement of interpreting, and the means of interpreting, to be preceded by preliminary notes (prolegomena).",
+    "claims": [
+      "Scripture consists not in its bare words but in their true sense.",
+      "Christ's command to search the Scriptures concerns their sense.",
+      "Trent places interpretation in the Church and the consent of the Fathers, but leaves undetermined which Church and which Fathers.",
+      "The question divides into the authority to interpret and the means of interpreting."
+    ],
+    "concepts": [
+      "sense of Scripture",
+      "letter and spirit",
+      "authority to interpret",
+      "consent of the Fathers",
+      "Council of Trent",
+      "state of the question"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e27527-d1e109"
+      ]
+    }
+  }
+}

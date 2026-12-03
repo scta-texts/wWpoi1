@@ -1,0 +1,192 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:48:04Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de2179": {
+    "summary": "Chapter stating and refuting the opponents' single argument for the disputed books: the authority of councils and Fathers (Carthage III with its alleged confirmation by Leo IV and the Trullan Council, Florence, Trent, Gelasius, Innocent I, Augustine, Isidore). Whitaker casts it as a syllogism and attacks both premises. Against the major ('whatever these councils and Fathers decree must be received'), he argues that only Scripture cannot err; Florence and Trent are partisan, recent and, in Trent's Session 4, numerically insignificant 'conventicles'; Carthage was provincial and its other canons are rejected by the Papists themselves; and the Trullan confirmation is worthless because Papists themselves question the Trullan canons and because Trullo endorsed the spurious Apostolic Canons, which contradict the Roman canon. Against the minor, he grants that these authorities call the books 'canonical' but denies they meant equal authority: Augustine ranks books by their reception and admits the books outside the Hebrew canon are less firm, and Cajetan explicitly reduces councils and doctors to 'Jerome's file', distinguishing books canonical for confirming faith from books 'canonical' only for edification. Whitaker adopts the protocanonical/deuterocanonical terminology of Sixtus of Siena and Stapleton in this sense and concludes the opponents have no other argument.",
+    "claims": [
+      "The opponents' only argument for the disputed books is from the authority of councils and Fathers.",
+      "No council or Father is infallible; only Scripture never errs.",
+      "Florence and Trent are not legitimate general councils, and Carthage was only provincial.",
+      "The Trullan Council's confirmation is of no force, since its canons, including its endorsement of the spurious Apostolic Canons, are rejected even by Papists.",
+      "Augustine and the African councils called the disputed books 'canonical' in a broad sense, not as of equal authority with the Hebrew canon.",
+      "Following Cajetan, the disputed books may be called canonical only as rules of morals for edification, not for confirming faith."
+    ],
+    "concepts": [
+      "authority of councils",
+      "patristic authority",
+      "Council of Carthage",
+      "Trullan Council",
+      "Council of Trent",
+      "Apostolic Canons",
+      "equivocal sense of 'canonical'",
+      "protocanonical",
+      "deuterocanonical",
+      "Jerome's file"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de2179-d1e109",
+        "wWpoi1-de2179-d1e118",
+        "wWpoi1-de2179-d1e397",
+        "wWpoi1-de2179-d1e500",
+        "wWpoi1-de2179-d1e519",
+        "wWpoi1-de2179-d1e578"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph, garbled by OCR ('CAPVT QUARTVM CAPUTTTTIIIIIII & diluitur'); the surviving words indicate that the chapter sets out and refutes (diluitur) the adversaries' argument.",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-Hd1e106",
+        "wWpoi1-de2179-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e118": {
+    "summary": "Opens the dispute proper. Whitaker will treat the six whole books together, then singly, then the fragments. The adversaries have one argument, from the authority of councils and Fathers: Carthage III (can. 47), which they defend against the objection of being merely provincial by its confirmation by Leo IV and the Trullan Council; Florence, Trent, Gelasius with seventy bishops; Innocent I, Augustine, Isidore. Cast as a syllogism, it needs the major 'whatever these councils and Fathers decree must be received'. Whitaker denies the major: only Scripture has the prerogative never to err. Florence and Trent were tyrannical conventicles of Antichrist; Trent's Session 4 decree was passed by about fifty mostly Italian and Spanish prelates, too few for a general council (against Alan Cope). Carthage was provincial, and Papists reject its canon forbidding the title 'supreme priest' for the first see; if Trullo's confirmation validates the canon list it validates that canon too. Moreover Papists (Pighius, Cano) doubt the Trullan canons, which contain things they reject (equality of Constantinople with Rome, married clergy, Roman fasting, abstaining from blood) and approve the 85 Apostolic Canons, which Gelasius and Gratian deem apocryphal. Those canons are spurious since their last canon lists John's Gospel, written after Peter's death and, on the usual chronology, Clement's.",
+    "claims": [
+      "The opponents' sole argument for the disputed books rests on the authority of certain councils and Fathers.",
+      "It is not true that whatever these councils and Fathers decree is always true; only Scripture never errs.",
+      "Florence and Trent were not legitimate councils, and Trent's canon decree was passed by too few bishops to be general.",
+      "The Papists cannot bind Protestants by Carthage, whose other canons they themselves reject.",
+      "The Trullan canons are doubted by Papist theologians and endorse the spurious Apostolic Canons.",
+      "The Apostolic Canons cannot be apostolic, since they list John's Gospel, written after the deaths of Peter and Clement."
+    ],
+    "concepts": [
+      "authority of councils",
+      "fallibility of councils",
+      "infallibility of Scripture",
+      "Council of Trent",
+      "Council of Florence",
+      "Council of Carthage",
+      "Trullan Council",
+      "Apostolic Canons",
+      "syllogistic refutation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1436-d1e209",
+        "wWpoi1-de2179-d1e397"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e397": {
+    "summary": "Continues the attack on the Trullan confirmation. The Apostolic Canons approve Clement's Constitutions and two letters, which Trullo itself rejects; they also undermine the Roman canon by listing three books of Maccabees, omitting Tobit, Judith and Wisdom, and recommending Sirach only for the instruction of youths. Thus a dilemma: if the Apostolic Canons are genuine, they refute the Papist canon; if not, Trullo erred in approving them as apostolic, which contradicts the Papist claim that general councils cannot err in matters of faith. Trullo approved Carthage's canons in the same way as the Apostolic Canons, so its approval is worthless, and Cano inconsistently uses Trullo to support Carthage while elsewhere undermining Trullo's canons. Further, Gelasius' council lists only one book of Maccabees (and one of Esdras), and Isidore admits the Hebrew canon has only 22 books. Finally, the Papists must first settle among themselves whether any council has the authority to define the canon at all, which Cano admits is disputed.",
+    "claims": [
+      "The Apostolic Canons, approved by Trullo, contradict the Tridentine canon.",
+      "Either the Apostolic Canons are genuine and refute the Papist canon, or Trullo erred, contrary to the claim that general councils cannot err in faith.",
+      "Trullo's approval of Carthage carries no more weight than its approval of the Apostolic Canons.",
+      "Gelasius and Isidore do not support the full Tridentine canon.",
+      "Whether any council has authority to define the canon is disputed even among Papists."
+    ],
+    "concepts": [
+      "Trullan Council",
+      "Apostolic Canons",
+      "dilemma",
+      "conciliar infallibility",
+      "Gelasian decree",
+      "Hebrew canon of 22 books",
+      "authority to define the canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e500": {
+    "summary": "Turns to the minor premise. Whitaker grants that Carthage, Gelasius, Innocent, Augustine and Isidore call these books canonical, but asks in what sense, and denies they meant to give them authority equal to the genuinely canonical books. He announces proofs from antiquity, from Augustine, and from the Papists themselves.",
+    "claims": [
+      "The Fathers and councils cited do call the disputed books canonical.",
+      "They did not intend to make those books equal in authority to the genuinely canonical books."
+    ],
+    "concepts": [
+      "equivocal sense of 'canonical'",
+      "degrees of authority",
+      "minor premise"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e118",
+        "wWpoi1-de2179-d1e519"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e519": {
+    "summary": "Gives the first two proofs. First, if the whole Church had publicly decreed or a general council defined these books as canonical, later writers, including some Rome claims as its own, would not have dissented; but they did, so there was no such public judgment. Second, Augustine (De doctrina christiana 2.8) himself shows he did not make them equal: he distinguishes books received by all churches from those received by some, and prescribes two rules, preferring books received by all to those received by some, and those received by more and weightier churches (especially apostolic sees) to those received by fewer and lesser ones. Whitaker quotes the passage at length.",
+    "claims": [
+      "Later dissent shows that no public judgment of the whole Church ever made the disputed books canonical.",
+      "Augustine ranks canonical books by the extent and dignity of the churches receiving them.",
+      "Augustine therefore did not hold all books he called canonical to be of equal authority."
+    ],
+    "concepts": [
+      "reception by the churches",
+      "degrees of canonicity",
+      "apostolic sees",
+      "Augustine's rules for the canon",
+      "public judgment of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e500",
+        "wWpoi1-de2179-d1e578"
+      ]
+    }
+  },
+  "wWpoi1-de2179-d1e578": {
+    "summary": "Draws the solution and adds the third proof. Jerome and Augustine do not really disagree: they use 'canonical' differently, Jerome only for books the Church always held canonical (calling the rest apocryphal), Augustine more broadly for books read in church for edification though not of equally certain authority; his ranking rule would be pointless if all were equal. Augustine admits that what is not in the Jewish canon is less firm (City of God 17.20), and the councils' attribution of five books to Solomon and Augustine's own errors about Wisdom and Ecclesiasticus (later retracted) show the reception was Western and loose. Third, Papists themselves read Augustine this way: Cardinal Cajetan, at the end of his commentary on the historical books, says that councils and doctors are to be reduced to 'Jerome's file', so that Judith, Tobit, Maccabees, Wisdom and Ecclesiasticus are not canonical for confirming matters of faith but only for edification, and that this distinction resolves Augustine and Carthage. Whitaker therefore distinguishes two kinds of 'canonical' books, rules of faith and morals versus rules of morals only, and adopts the protocanonical/deuterocanonical terms (Sixtus of Siena, Stapleton) in that sense: the deuterocanonical are really apocryphal. Papists who abuse Cajetan (Cano blames Erasmus' novelties) cannot shake his authority. The opponents' argument is weak, and they have no other.",
+    "claims": [
+      "Jerome and Augustine differ in their use of the word 'canonical', not in substance.",
+      "Augustine called books canonical that were read in church for edification without holding them equal in authority.",
+      "What is not in the Jewish canon has less firm authority, as Augustine admits.",
+      "Cajetan holds that the statements of councils and doctors are to be reduced to Jerome's judgment, so the disputed books are canonical only for edification, not for confirming faith.",
+      "There are two kinds of books called canonical: rules of faith and morals (truly canonical), and rules of morals only (properly apocryphal).",
+      "Deuterocanonical books, though sometimes called canonical, are in reality apocryphal."
+    ],
+    "concepts": [
+      "equivocal sense of 'canonical'",
+      "Jerome's file",
+      "Cajetan",
+      "rule of faith",
+      "edification",
+      "protocanonical",
+      "deuterocanonical",
+      "Hebrew canon",
+      "Western reception",
+      "argument from the adversary's own authorities"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e519",
+        "wWpoi1-de2179-d1e500",
+        "wWpoi1-de1436-d1e114"
+      ]
+    }
+  }
+}

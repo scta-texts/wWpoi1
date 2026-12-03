@@ -1,0 +1,184 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de8488": {
+    "summary": "Chapter 6, on the origin of the Latin Vulgate. Whitaker traces the many early Latin versions, the 'Itala' preferred by Augustine and the new version of Jerome, both used at Rome under Gregory; reports Catholic scholars (Pagninus, Paul of Middelburg, Driedo, Sixtus of Siena) who deny the Vulgate is purely Jerome's, and Bellarmine's threefold position. He then proves that the Vulgate is not the version Jerome made or corrected: Jerome followed the Hebrew exactly, the Vulgate departs from it, and Jerome himself rendered or recommended renderings (Genesis, Isaiah, Galatians, Ephesians) that the Vulgate does not have. Bellarmine's replies (copyists, polysemy, Jerome's change of mind, the church's judgement) fail. Conclusion: the Vulgate is a mixture of Jerome's and an older version.",
+    "claims": [
+      "There were many Latin versions in the early church, none held authentic.",
+      "The Vulgate is not purely Jerome's version, as even Catholic scholars admit.",
+      "Jerome's own renderings and criticisms differ from the Vulgate in many places.",
+      "No church can judge a false or improper rendering truer than a correct one.",
+      "The Vulgate is a mixture of Jerome's and an older version."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus",
+      "Itala",
+      "veritas Hebraica",
+      "versio Latina"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de8488-d1e109",
+        "wWpoi1-de8488-d1e276",
+        "wWpoi1-de8488-d1e385",
+        "wWpoi1-de8488-d1e414",
+        "wWpoi1-de8488-d1e439",
+        "wWpoi1-de8488-d1e481",
+        "wWpoi1-de8488-d1e544"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e109": {
+    "summary": "Opens with a garbled chapter title ('CAPUTTIII Deiaigusῳ.Qua'), run into the first paragraph, and turns to the third topic, the Latin 'vulgate' edition. Augustine attests countless Latin versions, which help the theologian, none being authentic; Jerome complains of as many texts as codices. Among them the Itala, preferred by Augustine, was older than Jerome's; Gregory says Rome used an old and a new version (Itala and Jerome's), and Augustine's letter shows Jerome's being read and causing offence (the gourd/ivy of Jonah 4). Eventually only the 'Hieronymian' survived, if it really is Jerome's: many learned Catholics doubt this (Pagninus, Paul of Middelburg, besides Erasmus and Münster); Driedo and Sixtus of Siena hold it partly Jerome's, partly older. Bellarmine (De verbo Dei 2.9) states three points: Wisdom, Ecclesiasticus, Maccabees and the Psalms are not Jerome's (the Psalms are from the Greek); the NT is Jerome's correction of the old version, not a new translation; the rest of the OT is Jerome's.",
+    "claims": [
+      "Augustine held no one Latin version authentic but used the variety of versions for understanding.",
+      "The Itala preceded Jerome's version, and Rome used both.",
+      "Learned Catholics deny or doubt that the Vulgate is purely Jerome's.",
+      "Bellarmine concedes that parts of the Vulgate (Psalms, NT, deuterocanonical books) are not Jerome's translation."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Itala",
+      "Hieronymus",
+      "versiones Latinae",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e276"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e276": {
+    "summary": "Argues that Bellarmine's own reasons show the Vulgate is not purely Jerome's, and proves it is not the version Jerome made or corrected. Jerome repeatedly professes to have translated exactly from the Hebrew (prefaces to the Psalter, Pentateuch, Kings), confirmed by Augustine and Isidore; yet the Vulgate departs widely from the Hebrew in every book. The Hebrew cannot be called corrupt: Bellarmine himself defends its integrity against Christopolitanus and Cano, and copyists cannot be blamed since all copies agree. So either the Hebrew is utterly corrupt, which the prudent dare not say, or the Vulgate is not Jerome's. Moreover Jerome, in his Hebrew Questions, commentaries and De optimo genere interpretandi, judged many places should be rendered otherwise than the Vulgate has them.",
+    "claims": [
+      "Jerome translated the OT exactly from the Hebrew.",
+      "The Vulgate differs much from the Hebrew.",
+      "The Hebrew is not corrupt, as Bellarmine himself concedes.",
+      "Therefore the Vulgate is not Jerome's version.",
+      "Jerome condemned renderings found in the Vulgate."
+    ],
+    "concepts": [
+      "veritas Hebraica",
+      "Hieronymus",
+      "Vulgata",
+      "integritas textus Hebraici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e109",
+        "wWpoi1-de8488-d1e385"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e385": {
+    "summary": "First examples from Genesis of renderings Jerome rejected that stand in the Vulgate: 'ferebatur' at Gen 1:2, where the Hebrew means 'brooded' (the text has 'Gen. 12', an error for Gen. 1); 'respexit' at Gen 4:4, which Jerome would render with Theodotion 'inflammavit'; and 'Transeamus in campum' in Gen 4:8, which Jerome calls superfluous yet the Vulgate keeps as 'Egrediamur foras'.",
+    "claims": [
+      "The Vulgate keeps renderings of Genesis that Jerome rejected."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus",
+      "exempla translationis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e276"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e414": {
+    "summary": "Further OT examples: Gen 30:32 ('unicolorem' for 'non unicolorem'), and several in Isaiah 1 where Jerome's own translation, read in his commentaries, differs from the Vulgate ('calcare atrium meum non apponetis', 'in satietatem', 'terebinthus'). Whitaker says there are countless others.",
+    "claims": [
+      "Jerome's translation of Isaiah, preserved with his commentary, differs from the Vulgate."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus",
+      "exempla translationis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e385"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e439": {
+    "summary": "NT examples: Gal 1:16 ('non acquievi' where Jerome says 'non contuli'); Gal 3:1, where Jerome omitted 'non credere veritati', which the Vulgate has (Erasmus takes this as proof the Vulgate is not wholly Jerome's); Eph 1:14 'pignus' where Jerome insists on 'arrhabo'; Eph 4:19 'desperantes' where Jerome reads 'indolentes'.",
+    "claims": [
+      "The Vulgate NT contains renderings Jerome rejected."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus",
+      "Novum Testamentum",
+      "exempla translationis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e414"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e481": {
+    "summary": "Rebuts Bellarmine's attempts to explain the discrepancies. (1) Not copyists' errors, since all copies old and new agree. (2) Polysemy of words: a good translator chooses the fittest sense, and when Jerome explicitly says a place should be translated otherwise, the version cannot be his. (3) Jerome's change of mind is credible in a few places, not in so many, and he had no reason to change (the Greek of Gal 1, Eph 1, Eph 4 supports his renderings); in fact Jerome disapproved this version. (4) The claim that the church judged the old version truer: when, how, which church, and by what right could a church judge a false rendering truer than a correct one?",
+    "claims": [
+      "The discrepancies are not copyists' errors.",
+      "Jerome cannot have changed his mind in so many places.",
+      "Jerome positively disapproved the Vulgate's renderings.",
+      "No church has authority to declare a false translation truer than a correct one."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus",
+      "iudicium Ecclesiae",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e276",
+        "wWpoi1-de8488-d1e439"
+      ]
+    }
+  },
+  "wWpoi1-de8488-d1e544": {
+    "summary": "Concludes the chapter: the Vulgate is not the pure version Jerome produced; since it contains much of Jerome's work, the view that it is mixed from Jerome's and an older version is to be approved.",
+    "claims": [
+      "The Vulgate is a mixture of Jerome's version and an older one."
+    ],
+    "concepts": [
+      "Vulgata",
+      "Hieronymus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8488-d1e109",
+        "wWpoi1-de8488-d1e481"
+      ]
+    }
+  }
+}

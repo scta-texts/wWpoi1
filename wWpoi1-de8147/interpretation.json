@@ -1,0 +1,145 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de8147": {
+    "summary": "Chapter 4, on the other Greek versions and Origen's Hexapla. Whitaker describes the later Greek translations by Aquila, Symmachus and Theodotion, all hostile to Christian faith and translating in bad faith; notes that they are lost except that the Papists keep parts of Theodotion's Daniel (chs. 13–14) as canonical; mentions Lucian's version and the two anonymous versions found in jars; and describes Origen's Tetrapla and Hexapla, a great work whose loss is irreparable.",
+    "claims": [
+      "Aquila, Symmachus and Theodotion were enemies of the faith who translated in bad faith.",
+      "The Papists take the apocryphal Daniel 13–14 from Theodotion's Greek, not from the Hebrew.",
+      "Origen's Hexapla was a divine labour whose loss cannot be repaired."
+    ],
+    "concepts": [
+      "versiones Graecae",
+      "Aquila",
+      "Symmachus",
+      "Theodotion",
+      "Hexapla"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de8147-d1e109",
+        "wWpoi1-de8147-d1e116",
+        "wWpoi1-de8147-d1e160",
+        "wWpoi1-de8147-d1e182",
+        "wWpoi1-de8147-d1e212",
+        "wWpoi1-de8147-d1e241"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, entirely garbled in the OCR ('CAPUTII ggagggρζοζefagο'); evidently the title of Caput 4, on the other Greek versions.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e116": {
+    "summary": "Introduces the later Greek versions made after the spread of the Gospel and treats Aquila of Sinope: according to Epiphanius a convert to Christianity expelled for astrology, he went over to the Jews, learned Hebrew and translated the OT with a perverse mind (Theodoret), obscuring testimonies to Christ to cover his apostasy.",
+    "claims": [
+      "Aquila translated the OT unfaithfully to obscure testimonies to Christ."
+    ],
+    "concepts": [
+      "Aquila",
+      "versiones Graecae",
+      "apostasia"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-d1e160",
+        "wWpoi1-de8147-d1e182"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e160": {
+    "summary": "Treats Symmachus: a Samaritan (Theodoret) of Marcus Aurelius' time (Epiphanius) who, denied honour among his people, joined the Jews and translated the Scriptures to refute the Samaritans; Epiphanius says he was circumcised twice.",
+    "claims": [
+      "Symmachus translated to refute the Samaritans, out of ambition."
+    ],
+    "concepts": [
+      "Symmachus",
+      "versiones Graecae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e182": {
+    "summary": "Treats Theodotion, a Marcionite who abjured Christianity and became a Jew before translating. All three translators were enemies of the Christian faith translating in bad faith; their versions, cited by Jerome and others, are lost, except that the Papists keep Theodotion's Greek for Daniel 13 and 14 and impose these apocryphal chapters as canonical, drawn not from the Hebrew but from an apostate's translation.",
+    "claims": [
+      "Aquila, Symmachus and Theodotion were enemies of the faith.",
+      "Their versions are lost.",
+      "Daniel 13–14, which the Papists hold canonical, comes from Theodotion's Greek, not from the Hebrew."
+    ],
+    "concepts": [
+      "Theodotion",
+      "Daniel apocryphus",
+      "canon",
+      "versiones Graecae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-d1e116",
+        "wWpoi1-de8147-d1e160"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e212": {
+    "summary": "Mentions further Greek versions: Lucian of Antioch's (found at Nicomedia in his own hand; Jerome speaks of 'Lucianic' copies) and two anonymous editions found in jars at Jericho and at Nicopolis, according to Epiphanius and Theodoret.",
+    "claims": [],
+    "concepts": [
+      "Lucianus",
+      "versiones Graecae",
+      "editiones anonymae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-d1e241"
+      ]
+    }
+  },
+  "wWpoi1-de8147-d1e241": {
+    "summary": "Describes Origen's collation of the versions: the Tetrapla (Aquila, Symmachus, LXX, Theodotion), then the Hexapla adding the Hebrew in Hebrew and Greek letters, and finally the two anonymous versions (Octapla), with critical signs (asterisks, obeli, lemnisci). Whitaker calls it a laborious and divine work whose loss is a great harm to the church.",
+    "claims": [
+      "Origen's Hexapla was a divine work whose loss cannot be compensated."
+    ],
+    "concepts": [
+      "Origenes",
+      "Hexapla",
+      "Tetrapla",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de8147-d1e212"
+      ]
+    }
+  }
+}

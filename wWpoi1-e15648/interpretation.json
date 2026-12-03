@@ -1,0 +1,206 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e15648": {
+    "summary": "Chapter 15 gives Whitaker's own arguments that Scripture must be set before all Christians in their own languages: (1) God commands all to read and hear Scripture (Deut 31, 17, 6; Jer 36; John 5:39; John 20:31; Rom 15:4); (2) Scripture is the people's armour against Satan, as Christ's temptation and Eph 6 show; (3) public reading must profit the hearers, which an unknown tongue cannot (1 Cor 14); (4) God requires the people to be wise and full of knowledge (Deut 4:6; Col 3:16, with Jerome, Chrysostom, Oecumenius, Aquinas), against objections from Luke 8:10, Augustine, Gregory, Tertullian and Nazianzen; (5) Christ and the apostles taught in the vernacular, and the people need the text to test preaching (Bereans), not to remain infants fed premasticated food; (6) the early church translated Scripture into all languages and the Fathers (Jerome, Chrysostom, Augustine, Theodoret, Origen, Eusebius) urged all, laymen and women, to read it.",
+    "claims": [
+      "God commands all, not only the learned, to read and hear Scripture.",
+      "Scripture is the necessary weapon of every Christian against Satan.",
+      "Reading in an unknown tongue profits no one.",
+      "The laity must have abundant knowledge of Scripture.",
+      "The people need Scripture in their own language to test what is preached.",
+      "The ancient church translated Scripture into all languages and urged all to read it."
+    ],
+    "concepts": [
+      "lectio Scripturae",
+      "versiones vernaculae",
+      "laici",
+      "armatura spiritualis",
+      "scientia populi",
+      "praxis veteris Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e15648-d1e109",
+        "wWpoi1-e15648-d1e116",
+        "wWpoi1-e15648-d1e253",
+        "wWpoi1-e15648-d1e336",
+        "wWpoi1-e15648-d1e383",
+        "wWpoi1-e15648-d1e518",
+        "wWpoi1-e15648-d1e618",
+        "wWpoi1-e15648-d1e724"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, garbled ('CAPUTI Qumeuta pesua Poyguaculis Sgipiurgum persiopis'): evidently 'Arguments for vernacular versions of Scripture'.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e116": {
+    "summary": "First argument: what God commands all must do; God commands all to read Scripture. He had his will written in a language known to common people; Deut 31:11–12 commands the law read before men, women, children and strangers, so that they may learn and fear God, a perpetual end requiring a perpetual practice; the king must read it (Deut 17), all Israel must have it in their hearts and on their doorposts (Deut 6); Baruch read Jeremiah's scroll to all; Christ bids all, learned and unlearned, search the Scriptures (John 5:39, with Chrysostom); John 20:31: without faith no life, without Scripture no faith; Rom 15:4: those without Scripture lack patience, comfort and hope. ('Iohan. 30. 31' in the text is for John 20:31.)",
+    "claims": [
+      "God commands all people to read and hear Scripture.",
+      "Because the ends of reading Scripture are perpetual, the command is perpetual.",
+      "Without Scripture there is no faith, and without faith no life.",
+      "Those deprived of Scripture lack patience, consolation and hope."
+    ],
+    "concepts": [
+      "mandatum Dei",
+      "lectio Scripturae",
+      "fides ex Scriptura",
+      "laici"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e253": {
+    "summary": "Second argument: the weapons against Satan must not be taken from the people; Scripture is such a weapon, as Christ defeated Satan only with 'it is written', to give us an example; not ceremonies, exorcisms and gestures, but Scripture repels Satan. Faith, the shield, comes from hearing God's word (Eph 6:16; Rom 10:17), and the sword of the Spirit is God's word. Since Satan wars on all, all must read Scripture, so it must be in the vernacular. Those who take it away leave the people naked to Satan.",
+    "claims": [
+      "Scripture is the only effective weapon against Satan.",
+      "Christ's use of Scripture in his temptation is an example for all.",
+      "Withholding Scripture leaves the people defenceless against Satan."
+    ],
+    "concepts": [
+      "armatura spiritualis",
+      "Satanas",
+      "fides ex auditu",
+      "gladius Spiritus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e336": {
+    "summary": "Third argument: public reading must profit the people, which it cannot in an unknown tongue, as Paul argues throughout 1 Cor 14 (unintelligible speech profits nothing, like indistinct flutes and harps; five words with understanding rather than ten thousand in a tongue), confirmed by Chrysostom; even the reader himself gains nothing from what he does not understand, and many papist priests were illiterate.",
+    "claims": [
+      "Scripture read in an unknown tongue profits no one.",
+      "1 Cor 14 requires intelligible speech in the church."
+    ],
+    "concepts": [
+      "lingua ignota",
+      "aedificatio",
+      "utilitas lectionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e253"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e383": {
+    "summary": "Fourth argument: God requires the people to be wise and knowing (Deut 4:6; Col 3:16 'dwell richly'; Col 1:9; 2:2; 2 Cor 8:7; Num 11:29; Phil 1:9; 2 Pet 1:5), which they cannot be without reading. Jerome says laymen must have Scripture abundantly; Chrysostom urges secular men with wives and children to read diligently; Oecumenius says by searching the Scriptures; Aquinas says the Apostle wants us to have much. Objection from Luke 8:10 (mysteries given to disciples, parables to others): Christ spoke of the unbelieving Scribes and Pharisees, not the people, as Hugh of St Cher and the Ordinary Gloss agree.",
+    "claims": [
+      "God wills his people to have rich knowledge of his word.",
+      "The laity should know Scripture abundantly, as the Fathers teach.",
+      "Luke 8:10 refers to unbelieving scribes, not to the laity."
+    ],
+    "concepts": [
+      "scientia populi",
+      "laici",
+      "inhabitatio verbi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e336"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e518": {
+    "summary": "Answers Hosius' patristic objections. Augustine's 'simplicity of believing, not quickness of understanding, makes the crowd safe' means only that exact knowledge is not required of the people, who must hold the foundation; Christian simplicity joined with prudence (Matt 10:16) is not the brutish ignorance papists want. Likewise Gregory and Tertullian. Nazianzen says not everyone should dispute about God, everywhere, about everything, which Whitaker grants; yet he urges all to meditate on the law day and night and to remember God more often than they breathe.",
+    "claims": [
+      "The people need not have the learned's exact knowledge, but must not be ignorant of Scripture.",
+      "Christian simplicity is not ignorance.",
+      "Nazianzen forbids rash disputation, not reading."
+    ],
+    "concepts": [
+      "simplicitas credendi",
+      "ignorantia",
+      "fundamentum fidei",
+      "disputatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e383"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e618": {
+    "summary": "Fifth argument (Chemnitz's): Christ and the apostles taught in the vernacular; doctrine is not defiled by being preached in the vernacular, so neither by being written and read in it. Bellarmine says preaching explains, writing presents bare words, and the apostles preached in many tongues but wrote in one. Replies: preaching is clearer, but the people must have the books in hand to test whether what is preached is God's word, like the Bereans, otherwise anything could be imposed; they understand more by continued reading. The apostles wrote in the commonest language to be translated. To Bellarmine's simile of nurses chewing food for infants: the people must not remain infants (1 Cor 14:20; Eph 4:14; Heb 5:12), though they still need ministers.",
+    "claims": [
+      "The people must have Scripture to test whether preaching is God's word.",
+      "Continued reading increases understanding.",
+      "The people are not to remain spiritual infants dependent on premasticated teaching."
+    ],
+    "concepts": [
+      "praedicatio",
+      "Beroeenses",
+      "iudicium doctrinae",
+      "laici",
+      "ministerium"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e518"
+      ]
+    }
+  },
+  "wWpoi1-e15648-d1e724": {
+    "summary": "Last argument: the ancient church had vernacular Scriptures read by the people, so it is lawful now. Bellarmine says the versions of Jerome, Chrysostom and others were for private consolation, not public reading; but their purpose was public (Socrates on Ulfilas). Jerome (on Ps 87: Scripture read to all peoples so all may understand), Chrysostom (Syrians, Egyptians, Indians, Persians, Ethiopians translated it), Augustine (De doctr. 2.5: translated into many languages, read and understood for salvation) and Theodoret (into all languages) testify. Chrysostom urges laymen to buy Bibles as medicine of the soul, to prepare sermon texts at home, and denies salvation without spiritual reading; Bellarmine's dismissal (he only wanted to draw them from shows) fails. Origen, Jerome to Eustochium, Paula's sisters, Salvina, Celantia; Theodoret on artisans and women disputing the Trinity; Eusebius: men and women, poor and rich, slaves and masters can learn doctrine. Against Hosius' scorn of tailors and seamstresses becoming apostles, and Castro calling vernacular Scripture the cause of all heresies. Erasmus agrees. This ends the first member of the second part.",
+    "claims": [
+      "The ancient church translated Scripture into vernaculars for public use and reading by all.",
+      "The Fathers urged laymen, women and artisans to read Scripture.",
+      "Chrysostom held that salvation is impossible without continual reading of Scripture.",
+      "The papal derision of lay reading contradicts the ancient church."
+    ],
+    "concepts": [
+      "praxis veteris Ecclesiae",
+      "versiones vernaculae",
+      "laici",
+      "mulieres",
+      "testimonia Patrum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e15648-d1e618"
+      ]
+    }
+  }
+}

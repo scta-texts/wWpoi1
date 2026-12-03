@@ -1,0 +1,418 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:48:04Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de3230": {
+    "summary": "Chapter giving the last, 'human' argument against the disputed books: the testimony of councils, Fathers and later writers, valid ad hominem against opponents who rely on nothing else. Whitaker cites the Laodicean canon list, Melito, Origen, Athanasius, Hilary, Gregory Nazianzen, Cyril of Jerusalem, Epiphanius, Rufinus, Jerome, Gregory the Great and Josephus, most of them fixing the Old Testament at 22 books matching the Hebrew letters and classing Wisdom, Sirach, Tobit, Judith and Maccabees as 'non-canonical', 'ecclesiastical' or 'apocryphal', read for edification and not for confirming doctrine. He rebuts two Papist evasions: that these Fathers spoke only of the Hebrew canon (their own words show they meant the Christian Church's), and that the canon was not yet fixed (absurd, and the opponents cannot name when or by what general council it was fixed, since Carthage was provincial and Trullo's canons are discredited). To show that even after Trullo the Church did not hold these books canonical, he lists Isidore, John Damascene, Nicephorus, Leontius, Rabanus, Radulphus, Hugh and Richard of St Victor, Lyra, Denys the Carthusian, Tostado, Antoninus, Hugh of St Cher, the Gloss on Gratian, Erasmus, Cajetan, Brucioli and Arias Montanus. He concludes that so many Catholic Fathers could not have ignored or dissented from a legitimate Church definition, so the Reformed churches rightly reject these books.",
+    "claims": [
+      "The consensus of ancient Fathers and councils excludes the disputed books from the canon.",
+      "Many Fathers number the Old Testament canon at 22 books, corresponding to the Hebrew letters, which leaves no room for the disputed books.",
+      "The Fathers who reject these books speak of the canon of the Christian Church, not merely of the Jews.",
+      "The canon was known well before Carthage, and no general council ever legitimately defined the disputed books as canonical.",
+      "Writers long after the Trullan Council, including many Rome counts as its own, continued to call these books apocryphal.",
+      "The Reformed churches rightly reject these books from the canon, and the Papists falsely assert them to be canonical."
+    ],
+    "concepts": [
+      "patristic consensus",
+      "Hebrew canon of 22 books",
+      "ecclesiastical books",
+      "apocrypha",
+      "reading for edification",
+      "Council of Laodicea",
+      "Trullan Council",
+      "argument from human testimony",
+      "continuity of tradition"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de3230-d1e109",
+        "wWpoi1-de3230-d1e118",
+        "wWpoi1-de3230-d1e129",
+        "wWpoi1-de3230-d1e246",
+        "wWpoi1-de3230-d1e310",
+        "wWpoi1-de3230-d1e354",
+        "wWpoi1-de3230-d1e365",
+        "wWpoi1-de3230-d1e376",
+        "wWpoi1-de3230-d1e381",
+        "wWpoi1-de3230-d1e388",
+        "wWpoi1-de3230-d1e424",
+        "wWpoi1-de3230-d1e468",
+        "wWpoi1-de3230-d1e497",
+        "wWpoi1-de3230-d1e582",
+        "wWpoi1-de3230-d1e738",
+        "wWpoi1-de3230-d1e767",
+        "wWpoi1-de3230-d1e852"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPTII Yn quo aliss testimoniss illustratur causae nostrae zeritas'): 'in which the truth of our cause is illustrated by other testimonies'.",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e118": {
+    "summary": "Announces the final argument: that these books are not to be placed in the canon is clear from the testimonies of councils, Fathers and writers. Whitaker concedes this is a human argument but says it is valid against opponents who use no other kind in this cause.",
+    "claims": [
+      "The testimony of councils and Fathers is a human argument but valid ad hominem against those who rely on it alone."
+    ],
+    "concepts": [
+      "argument from human testimony",
+      "ad hominem argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de2179-d1e118",
+        "wWpoi1-de2895-d1e424"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e129": {
+    "summary": "Cites the Synod of Laodicea (can. 59), which forbids reading non-canonical books in church and lists as canonical only the books the Reformed churches receive, not Tobit, Judith and the rest. Whitaker admits its errors (joining Baruch to Jeremiah, plural 'Epistles of Jeremiah', omitting the Apocalypse, long doubted). He rebuts the Papist reply that the canon was not yet constituted: it is absurd that the Church had no certain canon, not even of the Old Testament, for 400 years; earlier Fathers knew it; Carthage, being provincial, could not bind the whole Church. Against the claim that Trullo defined it by approving Carthage: Trullo in the same canon approved Laodicea too, so either the two do not conflict (and the disputed books are only loosely called canonical at Carthage) or Trullo acted imprudently; Trullo came 600 years after Christ, too late; and later writers did not think the canon had been so defined. He then announces testimonies of ancient and more recent Fathers.",
+    "claims": [
+      "The Synod of Laodicea counts as canonical only the books the Reformed churches receive.",
+      "It is absurd to hold that the Church had no certain canon for 400 years.",
+      "A provincial council such as Carthage could not determine the canon for the whole Church.",
+      "Trullo approved both Laodicea and Carthage, so Carthage's 'canonical' must be taken loosely or Trullo was imprudent.",
+      "Later writers did not regard the canon as fixed by these councils."
+    ],
+    "concepts": [
+      "Council of Laodicea",
+      "Council of Carthage",
+      "Trullan Council",
+      "fixity of the canon",
+      "provincial council",
+      "ecclesiastical books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e118",
+        "wWpoi1-de2179-d1e397"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e246": {
+    "summary": "Cites Melito of Sardis (via Eusebius), who travelled east to learn the Old Testament books accurately and lists the same books as the Reformed churches, except that he names Wisdom. Whitaker rejects the view that this 'Wisdom' is Proverbs but argues Melito could slip in one point though not in so many, the error arising from Wisdom's popularity, which Augustine's defence of it also reflects (it was read publicly in church). He then cites Origen (via Eusebius), who numbers 22 testamentary books as there are Hebrew letters, a correspondence many later Fathers repeat; if the canon matches the Hebrew letters, no place is left for the disputed books, which would make the books outnumber the letters.",
+    "claims": [
+      "Melito, after careful inquiry, listed the same Old Testament books as the Reformed churches, apart from Wisdom.",
+      "Wisdom was the most esteemed of the apocrypha and was read publicly in church.",
+      "Origen counts 22 Old Testament books, corresponding to the Hebrew alphabet.",
+      "If the canonical books correspond to the Hebrew letters, the disputed books have no place in the canon."
+    ],
+    "concepts": [
+      "Melito of Sardis",
+      "Origen",
+      "Hebrew canon of 22 books",
+      "Book of Wisdom",
+      "patristic canon lists"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e129"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e310": {
+    "summary": "Cites Athanasius' Synopsis: all Scripture is inspired and comprises a finite number of books in a fixed canon (so the canon was then certain), namely 22 Old Testament books equal to the Hebrew letters; besides these there are non-canonical books read only to catechumens, Wisdom, Sirach, the Esther fragments, Judith and Tobit; Maccabees he does not count at all. Whitaker explains that Athanasius' omission of Esther from the list, while elsewhere assigning it to another canonical volume (perhaps Ezra), and other Fathers' omissions, arise either from treating it as part of another book or from its apocryphal additions.",
+    "claims": [
+      "Athanasius held that Scripture consists of a finite number of books in a certain canon.",
+      "Athanasius counts 22 canonical Old Testament books and expressly calls Wisdom, Sirach, Judith, Tobit and the additions to Esther non-canonical.",
+      "The Fathers' occasional omission of Esther is due to treating it as part of another book or to its apocryphal additions."
+    ],
+    "concepts": [
+      "Athanasius",
+      "certainty of the canon",
+      "non-canonical books",
+      "catechumens",
+      "Esther"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e246"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e354": {
+    "summary": "Cites Hilary of Poitiers' prologue to the Psalms: the Law of the Old Testament is counted in 22 books to match the number of letters; Whitaker notes that 'Law' here means the whole Old Testament.",
+    "claims": [
+      "Hilary counts the Old Testament as 22 books corresponding to the Hebrew letters."
+    ],
+    "concepts": [
+      "Hilary of Poitiers",
+      "Hebrew canon of 22 books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e310"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e365": {
+    "summary": "Introduces Gregory Nazianzen's poem on the genuine books of Scripture, which sets the same number of 22 canonical Old Testament books, as many as the Hebrew letters; the Greek verses follow in the next two paragraphs.",
+    "claims": [
+      "Gregory Nazianzen counts 22 canonical Old Testament books."
+    ],
+    "concepts": [
+      "Gregory Nazianzen",
+      "Hebrew canon of 22 books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e376",
+        "wWpoi1-de3230-d1e381"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e376": {
+    "summary": "First Greek verse of Nazianzen's distich, badly garbled by OCR, stating that he has set down twenty-two ancient books; it is one half of a couplet split across this and the following paragraph.",
+    "claims": [],
+    "concepts": [
+      "Gregory Nazianzen",
+      "verse quotation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e365",
+        "wWpoi1-de3230-d1e381"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e381": {
+    "summary": "Second Greek verse of Nazianzen's distich (garbled), matching the books to the Hebrew letters, followed by Whitaker's comment that Nazianzen omits Esther, for the reason already given.",
+    "claims": [
+      "Nazianzen's list matches the 22 books to the Hebrew letters and omits Esther."
+    ],
+    "concepts": [
+      "Gregory Nazianzen",
+      "Esther",
+      "verse quotation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e376",
+        "wWpoi1-de3230-d1e310"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e388": {
+    "summary": "Cites Cyril of Jerusalem's fourth Catechesis: learn from the Church which are the Old Testament books and read the 22 divine books, which shows there are no more. Cyril lists the Reformed canon, except that he includes Baruch as part of Jeremiah (wrongly). Cyril rebukes anyone who would add canonical books: the apostles and ancient bishops, wiser than you, handed down these alone. Whitaker uses this against those who claim apostolic and episcopal approval for the disputed books.",
+    "claims": [
+      "Cyril of Jerusalem restricts the divine Old Testament books to 22.",
+      "Cyril attributes the restricted canon to the apostles and ancient bishops.",
+      "The claim that the apostles approved the disputed books is contradicted by Cyril."
+    ],
+    "concepts": [
+      "Cyril of Jerusalem",
+      "Hebrew canon of 22 books",
+      "apostolic tradition of the canon",
+      "Baruch"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e129",
+        "wWpoi1-de2895-d1e283"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e424": {
+    "summary": "Cites Epiphanius, who counts the Old Testament as 27 books given by God to the Jews, or rather 22 matching the Hebrew letters, since some books are doubled; he adds that two others are disputed and others plainly apocryphal. In De mensuris et ponderibus he reports 22 books sent to Ptolemy (though Josephus says only the Pentateuch), and says of Wisdom and Sirach that they are useful but not counted among the canonical books nor placed in the ark of the covenant, which amounts to denying their canonicity.",
+    "claims": [
+      "Epiphanius' 27 books are the same as the 22, counted with doubled books separated.",
+      "Epiphanius classes Wisdom and Sirach as useful but not canonical."
+    ],
+    "concepts": [
+      "Epiphanius",
+      "Hebrew canon of 22 books",
+      "disputed books",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e388"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e468": {
+    "summary": "Cites Rufinus' exposition of the Creed (once attributed to Cyprian): after listing the books inspired by the Holy Spirit, which match the Reformed canon, he says Wisdom, Sirach, Tobit, Judith and Maccabees were called by the ancestors 'ecclesiastical', not canonical, to be read in churches but not used to confirm faith. Whitaker notes that the Catholic editor Pamelius praises the work but reprehends just this point, wrongly, since it agrees with countless Fathers.",
+    "claims": [
+      "Rufinus distinguishes canonical books, which confirm faith, from ecclesiastical books, which are read but not used to establish doctrine.",
+      "Pamelius wrongly criticizes Rufinus on this point."
+    ],
+    "concepts": [
+      "Rufinus",
+      "ecclesiastical books",
+      "reading for edification",
+      "confirmation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e424",
+        "wWpoi1-de1436-d1e114"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e497": {
+    "summary": "Presents Jerome as the clearest and most vehement opponent of the disputed books: in the Prologus galeatus he counts 22 volumes like the letters and declares that whatever lies outside them is apocryphal, so that Wisdom, Sirach, Judith and Tobit are not in the canon. Gregory the Great says the books of Maccabees are not canonical. Josephus (Against Apion, via Eusebius) is added as confirming the judgment of the Israelite church: 22 books (five of Moses, thirteen of the prophets, four of hymns and precepts), with later writings lacking equal credit because the succession of prophets was interrupted after Artaxerxes. Whitaker concludes that the Fathers have clearly shown these books to be apocryphal and side with the Reformed churches.",
+    "claims": [
+      "Jerome expressly classes everything outside the 22 books as apocryphal.",
+      "Gregory the Great denies that Maccabees is canonical.",
+      "Josephus attests that the Jewish church held only 22 books as worthy of full credit because prophetic succession ceased after Artaxerxes.",
+      "The Fathers explicitly call the disputed books apocryphal and confirm the Reformed position."
+    ],
+    "concepts": [
+      "Jerome",
+      "Prologus galeatus",
+      "Gregory the Great",
+      "Josephus",
+      "cessation of prophecy",
+      "apocrypha",
+      "Hebrew canon of 22 books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e468",
+        "wWpoi1-de2895-d1e218"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e582": {
+    "summary": "Answers two Papist objections to these testimonies. First, that the Fathers spoke of the Hebrew, not the Christian, canon: their own words refute this, since Laodicea regulates church reading, Melito inquired for his own sake, Athanasius' non-canonical books were read to (Christian) catechumens, Cyril appeals to apostles and bishops (though too strict in forbidding reading altogether), Rufinus speaks of Christian ancestors, and Jerome writes to a Christian bishop and says 'the Church does not know apocrypha' and the Church reads Judith, Tobit, Maccabees, Wisdom and Sirach for edification of the people, not to confirm dogma; so the Christian Old Testament canon is identical to the Hebrew, and a double canon is a fiction. Second, that the canon was not yet constituted: then let them say when it was; Florence and Trent are too recent, Carthage was not general, Trullo's canons are rejected even by Papists and Trullo merely confirmed Carthage along with Laodicea. He announces testimonies from after Trullo.",
+    "claims": [
+      "The Fathers who exclude the disputed books speak of the canon of the Christian Church.",
+      "The Christian Old Testament canon is the same as the Hebrew canon; positing a double canon is inept.",
+      "The Church reads the disputed books for edification, not to confirm doctrine.",
+      "The opponents cannot name any time or general council at which the canon including the disputed books was legitimately defined."
+    ],
+    "concepts": [
+      "Christian canon",
+      "Hebrew canon",
+      "double canon",
+      "edification versus doctrine",
+      "definition of the canon",
+      "Trullan Council",
+      "Jerome"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e129",
+        "wWpoi1-de3230-d1e246",
+        "wWpoi1-de3230-d1e310",
+        "wWpoi1-de3230-d1e388",
+        "wWpoi1-de3230-d1e468",
+        "wWpoi1-de3230-d1e497"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e738": {
+    "summary": "Begins the testimonies from after the Trullan Council: Isidore says Ezra arranged the Old Testament in 22 books as there are letters; John Damascene (De fide orthodoxa 4) counts 22 Old Testament books matching the Hebrew alphabet and praises Wisdom and Sirach while removing them from the canon. Whitaker stresses that Damascene lived after Trullo.",
+    "claims": [
+      "Isidore and John Damascene count 22 Old Testament books.",
+      "John Damascene, writing after Trullo, excludes Wisdom and Sirach from the canon."
+    ],
+    "concepts": [
+      "Isidore",
+      "John Damascene",
+      "Hebrew canon of 22 books",
+      "post-Trullan testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e582"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e767": {
+    "summary": "Continues the post-Trullan and medieval catena: Nicephorus (22 books), Leontius' De sectis (22 books, the canonical books of the Church), Rabanus Maurus (22 books arranged by Ezra), Radulphus (Tobit, Judith and Maccabees read for instruction but without authority), Hugh of St Victor (read, but not written in the canon of authority; 22 volumes like the 22 letters), Richard of St Victor, Lyra, Denys the Carthusian, Tostado, Antoninus, and Hugh of St Cher, who calls these books apocryphal, received for instruction of life, not proof of faith. It ends by introducing Hugh's verses, which follow in the next paragraph.",
+    "claims": [
+      "Medieval Latin theologians continued to count 22 Old Testament books.",
+      "Medieval authorities say the disputed books are read for instruction but lack authority for proving faith."
+    ],
+    "concepts": [
+      "medieval testimony",
+      "Hugh of St Victor",
+      "Richard of St Victor",
+      "Hugh of St Cher",
+      "Nicholas of Lyra",
+      "Hebrew canon of 22 books",
+      "instruction of life versus proof of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e738",
+        "wWpoi1-de3230-d1e852"
+      ]
+    }
+  },
+  "wWpoi1-de3230-d1e852": {
+    "summary": "Opens with Hugh of St Cher's verses (introduced at the end of the previous paragraph) that Sirach, Wisdom, the Shepherd, Maccabees, Judith and Tobit are not numbered in the canon because doubtful but received by the Church because they say true things, and his statement that the Church receives them for moral instruction, not proof of faith. Adds the Gloss on Gratian, Erasmus, Cajetan, Brucioli (who omitted the apocrypha from his Italian commentaries) and Arias Montanus (a Tridentine participant who said the orthodox Church follows the Hebrew canon). Whitaker concludes: if these books were canonical or had been legitimately so defined, so many Catholic Fathers, ancient and recent, would not have ignored or dissented; since they called them apocryphal, the books are not canonical and were never legitimately placed in the canon, the Reformed churches rightly reject them, and the Papists falsely affirm them.",
+    "claims": [
+      "Medieval and early modern Catholic authorities, including some after Florence and Trent, called the disputed books apocryphal.",
+      "If the books had been canonical or legitimately defined as such, so many Catholic writers would not have dissented.",
+      "The disputed books were never placed in the canon by any legitimate ecclesiastical authority.",
+      "The Reformed churches rightly reject these books, and the Papists falsely assert them canonical."
+    ],
+    "concepts": [
+      "Hugh of St Cher",
+      "Cajetan",
+      "Erasmus",
+      "Arias Montanus",
+      "apocrypha",
+      "moral instruction",
+      "argument from consensus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de3230-d1e767",
+        "wWpoi1-de2179-d1e578"
+      ]
+    }
+  }
+}

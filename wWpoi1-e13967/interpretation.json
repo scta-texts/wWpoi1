@@ -1,0 +1,109 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e13967": {
+    "summary": "Chapter 13 closes the first part of Quaestio 2 (authentic Scripture lies in the Hebrew and Greek, not the Vulgate) and opens the second: vernacular versions and vernacular worship. Whitaker sets out the three opinions on vernacular Bibles and identifies the papal one with the Tridentine Index, rule 4 (reading by licence of bishop or inquisitor, Catholic versions only, for those judged harmless), praised by the Rheims translators and supported by Bellarmine, Molanus, Hosius, the Cologne censors and Sander. Against it he states the Protestant position: Scripture should be translated into all Christian languages and read by all, even against prelates' prohibition. The question: should vernacular versions be open to all?",
+    "claims": [
+      "Authentic Scripture lies in the Hebrew and Greek, not the Vulgate.",
+      "Rome in effect withholds Scripture from the people to keep them in ignorance and preserve papal rule.",
+      "Scripture should be translated into every Christian language and read by everyone."
+    ],
+    "concepts": [
+      "versiones vernaculae",
+      "lectio Scripturae",
+      "Index librorum prohibitorum",
+      "laici",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e13967-d1e109",
+        "wWpoi1-e13967-d1e116",
+        "wWpoi1-e13967-d1e140",
+        "wWpoi1-e13967-d1e210"
+      ]
+    }
+  },
+  "wWpoi1-e13967-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, wholly garbled ('CAPUTTTTTTTI CAPUTTTTI').",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e13967-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e13967-d1e116": {
+    "summary": "Closes the first part of Quaestio 2: authentic Scripture is placed not in the old Latin version, as Trent and the Jesuits want, but in the Hebrew and Greek; the adversaries' reasons are refuted. The second part has two members: vernacular versions of Scripture, and vernacular worship.",
+    "claims": [
+      "Authentic Scripture is the Hebrew and Greek, not the Latin version."
+    ],
+    "concepts": [
+      "editio authentica",
+      "versiones vernaculae",
+      "sacra vernacula"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e13967-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e13967-d1e140": {
+    "summary": "Sets out three opinions on vernacular Bibles: none should be made; all peoples should have them; they should be neither simply condemned nor simply allowed, but restricted by time, place and person. The last is the papal and Tridentine view, expressed in rule 4 of Pius IV's Index: no one may read a vernacular Bible without licence from bishop or inquisitor, after consulting parish priest and confessor, only Catholic versions, and only for those judged to gain in faith, i.e. the obstinate papists. Their reason, that experience shows indiscriminate reading does more harm than good through human rashness, will be examined later.",
+    "claims": [
+      "The papal position permits vernacular Scripture only by licence and to very few.",
+      "The Tridentine Index makes vernacular reading depend on clerical permission."
+    ],
+    "concepts": [
+      "Index librorum prohibitorum",
+      "versiones vernaculae",
+      "licentia legendi"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e13967-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e13967-d1e210": {
+    "summary": "The Rheims translators praise the decree: the church knows how, when and to whom to dispense these gifts, so Scripture, even well translated, is for those licensed by the ordinary and approved by curates and confessors. Whitaker concludes that in effect all are barred except confirmed papists, so that people are kept in darkness to secure the papacy, a wretched religion that must hide Scripture. Bellarmine, Molanus (laity are salutarily kept from Scripture), Hosius, the Cologne censors and Sander (it is heretical to say Scripture must be translated) agree. Against them: Scripture's reading must be common to all, none however unlearned to be barred, all urged to read it even if prelates forbid; it must be translated into all Christian languages. State of the question: should vernacular versions be open to all without distinction? The adversaries deny, Whitaker affirms; he will first refute their arguments, chiefly Bellarmine's.",
+    "claims": [
+      "Restricting vernacular reading to licensed persons withholds Scripture from the people to protect papal power.",
+      "All Christians, however unlearned, should read Scripture, even against prelates' prohibition.",
+      "Scripture must be translated into all Christian languages."
+    ],
+    "concepts": [
+      "lectio Scripturae",
+      "laici",
+      "versiones vernaculae",
+      "status quaestionis",
+      "authoritas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e13967-d1e140"
+      ]
+    }
+  }
+}

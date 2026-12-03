@@ -1,0 +1,850 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:05:11Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e39175": {
+    "summary": "Chapter 12, the longest of the question, answers Bellarmine's fourth argument, the testimonies of the Fathers. Whitaker first lays down that faith rests on Scripture, not the Fathers, whose sayings must be tested by Scripture. He then works through some twenty-five witnesses. Many he removes as spurious (the Clementine Canons and Constitutions, the interpolated Ignatian letters, pseudo-Hegesippus, Pseudo-Dionysius, Justin's Quaestiones, papal decretals). Others he explains as speaking of the apostolic doctrine now in Scripture (Ignatius, Hegesippus, Polycarp, Irenaeus, Tertullian's De praescriptione, Athanasius and Hilary on the homoousion). Others concern free, unnecessary ceremonies (Basil's sign of the cross, eastward prayer, blessing of water, triple immersion; Nazianzen, Jerome, Augustine on feasts), most of which the Catholics have themselves abandoned. He also exposes the errors of unreliable witnesses (Clement of Alexandria, Origen, Montanist Tertullian, Epiphanius, Damascene) and shows that Augustine refuted the Donatists from Scripture. The Fathers' appeals to tradition were against heretics who rejected Scripture, and the Fathers elsewhere affirm Scripture's sufficiency.",
+    "claims": [
+      "Faith depends on Scripture, not on the Fathers, whose sayings are to be judged by Scripture.",
+      "Many writings cited for traditions are spurious.",
+      "When the early Fathers appealed to apostolic tradition, they meant the apostolic doctrine now in Scripture, against heretics who rejected Scripture.",
+      "Most patristic traditions concern free ceremonies, not necessary doctrine.",
+      "The Catholics themselves have abandoned most of the traditions the Fathers commend, so they cannot press them as necessary.",
+      "Non-scriptural words such as homoousios are acceptable when they express Scripture's sense; new dogmas are not.",
+      "Augustine refuted the Donatists from Scripture, not from tradition alone."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "authority of the Fathers",
+      "spurious writings",
+      "apostolic tradition",
+      "free ceremonies",
+      "Basil, De Spiritu sancto 27",
+      "homoousion",
+      "Donatist controversy"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e39175-d1e109",
+        "wWpoi1-e39175-d1e118",
+        "wWpoi1-e39175-d1e270",
+        "wWpoi1-e39175-d1e403",
+        "wWpoi1-e39175-d1e667",
+        "wWpoi1-e39175-d1e732",
+        "wWpoi1-e39175-d1e1085",
+        "wWpoi1-e39175-d1e1187",
+        "wWpoi1-e39175-d1e1259",
+        "wWpoi1-e39175-d1e1389",
+        "wWpoi1-e39175-d1e1453",
+        "wWpoi1-e39175-d1e1501",
+        "wWpoi1-e39175-d1e1538",
+        "wWpoi1-e39175-d1e1731",
+        "wWpoi1-e39175-d1e1779",
+        "wWpoi1-e39175-d1e1823",
+        "wWpoi1-e39175-d1e1876",
+        "wWpoi1-e39175-d1e1918",
+        "wWpoi1-e39175-d1e1999",
+        "wWpoi1-e39175-d1e2030",
+        "wWpoi1-e39175-d1e2087",
+        "wWpoi1-e39175-d1e2124",
+        "wWpoi1-e39175-d1e2164",
+        "wWpoi1-e39175-d1e2182",
+        "wWpoi1-e39175-d1e2297",
+        "wWpoi1-e39175-d1e2447",
+        "wWpoi1-e39175-d1e2575",
+        "wWpoi1-e39175-d1e2606",
+        "wWpoi1-e39175-d1e2690",
+        "wWpoi1-e39175-d1e2708",
+        "wWpoi1-e39175-d1e2793",
+        "wWpoi1-e39175-d1e2863",
+        "wWpoi1-e39175-d1e3009",
+        "wWpoi1-e39175-d1e3046"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e109": {
+    "summary": "Chapter heading ('Caput duodecimum. Ad quartum argumentum, positum in Testimoniis Patrum, respondetur') encoded as a paragraph, announcing the reply to Bellarmine's fourth argument, from the Fathers.",
+    "claims": [],
+    "concepts": [
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e118": {
+    "summary": "Introduction to the replies to Bellarmine's fourth argument, the testimonies of the Fathers, and first reply, on 'Clement of Rome'. Whitaker explains why he answers the Fathers: the Catholics, beaten from Scripture, rely on them, and theologians should know them; even if the Fathers were against Protestants, faith depends on Scripture, not the Fathers, yet they are not to be despised; their sayings must be tested by Scripture, received when they agree and respectfully rejected when they dissent. Bellarmine first cites Clement, whom Torres equates with the apostles, holding that what Clement wrote in the Apostolic Canons and the eight books of Apostolic Constitutions he surely received from the apostles. Whitaker rejects this Clement: Eusebius says much was forged under his name and only the letter to the Corinthians is genuine (Jerome agrees); Nicephorus and Epiphanius say heretics drew on Clementine books; the Canons and Constitutions were condemned by the Quinisext council (canon 2). Other Catholics (Perez, citing Anacletus) say the apostles wrote the Canons at Antioch, which is impossible: the last canon lists books written after James son of Zebedee died; Catholics claim the apostles meant traditions to be oral; written apostolic canons would equal Scripture; the Canons contain rules Catholics reject (against clergy putting away wives, compulsory communion of all present, two councils a year); and they seem compiled from the council of Antioch, which never mentions them.",
+    "claims": [
+      "Faith depends on Scripture, not on the Fathers, whose sayings must be tested by Scripture.",
+      "The Fathers should not be despised, and their testimonies are answered for the sake of weaker brethren.",
+      "Only Clement's letter to the Corinthians is genuine; the Apostolic Canons and Constitutions are spurious.",
+      "The Apostolic Canons cannot have been written by all the apostles, since they list books written after some apostles died.",
+      "If the apostles had written canons they would have Scripture's authority, which Catholics do not grant them.",
+      "The Apostolic Canons contain rules Catholics themselves do not observe, such as compulsory communion and clerical marriage."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "authority of the Fathers",
+      "Apostolic Canons",
+      "pseudo-Clementine literature",
+      "spurious writings",
+      "Scripture as norm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e411"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e270": {
+    "summary": "The Clementine Apostolic Constitutions: if apostolic they would equal Scripture, and the last Apostolic Canon even lists them among canonical books, which Catholics dare not do. The same canon forbids publishing them because of their 'mysteries', which suits the Eleusinian rites, not the apostles, who were sent to preach openly what they received (Matthew 10:27; 1 Corinthians 11:23). They contain errors and things Catholics reject: James the Lord's brother excluded from the apostles (contra Galatians 2:9, and inconsistently with VI.14); love-feasts commended, which Paul censures; assembly twice daily; Christ's words about Judas placed five days before the Passover; Judas absent from the Last Supper, against Luke 22 and the Fathers (Dionysius, Cyprian, Augustine, Chrysostom, Aquinas; Pachymeres dissents by conjecture); a Paschal rule Epiphanius condemns in the Audians, which the editor Bovius admits contradicts apostolic precept; a letter of all the apostles with Paul, though James had died before Paul joined them; fasting rules Catholics reject. So the book is spurious, the work of a pseudonymous Clement, and Bellarmine omitted it from his printed edition.",
+    "claims": [
+      "The Apostolic Constitutions are spurious, not by Clement or the apostles.",
+      "Secret apostolic mysteries contradict the apostles' commission to preach everything openly.",
+      "The Constitutions contain historical and doctrinal errors contrary to Scripture and the Fathers.",
+      "Catholics themselves reject many prescriptions of the Constitutions."
+    ],
+    "concepts": [
+      "Apostolic Constitutions",
+      "pseudo-Clementine literature",
+      "esotericism",
+      "Last Supper",
+      "spurious writings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e403": {
+    "summary": "Second witness, Ignatius, who according to Eusebius (III.36) urged the churches to hold to apostolic traditions, which he also left in writing for safety. Whitaker replies (1) that Eusebius' Greek speaks of the apostolic 'tradition' (singular), meaning the sincere doctrine of apostolic preaching, which Ignatius, seeing heretics corrupt it, put in writing in his letters against Simon, Cerinthus, Menander and others who erred about Christ's person, heresies refuted by Scripture; Bellarmine follows Rufinus' faulty translation (plural, with added words). The Greek, as Christopherson renders it, shows Ignatius thought it necessary to commit the apostolic tradition to writing, which tells against the Catholics' unwritten traditions. Of Bellarmine's three Ignatian traditions, Lent is in a doubtful letter, the minor orders are listed differently and not as sacraments, and the Lord's day is in Scripture (Revelation 1:10; 1 Corinthians 16; Acts 20:7). (2) The Ignatian letters are doubtful: Theodoret and Jerome cite passages not in them; Eusebius and Jerome know seven letters, but twelve exist, so five (to Mary, Tarsians, Hero, Antiochenes, Philippians) are certainly spurious, and these supply most Catholic proof texts. The letter to the Philippians contradicts practice attested by Augustine on Saturday and Sunday fasting and condemns keeping Easter with the Jews, as Polycarp did; the letter to Mary makes Clement succeed Anacletus; and the letters contain things Catholics reject: election of bishops by the church, bishops accountable only to Christ, extravagant claims about angelic orders and episcopal authority.",
+    "claims": [
+      "Eusebius speaks of Ignatius' defence of the apostolic doctrine, not of many unwritten traditions; Rufinus' translation misleads.",
+      "Ignatius thought it necessary to write the apostolic tradition down for posterity, which counts against unwritten traditions.",
+      "The Lord's day is attested in Scripture and is not an unwritten tradition.",
+      "Five of the twelve Ignatian letters are certainly spurious, and the rest are doubtful.",
+      "The letters contain teachings Catholics reject, such as election of bishops by the church and their accountability to Christ alone."
+    ],
+    "concepts": [
+      "Ignatius of Antioch",
+      "Ignatian letters",
+      "Eusebius",
+      "Rufinus' translation",
+      "Lord's day",
+      "spurious writings",
+      "episcopacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118",
+        "wWpoi1-e34733-d1e411"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e667": {
+    "summary": "Third witness, Hegesippus, who according to Eusebius (IV.8) composed five books of apostolic traditions, now lost, which Bellarmine thinks shows the apostles did not write all they taught. Whitaker replies that Eusebius describes them as the sincere tradition of apostolic preaching, that is, apostolic doctrine now in Scripture, and Jerome says they were a history of Christ, the apostles and bishops. He notes that Bellarmine admits the extant five books under Hegesippus' name are not genuine: they narrate from the Maccabees to the fall of Jerusalem, claim more than five books, and mention Constantinople as new Rome, impossible before Constantine; so books bearing old names can be forgeries.",
+    "claims": [
+      "Hegesippus' 'apostolic tradition' means the apostolic doctrine contained in Scripture.",
+      "The extant books under Hegesippus' name are spurious, as their contents show."
+    ],
+    "concepts": [
+      "Hegesippus",
+      "apostolic tradition",
+      "spurious writings",
+      "Eusebius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e403"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e732": {
+    "summary": "Fourth witness, Dionysius the Areopagite (Ecclesiastical Hierarchy I), who says the apostles delivered the mysteries partly in writing, partly unwritten. Whitaker grants that Dionysius favours traditions, but even if genuine he yields little, since a book on the ecclesiastical hierarchy ought to list all apostolic traditions. He then proves the works spurious: (1) Eusebius and Jerome, who collected every early writing, never mention them; (2) no early author does, though they would have served against the Arians at Nicaea; (3) the style is inflated and unapostolic; (4) Erasmus, Valla (who ascribes them to Apollinaris), Theodore Gaza and Cajetan deny their authenticity; (5) the Celestial Hierarchy presumes to describe the angelic orders, which Paul calls unspeakable (2 Corinthians 12:4), Irenaeus mocks such speculation, Augustine professes ignorance of the orders, and Gregory and Bernard describe them differently; (6) the Ecclesiastical Hierarchy describes temples, altars, choirs and monks, unknown in the persecuted apostolic age; it quotes Ignatius' letter to the Romans, written under Trajan, though Dionysius died under Domitian; it reports a universal solar eclipse at the crucifixion, which Origen and Jerome deny; the Rheims-cited letter on Mary's assumption has the apostles at her death, impossible since James died years before and Dionysius was converted after it. Finally, Catholics reject Dionysian practices: daily communion in both kinds, public vernacular readings and prayers, anointing the dead. Gregory the Great's mention shows only that the books predate him, not that they are apostolic.",
+    "claims": [
+      "The writings ascribed to Dionysius the Areopagite are not by Paul's disciple.",
+      "The silence of Eusebius, Jerome and all early authors shows the Dionysian corpus was unknown in antiquity.",
+      "The Celestial Hierarchy presumes to reveal what Paul says is unspeakable.",
+      "The Dionysian works contain anachronisms such as church buildings, monks and a quotation of Ignatius.",
+      "The story of the apostles' presence at Mary's death is chronologically impossible.",
+      "Catholics themselves reject the Dionysian practices of communion in both kinds and vernacular worship."
+    ],
+    "concepts": [
+      "Pseudo-Dionysius",
+      "spurious writings",
+      "angelic hierarchy",
+      "anachronism",
+      "assumption of Mary",
+      "communion in both kinds"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1085": {
+    "summary": "Fifth witness, Polycarp, who according to Irenaeus (in Eusebius V.20) used to repeat what he had heard from the apostles about the Lord, which Irenaeus wrote not on paper but in his heart. Whitaker explains the context: Irenaeus reminds the heretic Florinus (who taught that God made evil natures) of Polycarp's doctrine. Eyewitness testimony does not imply that what was heard was unwritten, and writing in the heart means memory, as sound doctrine must be imprinted on minds though books contain it. Irenaeus says all Polycarp related was consonant with the Scriptures; let Catholics bring such traditions. Bellarmine replies that not all that is consonant with Scripture can be proved from it; Whitaker answers that Irenaeus was refuting a heresy refutable from Scripture, and distinguishes 'consonant with Scripture' (which can be proved from it) from 'not dissonant' (such as gold in the Indies, which cannot); and many Catholic traditions (purgatory, indulgences, the mass, sacrifice for the dead, image worship, merit) are not even consonant but contrary to Scripture.",
+    "claims": [
+      "Polycarp's oral reminiscences do not show that necessary doctrine is unwritten.",
+      "Irenaeus says Polycarp's teaching was consonant with Scripture.",
+      "What is consonant with Scripture can be proved from it, unlike what is merely not contrary to it.",
+      "Many Catholic traditions are contrary to Scripture."
+    ],
+    "concepts": [
+      "Polycarp",
+      "Irenaeus",
+      "consonance with Scripture",
+      "memory",
+      "purgatory",
+      "indulgences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1187": {
+    "summary": "Sixth witness, Justin Martyr (second Apology): Christians met on Sunday, mixed water with wine in the Eucharist, and gave the Eucharist only to the baptised; and Christ, appearing on the day of the Sun, delivered these things to the apostles. Whitaker answers that Sunday assembly and restricting the Eucharist to the baptised can be proved from Scripture, and mixing water is an ancient but unimportant custom suited to strong wine. Justin says only that Christ rose on Sunday and taught what Justin sets forth to the emperor, an account of the faith containing no Catholic tradition. Catholics should not trust Justin's traditions too much: in the Dialogue with Trypho he defends chiliasm by apostolic tradition, and the Quaestiones ascribed to him are spurious, mentioning Irenaeus, Origen and the Manichees and unknown to Eusebius and Jerome.",
+    "claims": [
+      "Sunday assembly and admitting only the baptised to the Eucharist can be proved from Scripture.",
+      "Mixing water with wine is an unimportant ancient custom.",
+      "Justin's account of Christian faith contains no Catholic tradition.",
+      "Justin also defended chiliasm as apostolic tradition, so his traditions are unreliable.",
+      "The Quaestiones attributed to Justin are spurious."
+    ],
+    "concepts": [
+      "Justin Martyr",
+      "Sunday worship",
+      "Eucharist",
+      "chiliasm",
+      "spurious writings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1259": {
+    "summary": "Seventh witness, Irenaeus (III.2–4): the surest way to truth is to consult churches with episcopal succession from the apostles. Whitaker grants that Irenaeus appeals from Scripture to apostolic churches and traditions and says heretics must be refuted from traditions, but explains why: his opponents rejected Scripture as imperfect, obscure, ambiguous, posterior to tradition and unintelligible without it, exactly like the Catholics; against such men one cannot argue from Scripture, so Irenaeus appeals to the apostolic churches, where anything the apostles taught would have been delivered, citing Rome as then most famous. To III.4 (the apostles placed all truth in the Church as in a rich deposit; if they had left no Scriptures we would follow tradition), he replies that neither statement implies the apostles did not write all that suffices; nor does the case of barbarian nations without Scripture. To IV.26 (the charism of truth with episcopal succession), he says the apostles delivered truth with the Scriptures and those who wrote nothing taught the same; succession without the charism of truth is worthless. Irenaeus was misled by traditions: he was a chiliast, claimed apostolic tradition that Christ lived to about forty (refuted by Scripture and Epiphanius), and said faith and hope remain in the next world.",
+    "claims": [
+      "Irenaeus appealed to tradition against heretics who rejected the authority of Scripture, as Catholics now do.",
+      "The apostolic churches were witnesses to what the apostles taught, not sources of additional doctrine.",
+      "Irenaeus' statements about the Church's deposit and about following tradition without Scripture do not imply that Scripture is insufficient.",
+      "Episcopal succession is worthless without the charism of truth.",
+      "Irenaeus was misled by alleged traditions such as chiliasm and Christ's living to forty."
+    ],
+    "concepts": [
+      "Irenaeus",
+      "apostolic succession",
+      "rule of faith",
+      "heretical rejection of Scripture",
+      "chiliasm",
+      "charism of truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35628-d1e376",
+        "wWpoi1-e34733-d1e527"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1389": {
+    "summary": "Eighth witness, Clement of Alexandria, who (Eusebius VI.13) wrote a book on the Pasch recording traditions received from the presbyters. Whitaker replies that the book is lost, so its traditions are unknown; they probably concerned the date of Easter and were not necessary to salvation; and Clement was not fully orthodox, delighting in apocrypha: he speaks of written and unwritten cultivation, says Christ taught only one year, that gentiles were saved by philosophy, laid foundations of Nestorianism (per Hervet), said no one was saved before Christ, that Christ did not truly hunger or thirst, that Christ and the apostles converted many in hell, allegorised Eve as pleasure and taught Origen allegorical exegesis, source of nearly all heresies, and (per Rufinus) called Christ a creature.",
+    "claims": [
+      "Clement's book of traditions is lost, so its contents cannot be invoked.",
+      "Traditions about the Pasch were not necessary for salvation.",
+      "Clement of Alexandria held many erroneous opinions and is an unreliable witness.",
+      "Allegorical interpretation, taught by Clement to Origen, is the source of many heresies."
+    ],
+    "concepts": [
+      "Clement of Alexandria",
+      "Easter controversy",
+      "allegorical interpretation",
+      "orthodoxy of the Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1453": {
+    "summary": "Ninth witness, Origen: infant baptism is a tradition (on Romans 6), and many things are observed whose reason is not evident to all, such as kneeling in prayer (on Numbers). Whitaker replies that infant baptism is a written tradition provable from Scripture; kneeling is praiseworthy but not necessary, since saints prayed standing and Basil says Christians prayed standing on Sundays and from Easter to Pentecost. Origen's authority is weak anyway: he is full of errors, attacked by Epiphanius, Theophilus and Jerome, and reports the ridiculous tradition that Christ's face varied according to the beholder, explaining why Judas needed to give a sign.",
+    "claims": [
+      "Infant baptism is a tradition that can be proved from Scripture.",
+      "Kneeling in prayer is a laudable but not necessary custom.",
+      "Origen is an unreliable witness because of his many errors and absurd traditions."
+    ],
+    "concepts": [
+      "Origen",
+      "infant baptism",
+      "kneeling in prayer",
+      "orthodoxy of the Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e294"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1501": {
+    "summary": "Tenth witness, Eusebius (Demonstratio evangelica I.8), who says the apostles delivered some things in writing and some unwritten. Whitaker grants the testimony is clear but rejects it as contrary to Scripture: Eusebius also says Christ and the apostles reserved higher things for the perfect, whereas Irenaeus (III.15) and Scripture say the apostles declared the whole counsel of God to all churches and hid nothing necessary. It is absurd to think Catholic traditions are so lofty that they cannot be shared with all, since much more excellent things are in Scripture; and Eusebius' two kinds of Christian life are a fiction.",
+    "claims": [
+      "Eusebius' claim that the apostles reserved higher doctrines for the perfect contradicts Scripture.",
+      "The apostles declared the whole counsel of God to all churches.",
+      "Catholic traditions are not lofty mysteries; Scripture contains far more excellent things."
+    ],
+    "concepts": [
+      "Eusebius",
+      "esotericism",
+      "whole counsel of God",
+      "two ways of life"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e987"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1538": {
+    "summary": "Eleventh and twelfth witnesses. Athanasius (De decretis Nicaenae synodi) says the Nicene doctrine was handed down from Fathers to Fathers; Whitaker replies he speaks of the word homoousios, showing it was not new, and the Fathers learned to use it from Scripture's sense: Protestants accept unscriptural words (Trinity, person, hypostasis, homoousios) that express scriptural meaning, but reject new dogmas. Basil (De Spiritu sancto 27, 29) says what the Church keeps comes partly from written doctrine, partly from apostolic tradition handed down in mystery, both with equal force for piety, which seems to support Trent. Whitaker replies (1) that the passage's authenticity is doubted by Erasmus for its style, and Damascene's citation carries little weight; (2) that if genuine, Basil contradicts himself, since elsewhere he teaches that Scripture contains all necessary doctrine; (3) that Basil was too given to traditions, as his tale (from Origen) that the Zechariah of Matthew 23:35 was the Baptist's father, killed for counting Mary a virgin after childbirth, shows, a story Chrysostom and Jerome reject; (4) that Basil says the gospel without unwritten tradition is a bare name, meaning rites and ceremonies, a view pious men should reject. The first of these rites, the sign of the cross, was an ancient custom by which Christians professed their faith among unbelievers, later turned to superstition; the soul is protected by faith, not the cross, and stories of demons fleeing it (Julian) show the devil's deceit, making men trust a sign rather than Christ. The paragraph ends in a garbled fragment.",
+    "claims": [
+      "Athanasius defended the antiquity of the word homoousios, not an unwritten dogma.",
+      "Non-scriptural terms that express the sense of Scripture are legitimate; new dogmas not found in Scripture are not.",
+      "The authenticity of Basil's passage on unwritten traditions is doubtful.",
+      "Basil elsewhere teaches that Scripture contains all necessary doctrine.",
+      "Basil accepted unreliable traditions, such as the story of Zechariah's death.",
+      "The sign of the cross was a public profession of faith that later became superstitious.",
+      "The soul is defended by faith, not by the sign of the cross."
+    ],
+    "concepts": [
+      "Athanasius",
+      "homoousion",
+      "theological terminology",
+      "Basil, De Spiritu sancto 27",
+      "sign of the cross",
+      "superstition",
+      "authenticity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1731",
+        "wWpoi1-e39175-d1e1876",
+        "wWpoi1-e36232-d1e771"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1731": {
+    "summary": "Basil's second tradition: praying toward the east. Whitaker calls it a ceremony of no importance: the apostles did not care which direction men faced, God hears those facing south or west, and the custom suits Jews more than Christians. Eucherius says the posture of the body is not prescribed so long as the mind attends to God, and Socrates reports that the Antiochenes faced west. Basil's reason, that we seek our ancient homeland, paradise in Eden in the east, is ridiculous: we seek a heavenly homeland, not the earthly paradise.",
+    "claims": [
+      "Praying toward the east is an unimportant custom not instituted by the apostles.",
+      "God hears prayer in any direction, and only the attention of the mind matters.",
+      "Basil's reason for eastward prayer is unworthy, since Christians seek a heavenly homeland, not the earthly paradise."
+    ],
+    "concepts": [
+      "eastward prayer",
+      "Basil",
+      "ceremonies",
+      "posture in prayer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1779": {
+    "summary": "Basil's third and fourth traditions. The words of invocation at the showing of the bread and wine: the Catholics themselves neither keep this form nor understand it. The blessing of baptismal water: Christ sanctified all water for baptism by his command and word; any natural water suffices; Scripture never mentions blessing water (the eunuch in Acts 8), nor does Justin's description of baptism; Constantine wished to be baptised in the Jordan, a river that could not be so blessed; Chrysostom says Christ sanctified all waters by his baptism. The Catholics exorcise water, salt and bells as if creatures were full of devils, yet admit baptism in unblessed water is valid.",
+    "claims": [
+      "Catholics do not keep Basil's form of eucharistic invocation.",
+      "Christ's command sanctifies any water for baptism, so blessing the water is unnecessary.",
+      "Scripture and the earliest descriptions of baptism do not mention blessing the water.",
+      "Catholics admit baptism in unblessed water is valid, so the blessing is not necessary."
+    ],
+    "concepts": [
+      "blessing of baptismal water",
+      "exorcism",
+      "eucharistic invocation",
+      "Basil",
+      "validity of baptism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1823": {
+    "summary": "Basil's fifth and sixth traditions. Triple immersion (also in Apostolic Canon 50) is neither apostolic nor necessary: three thousand could not have been baptised in a day at Pentecost by triple immersion, nor the great crowds at Easter and Pentecost in the early Church; Cyprian approves sprinkling, Gregory the Great and Gratian say single or triple immersion makes no difference, the fourth council of Toledo forbids triple immersion, single immersion endangers infants, and the Catholics now use triple sprinkling, which they would have no right to change if it were apostolic. Renouncing Satan at baptism is right, but it is done by professing faith in Father, Son and Spirit.",
+    "claims": [
+      "Triple immersion is neither apostolic nor necessary.",
+      "The scale of baptisms at Pentecost makes triple immersion implausible.",
+      "Fathers and councils treat the mode of immersion as indifferent.",
+      "If triple immersion were apostolic, the Catholics could not lawfully have abandoned it.",
+      "Renunciation of Satan is contained in the profession of faith in the Trinity."
+    ],
+    "concepts": [
+      "triple immersion",
+      "mode of baptism",
+      "sprinkling",
+      "renunciation of Satan",
+      "Basil"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1876": {
+    "summary": "Whitaker draws the conclusion from Basil's examples: are these the things without which the gospel has no force? The Catholics themselves do not keep them: they sprinkle rather than immerse and do not pray standing on Sundays and from Easter to Pentecost, though Basil defends this strongly with three reasons (Christ rose on Sunday; we seek things above, which would require always standing; the eighth day images the age to come) and Nicaea canon 20 decreed it. So the Catholics have taught by example that such traditions may be rejected. Dilemma: if Basil's traditions are necessary, why do they not keep them; if not, why press Basil against Protestants?",
+    "claims": [
+      "The traditions Basil names cannot be what gives the gospel its force.",
+      "Catholics have abandoned Basil's traditions, including standing prayer decreed at Nicaea.",
+      "Either Basil's traditions are necessary and Catholics sin by neglecting them, or they are not and Catholics cannot use them against Protestants."
+    ],
+    "concepts": [
+      "Basil",
+      "standing prayer",
+      "Council of Nicaea",
+      "dilemma",
+      "abandoned traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538",
+        "wWpoi1-e39175-d1e1823"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1918": {
+    "summary": "Basil's Short Rules give a better account: some things are commanded in Scripture, others passed over in silence; but Basil explains that the latter are free, indifferent matters, governed by the rule 'all things are lawful but not all are expedient'. So whatever is unwritten is free, which agrees with the Protestant position that all necessary, not all free, things are written; the Catholics' strongest text thus fails. Trent uses Basil to demand equal reverence for traditions, but no one could think Basil's traditions equal Scripture. Bellarmine says they bind equally as to faith though not as to observance, like greater and lesser commandments; Whitaker replies that the Catholics have abolished some of these traditions both in observance and faith, whereas no scriptural precept, not even about idle words, may be abolished; and if traditions could be proved as true as Scripture's precepts, Protestants would receive them, but Catholics do not even know their traditions with certainty. He closes the main patristic section, noting remaining testimonies.",
+    "claims": [
+      "In his Short Rules Basil treats what Scripture passes over in silence as free and indifferent matters.",
+      "All necessary things, not all free things, are written in Scripture.",
+      "Basil's traditions cannot be equal to Scripture, as Trent's decree requires.",
+      "Catholics have abolished some traditions in faith and practice, whereas no scriptural precept may be abolished.",
+      "Protestants would receive traditions proved as certain as Scripture, but none are."
+    ],
+    "concepts": [
+      "Basil",
+      "adiaphora",
+      "Council of Trent",
+      "equal reverence",
+      "greater and lesser precepts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538",
+        "wWpoi1-e34475-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e1999": {
+    "summary": "Gregory Nazianzen (first oration against Julian) admires the Church's doctrine and especially the figures it keeps by tradition. Whitaker says these 'figures' are either the sacraments, administered with great reverence, or rites used in administering them; the other ceremonies he mentions (manner of singing, imposing penance) are useful but free, not necessary, and so outside the controversy, and even they have rules in Scripture to which they must conform.",
+    "claims": [
+      "The 'figures' Nazianzen praises are sacraments or the rites of their administration.",
+      "Such ceremonies are useful but not necessary, and must conform to scriptural rules."
+    ],
+    "concepts": [
+      "Gregory Nazianzen",
+      "ceremonies",
+      "sacraments",
+      "adiaphora"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1918"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2030": {
+    "summary": "Chrysostom on 2 Thessalonians 2:15 says the apostles did not deliver everything by letter but much unwritten, both equally worthy of credit: 'it is tradition, ask no more'. Whitaker replies that unless those things rest on Scripture, Chrysostom contradicts himself (as shown later), and calls 'ask no more' a rash saying unworthy of so great a Father, since the apostle bids us test the spirits and test all things; Theophylact and Oecumenius follow him. Chrysostom also says the apostles decreed the remembrance of the dead at the mysteries, which benefits them. Whitaker rejects this tradition: if prayers for the dead were so useful, Scripture would mention and command them; and Chrysostom is inconsistent, saying those who die in sin cannot be helped while prayers help those who die in faith, yet those who die in faith have all their sins forgiven.",
+    "claims": [
+      "Chrysostom's 'it is tradition, ask no more' is rash and contrary to the apostle's command to test all things.",
+      "Prayers for the dead are not an apostolic tradition, since Scripture neither mentions nor commands them.",
+      "Those who die in faith have their sins forgiven and need no prayers; those who die in sin cannot be helped by them."
+    ],
+    "concepts": [
+      "Chrysostom",
+      "2 Thessalonians 2:15",
+      "testing of doctrine",
+      "prayers for the dead"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e37490-d1e987"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2087": {
+    "summary": "Theophilus of Alexandria (Paschal letters) calls the laws of fasting apostolic. Whitaker notes that though learned and an opponent of the Anthropomorphites, Theophilus relentlessly persecuted Chrysostom into exile; the fasting laws were instituted not by the apostles but by the heretic Montanus, as Eusebius (V.18) reports; and Theophilus prescribes abstinence from wine as well as meat, which Catholics do not observe, indulging other delicacies and wine during fasts.",
+    "claims": [
+      "Fixed laws of fasting were introduced by Montanus, not by the apostles.",
+      "Catholics do not observe the fasting rule Theophilus prescribes."
+    ],
+    "concepts": [
+      "Theophilus of Alexandria",
+      "fasting",
+      "Montanism",
+      "abandoned traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e2297"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2124": {
+    "summary": "Cyril of Jerusalem, whose Catecheses Bellarmine says deal only with unwritten rites of the mysteries. Whitaker replies that Bellarmine cites no tradition from them, and they contain few, of little weight; the book, recently published in Greek, seems worthy of Cyril. Cyril in fact rejects unwritten traditions: in the fourth Catechesis he says nothing, however small, concerning the holy mysteries of faith may be delivered without the divine Scriptures, and our faith must be demonstrated from Scripture, not from plausible speech.",
+    "claims": [
+      "Cyril of Jerusalem's Catecheses offer no support for necessary unwritten traditions.",
+      "Cyril teaches that nothing concerning the mysteries of faith may be taught without Scripture.",
+      "Faith must be demonstrated from Scripture, according to Cyril."
+    ],
+    "concepts": [
+      "Cyril of Jerusalem",
+      "sufficiency of Scripture",
+      "Catecheses",
+      "demonstration from Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e39175-d1e2164": {
+    "summary": "Cyril of Alexandria (Against Julian VI) speaks much of the sign of the cross. Whitaker refers to his earlier treatment: Christians then used the sign as a banner of their profession among unbelievers, so Cyril's defence against Julian is natural; elsewhere Cyril defends the perfection of Scripture. Bellarmine omitted this testimony in his printed edition.",
+    "claims": [
+      "Cyril of Alexandria's defence of the sign of the cross reflects its use as a profession of faith among pagans.",
+      "Cyril elsewhere defends the perfection of Scripture."
+    ],
+    "concepts": [
+      "Cyril of Alexandria",
+      "sign of the cross",
+      "perfection of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2182": {
+    "summary": "Epiphanius (Panarion 61, 63, 75) says not everything can be taken from Scripture, and Bellarmine says Protestants can answer only by blasphemy. Whitaker replies that it is no blasphemy to say Epiphanius delighted too much in traditions and genealogies, as when he claims to know by tradition the fathers of Daniel and Elijah and Lazarus' age. (1) What Epiphanius says cannot be taken from Scripture is either free matter of church order, or he contradicts himself, since elsewhere he says all necessary things are in Scripture. (2) Catholics have abandoned traditions he calls apostolic: the magi arriving two years after Christ's birth, men growing beards (Catholic clergy are shaven). (3) On vows of celibacy (Panarion 61), Epiphanius calls marriage after the vow impious, yet says it is better for one who falls to marry than to be wounded daily by lust, which Catholics will not accept since they dissolve such marriages; and his saying that it is better to have one sin than many is unsound, since evil may never be done. Last of the Greeks is John of Damascus (De fide IV.17), who says the apostles delivered much unwritten; Whitaker dismisses him as recent, superstitious and an image-worshipper, whom Catholics do not follow in everything, for he counts the Clementine Apostolic Canons among canonical books.",
+    "claims": [
+      "Epiphanius was too fond of traditions and genealogies.",
+      "What Epiphanius says cannot be taken from Scripture concerns free church order, or else he contradicts his own teaching that necessary things are in Scripture.",
+      "Catholics have abandoned traditions Epiphanius called apostolic.",
+      "Epiphanius held that it is better for one who has vowed celibacy to marry than to burn, which Catholics reject.",
+      "Evil may never be done to avoid greater evil.",
+      "John of Damascus is a recent and superstitious author whose canon Catholics themselves do not accept."
+    ],
+    "concepts": [
+      "Epiphanius",
+      "vow of celibacy",
+      "John of Damascus",
+      "abandoned traditions",
+      "canon of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2297": {
+    "summary": "Among the Latin Fathers, first Tertullian (De corona militis), who champions traditions: tradition their author, custom their confirmer. Whitaker answers that Tertullian wrote this as a Montanist, mentioning the new prophecies; Montanus, claiming to be the Paraclete, brought in many traditions, and his heresy robbed Tertullian, otherwise most learned and zealous, of authority (Hilary, Jerome, Vincent of Lérins). All the traditions Tertullian praises there, except the sign of the cross, the Catholics have abandoned: triple immersion, milk and honey for the newly baptised, abstaining from bathing for a week, receiving the Eucharist at mealtime, annual offerings for the dead, not kneeling on Sundays and from Easter to Pentecost. The book even seems written against the Catholics of his day, defending the soldier who refused the laurel and calling them lions in peace and deer in battle. The second text, De praescriptione, written before his lapse, says heretics must be fought from tradition, not Scripture; but, like Irenaeus, Tertullian faced heretics who denied Scripture's perfection, claimed secret teaching for the perfect, and corrupted or rejected books, so he appealed to the doctrine the apostles taught in the churches they founded, the earlier being true and the later false; and he refuted secret traditions by saying the apostolic churches would have them.",
+    "claims": [
+      "Tertullian wrote De corona as a Montanist, and his Montanism discredits his authority.",
+      "Montanus introduced many traditions on the authority of his claimed prophecy.",
+      "The Catholics have abandoned nearly all the traditions Tertullian praises in De corona.",
+      "In De praescriptione Tertullian appealed to the apostolic churches against heretics who rejected Scripture, not to unwritten doctrine.",
+      "According to Tertullian, what is earlier is true and what is later is false, and the apostolic churches would know of any secret doctrine."
+    ],
+    "concepts": [
+      "Tertullian",
+      "Montanism",
+      "De corona militis",
+      "De praescriptione",
+      "abandoned traditions",
+      "secret tradition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1259"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2447": {
+    "summary": "Cyprian, who calls the anointing of the baptised necessary and a tradition, and invokes the Lord's tradition on mixing water with wine. Whitaker replies (1) that Cyprian was not an apostle, so his words must be examined, as Augustine says against Cresconius: he reads Cyprian's letters not as canonical but tests them by Scripture, accepting what agrees and rejecting what does not; (2) that Cyprian himself teaches that customs without scriptural authority must be rejected and that we must follow what Christ did and commanded, by which rule Cyprian must be judged. Anointing so that we may be 'anointed of the Lord' is a frigid reason: Christ commanded baptism, not anointing; none of the baptised in Acts are said to be anointed; Christ was anointed with the oil of gladness without external oil; Cyprian likely took it from Tertullian, Tertullian from Montanus; and Erasmus says the Fathers, not Christ, added chrism. On water and wine, Cyprian's letter opposes the Aquarians who used only water, and the 'Lord's tradition' is wine; the Fathers mixed water because their wine was strong (2 Maccabees 15:39), which is a free usage, and Cyprian's symbolism (wine without water, Christ without the people) is a fiction. The citations of Hilary, Ambrose and Jerome he treats next as irrelevant.",
+    "claims": [
+      "Cyprian's writings must be tested by Scripture, as Augustine teaches.",
+      "Cyprian himself teaches that customs lacking scriptural authority must be rejected.",
+      "Anointing at baptism was added by the Fathers, not commanded by Christ.",
+      "Cyprian's 'Lord's tradition' on the cup opposed the Aquarians, who used only water; mixing water with wine is a free usage.",
+      "Cyprian's symbolic reasoning about water and wine is unfounded."
+    ],
+    "concepts": [
+      "Cyprian",
+      "chrism",
+      "baptismal anointing",
+      "mixing of water and wine",
+      "Aquarians",
+      "authority of the Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34321-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2575": {
+    "summary": "Hilary, in the passage Bellarmine presses, says only that a word not in Scripture may be used, not that an unscriptural dogma may be received; he answers the Arian Constantius, who rejected homoousios because it is not in Scripture. Protestants gladly accept new words that explain Scripture's true sense (homoousios, Trinity, person, hypostasis, unbegotten, Theotokos), but beware of words foreign to Scripture such as transubstantiation, consubstantiation, concomitance and ubiquity.",
+    "claims": [
+      "Hilary defends the use of a non-scriptural word, not the acceptance of a non-scriptural dogma.",
+      "New terms are legitimate if they express Scripture's sense.",
+      "Terms such as transubstantiation, consubstantiation, concomitance and ubiquity are foreign to Scripture and should be avoided."
+    ],
+    "concepts": [
+      "Hilary of Poitiers",
+      "homoousion",
+      "theological terminology",
+      "transubstantiation",
+      "ubiquity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1538"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2606": {
+    "summary": "Ambrose, cited for unwritten baptismal rites (De mysteriis), for Lent as commanded by Christ (sermons), and for the Apostles' Creed as unwritten apostolic tradition. Whitaker replies that not everything in Ambrose is to be received; that Ambrose affirms the perfection of Scripture in necessary things; and that particular rites of administering sacraments are admittedly not prescribed in Scripture. Ambrose does not say Christ commanded Lent but conjectures it from his example ('you break the law if you do not keep the Lord's fast'), defending it from Scripture, though with ineptly twisted texts (Noah's forty days, the forty years of manna). By Ambrose's rule the Catholics, who dine daily in Lent by calling their midday meal supper, would not be good Christians. The Creed is an apostolic tradition, but written, since every word of it is in Scripture; Ambrose rightly calls it Peter's key.",
+    "claims": [
+      "Not everything in Ambrose is to be accepted.",
+      "Ambrose affirms the perfection of Scripture in necessary matters.",
+      "Ambrose grounds Lent in Christ's example in Scripture, not in unwritten tradition.",
+      "By Ambrose's standard Catholic Lenten practice is lax.",
+      "The Apostles' Creed is a written tradition, since all its words are in Scripture."
+    ],
+    "concepts": [
+      "Ambrose",
+      "Lent",
+      "baptismal rites",
+      "Apostles' Creed",
+      "fasting"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e411"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2690": {
+    "summary": "Jerome, who calls Lent an apostolic tradition (letter to Marcella) and acknowledges church custom (against the Luciferians). Whitaker says Lent has been dealt with, and pious church customs are esteemed, but they are free and concern unnecessary things; Jerome teaches that all necessary things are in Scripture, as will be shown.",
+    "claims": [
+      "Pious church customs are free and not necessary.",
+      "Jerome teaches that all necessary things are found in Scripture."
+    ],
+    "concepts": [
+      "Jerome",
+      "Lent",
+      "church custom",
+      "adiaphora"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e2606"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2708": {
+    "summary": "Augustine, first from his letter to Januarius (Ep. 54): unwritten things observed throughout the world are understood to be commended by the apostles or plenary councils, such as the annual celebration of Christ's passion, resurrection, ascension and the coming of the Spirit. Whitaker honours Augustine but notes he was a man who could err; elsewhere he defends Scripture's perfection and admits no dogma not grounded in Scripture, so here he speaks of unnecessary traditions or contradicts himself. He answers (1) that such feast days are of no great moment, since Christ's death, resurrection and ascension can be confessed without fixed solemnities, though the free custom of the old churches is not condemned; (2) that Augustine is unsure whether the apostles or councils instituted them, so their origin is unknown, while the Catholics claim certainty; (3) that Augustine asserts but cannot prove that all churches observed them, knowing only the African churches.",
+    "claims": [
+      "Augustine was a great authority but could err.",
+      "Augustine elsewhere admits no dogma not grounded in Scripture.",
+      "Annual feasts of Christ's passion and resurrection are not necessary for salvation, though their free observance is lawful.",
+      "Augustine himself was unsure whether these feasts came from the apostles or from councils.",
+      "Augustine could not prove that these customs were observed by all churches."
+    ],
+    "concepts": [
+      "Augustine",
+      "feast days",
+      "church custom",
+      "universal observance",
+      "liturgical calendar"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e2793",
+        "wWpoi1-e34733-d1e294"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2793": {
+    "summary": "Bellarmine argues these customs are not free, since Augustine calls customs that vary by place free and those kept everywhere necessary. Whitaker replies that Augustine means necessary not for salvation but for avoiding disorder and scandal wherever one goes, which Protestants accept, provided conscience remains free. Against Brenz, who argued from Galatians 4 that the apostles did not institute feasts, Bellarmine answers from Augustine that Paul condemns astrological observance of days, and from Jerome, Chrysostom and Augustine that he condemns Jewish feasts; Whitaker replies that the Galatians were judaizing, not astrologising, and that Paul's aim, against making any external ceremony necessary for salvation alongside faith, strikes the Catholics too, unless they admit these traditions are free. Augustine in the same letter laments that ceremonies had so multiplied that the Church's state seemed worse than the Jews'; Socrates, Sozomen and Augustine say Christ and the apostles prescribed nothing about feast days.",
+    "claims": [
+      "Universal customs are 'necessary' in Augustine's sense only for avoiding disorder and scandal, not for salvation.",
+      "Such customs must be kept with a free conscience.",
+      "Paul's argument in Galatians condemns making any external ceremony necessary for salvation.",
+      "Augustine himself complained of the multiplication of ceremonies in the Church.",
+      "Christ and the apostles prescribed nothing about feast days."
+    ],
+    "concepts": [
+      "feast days",
+      "Christian liberty",
+      "Galatians 4",
+      "ceremonies",
+      "scandal",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e2708"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e2863": {
+    "summary": "Augustine's second testimony, from De baptismo against the Donatists (II.7, IV.6, IV.24, V.23), calling non-rebaptism a tradition. With Chemnitz, Whitaker says Augustine speaks of those baptised by heretics, and though he calls this a tradition he does not say it is not in Scripture but proves it with many testimonies. Bellarmine claims it cannot be proved sufficiently from Scripture and that Augustine's main foundation was tradition; Whitaker cites Augustine's own words: 'by so many and such great testimonies of the holy Scriptures' and 'such clear reasons of truth', and his praise of Cyprian's counsel to return to the fountains of Scripture. Cyprian resisted Stephen's appeal to custom, which he should not have done if custom had such authority; Andrada admits Augustine used many scriptural testimonies, so either they were apt (refuting the Donatists from Scripture) or Augustine abused them. Bellarmine's claim that scriptural 'conjectures' have force only after a council's definition is unworthy: conjectures would not refute heretics, and no council had yet defined the matter against the Donatists. Bellarmine charges Chemnitz with bad faith over the words 'it is not merely shown but plainly shown by the testimonies of Scripture'; Whitaker shows Augustine uses those testimonies (that false Christians keep baptism without charity) precisely to prove that those coming from heretics should not be rebaptised.",
+    "claims": [
+      "Augustine calls non-rebaptism a tradition but proves it from Scripture.",
+      "Augustine says the point is shown by many great testimonies of Scripture and clear reasons.",
+      "Cyprian's resistance to Stephen's appeal to custom shows custom did not have the authority Catholics claim.",
+      "Scriptural arguments that are mere conjectures cannot refute heretics.",
+      "No council had defined the matter when Augustine wrote, so his arguments did not depend on a conciliar definition.",
+      "Bellarmine misrepresents Augustine and wrongly accuses Chemnitz of bad faith."
+    ],
+    "concepts": [
+      "Augustine",
+      "Donatist controversy",
+      "rebaptism",
+      "Cyprian",
+      "authority of custom",
+      "Chemnitz"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e294"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e3009": {
+    "summary": "Innocent I (first letter to Decentius), a testimony Bellarmine omitted from his printed edition though present in his manuscript lectures. Whitaker replies briefly that decretal letters have no authority; that Innocent erred in his traditions, as Augustine shows (Contra Iulianum II); and that the traditions in the letter are trivial: no kiss of peace before the mysteries are completed, confirmation reserved to bishops, and Innocent's refusal to disclose the words of confirmation lest he betray a mystery, words which are simply 'I confirm you with the sign of the cross and anoint you with the chrism of salvation in the name of the Father, Son and Holy Spirit'.",
+    "claims": [
+      "Papal decretals have no authority.",
+      "Innocent I erred in his traditions.",
+      "The traditions in Innocent's letter to Decentius are trivial, and their secrecy is pointless."
+    ],
+    "concepts": [
+      "Innocent I",
+      "papal decretals",
+      "confirmation",
+      "kiss of peace",
+      "secrecy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e39175-d1e3046": {
+    "summary": "Leo the Great (sermons on Lent). Whitaker replies that Leo erred in saying the apostles instituted fasts which they did not, and that the Catholics do not keep Leo's fasts, since he mentions fasting on Wednesday and Friday and they do not fast on Wednesday. This ends the replies to the Fathers.",
+    "claims": [
+      "The apostles did not institute the fasts Leo ascribes to them.",
+      "Catholics do not keep the fasts Leo commends."
+    ],
+    "concepts": [
+      "Leo the Great",
+      "fasting",
+      "abandoned traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e3009"
+      ]
+    }
+  }
+}

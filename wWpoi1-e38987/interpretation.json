@@ -1,0 +1,106 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:51:43Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e38987": {
+    "summary": "Chapter 11 answers Bellarmine's third argument for traditions, from general councils (papal decretals being disregarded). On Nicaea I, Whitaker denies that the Arians were condemned by unwritten tradition: heretics always cite Scripture, but the Fathers refuted their misreadings from Scripture, Constantine bade the council decide from the inspired books, Augustine appealed from councils to Scripture, and Theodoret says the Arians were convicted from Scripture rightly understood, the homoousion expressing its sense. Nicaea II and the 'eighth' council of Constantinople, which invoked unwritten tradition for image veneration, he rejects as heretical assemblies, while taking their admission that image worship cannot be proved from Scripture.",
+    "claims": [
+      "The Council of Nicaea condemned Arius from Scripture rightly understood, not from unwritten tradition.",
+      "That heretics cite Scripture does not mean they cannot be refuted from Scripture.",
+      "One text rightly understood outweighs many texts misused.",
+      "Constantine directed the Nicene Fathers to settle the controversy from the inspired Scriptures.",
+      "The term homoousios is not in Scripture but its meaning is.",
+      "The Second Council of Nicaea and the council of 869–70 were heretical assemblies that established idolatrous image worship.",
+      "Nicaea II's appeal to unwritten tradition admits that image veneration cannot be proved from Scripture."
+    ],
+    "concepts": [
+      "authority of councils",
+      "Council of Nicaea",
+      "Arianism",
+      "homoousion",
+      "veneration of images",
+      "Second Council of Nicaea",
+      "Constantine"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e38987-d1e109",
+        "wWpoi1-e38987-d1e243",
+        "wWpoi1-e38987-d1e274"
+      ]
+    }
+  },
+  "wWpoi1-e38987-d1e109": {
+    "summary": "After a garbled heading ('Caput undecimum. Bellarmini tertium argumentum diluitur'), run together with the text, Whitaker introduces Bellarmine's third argument, from general councils (Nicaea I, Nicaea II, Constantinople 'VIII'), and treats Nicaea I. Bellarmine says Theodoret reports Arius was condemned by unwritten tradition, because the Arians also cited Scripture. Whitaker replies (1) that if citing Scripture made heretics irrefutable by Scripture, no heretic could be refuted; the Fathers refuted the Arians' distortions from Scripture, as Socrates, Sozomen and Athanasius show; the Arians could not cite more texts, and in any case one text rightly understood outweighs many misused; Augustine against Maximinus set aside Nicaea and Rimini to argue from Scripture; and Constantine (Theodoret I.7) told the council that the Gospels, Apostles and Prophets teach what to think of divine things, so the dispute should be settled from the inspired writings. (2) Theodoret does not say what Bellarmine claims: he says Eusebius of Nicomedia's writing was convicted of blasphemy from Scripture, and that the Fathers gathered scriptural testimonies; the word homoousios was approved by antiquity, used by bishops some 130 years earlier, and though not in Scripture, its force is, and the Arians were condemned from the words of Scripture rightly understood.",
+    "claims": [
+      "If citing Scripture made heretics irrefutable, no heresy could ever be refuted from Scripture.",
+      "The Nicene Fathers refuted the Arians' misreadings from Scripture.",
+      "One rightly understood text outweighs many misused texts.",
+      "Constantine instructed the council to decide the controversy from the inspired books.",
+      "Theodoret reports the Arians were condemned from Scripture rightly understood.",
+      "Homoousios is not a scriptural word, but its meaning is in Scripture."
+    ],
+    "concepts": [
+      "Council of Nicaea",
+      "Arianism",
+      "homoousion",
+      "interpretation of Scripture",
+      "Theodoret",
+      "Constantine",
+      "authority of councils"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e771"
+      ]
+    }
+  },
+  "wWpoi1-e38987-d1e243": {
+    "summary": "Nicaea II (action 6) says many things are kept without Scripture, such as the veneration of images. Whitaker rejects the council's authority entirely as an impious assembly that decreed much against Scripture: as Nicaea I was truly catholic, Nicaea II was heretical. He takes the admission that image veneration cannot be proved from Scripture and asks why Catholics then shamelessly misuse so many texts to prove it.",
+    "claims": [
+      "The Second Council of Nicaea has no authority, having decreed against Scripture.",
+      "Nicaea II admits that image veneration cannot be proved from Scripture.",
+      "Catholics inconsistently misuse Scripture to prove image veneration."
+    ],
+    "concepts": [
+      "Second Council of Nicaea",
+      "veneration of images",
+      "authority of councils"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e527"
+      ]
+    }
+  },
+  "wWpoi1-e38987-d1e274": {
+    "summary": "Bellarmine's third council, the 'eighth general council' (action 6), whose Fathers say they hold apostolic and ecclesiastical traditions. Whitaker answers as before: Protestants owe this council no authority, since like Nicaea II it established profane image worship; he dates it about 900 years after Christ (the transcription reads '9o0') and ironically asks whether Bellarmine has thus proved his case.",
+    "claims": [
+      "The council Bellarmine calls the eighth general council has no authority, since it confirmed image worship."
+    ],
+    "concepts": [
+      "authority of councils",
+      "Fourth Council of Constantinople",
+      "veneration of images"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e38987-d1e243"
+      ]
+    }
+  }
+}

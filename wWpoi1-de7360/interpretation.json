@@ -1,0 +1,73 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de7360": {
+    "summary": "Chapter 1 of Quaestio 2 sets the state of the question on the authentic edition of Scripture. Having finished the canon (Quaestio 1), Whitaker divides Quaestio 2 into two parts (the authentic edition; versions and vernacular Scripture), states the Tridentine decree (Sess. 4, decr. 2) that the old Latin Vulgate be held authentic in public use, and frames the controversy: is the Vulgate authentic Scripture, or the Hebrew Old and Greek New Testament? He reports the Catholic position (Cano's four conclusions, the Rheims translators, Lindanus, Andrada) against the Protestant one (the Vulgate is corrupt and must be judged by the sources) and lays out his plan: Hebrew OT, Greek NT, then the Vulgate.",
+    "claims": [
+      "The second question of the controversy concerns the authentic edition of Scripture and, secondly, versions and vernacular Scripture.",
+      "The point at issue is whether the Latin Vulgate or the Hebrew and Greek originals is authentic Scripture.",
+      "The Protestant churches hold the Vulgate corrupt and the Hebrew and Greek originals authentic, by which all versions must be tested."
+    ],
+    "concepts": [
+      "status quaestionis",
+      "editio authentica",
+      "Vulgata",
+      "fontes Hebraici et Graeci",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de7360-d1e109",
+        "wWpoi1-de7360-d1e127"
+      ]
+    }
+  },
+  "wWpoi1-de7360-d1e109": {
+    "summary": "Running title of the quaestio and chapter heading, encoded as a paragraph: 'Controversy 1, Question 2, on the authentic edition of Scripture; Chapter 1, on the state of the question'. The OCR is garbled ('EDITI. one', 'CAPTTTIII', 'Quaestignis').",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7360-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de7360-d1e127": {
+    "summary": "Transitional and programmatic paragraph. Whitaker recalls Quaestio 1 (which books are canonical; the Papists' addition of apocrypha and of unwritten traditions, which he will treat elsewhere) and announces Quaestio 2 in two parts: the authentic edition, and versions and vernacular Scripture. He quotes Trent's decree that the old Vulgate be held authentic in public readings, disputations, sermons and expositions and that no one dare reject it, and defines the crux: is the Vulgate authentic, or the Hebrew OT and Greek NT? He reports Melchior Cano's four conclusions drawn from the decree (the Vulgate is to be retained and used to settle questions of faith and morals; no appeal to Hebrew and Greek in disputation; no correction of the Latin from them in matters of faith and morals), the Rheims translators' preference of the Vulgate even over the Greek, Lindanus and Andrada. Against them the Reformed churches hold the Vulgate corrupt and the originals authentic, so that versions are approved only insofar as they agree with the sources. He sets out the order: Hebrew OT, Greek NT, then the Vulgate, its faults and its correction from the sources, where the controversy chiefly lies. The opening word lacks its initial ('E Scripturis' for 'De Scripturis').",
+    "claims": [
+      "Trent decreed the old Latin Vulgate authentic for public use and forbade its rejection.",
+      "The question is whether the Vulgate or the Hebrew and Greek texts are authentic Scripture.",
+      "Catholic writers (Cano, Rheims, Lindanus, Andrada) make the Vulgate the norm, not appealing to or correcting from the originals.",
+      "The Reformed hold the Vulgate corrupt and false; the Hebrew OT and Greek NT are the sincere and authentic Scripture by which all must be decided.",
+      "Versions are to be approved only as they agree with the sources."
+    ],
+    "concepts": [
+      "editio authentica",
+      "Vulgata",
+      "fontes",
+      "traditiones non scriptae",
+      "libri apocryphi",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7360-d1e109"
+      ]
+    }
+  }
+}

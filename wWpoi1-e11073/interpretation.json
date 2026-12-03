@@ -1,0 +1,356 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e11073": {
+    "summary": "Chapter 10 examines thirteen Old Testament passages where the Vulgate's faults, noted by Chemnitz, Calvin, Osiander and others, are defended by Bellarmine, and then lists many further errors in Genesis alone. The passages carry doctrinal weight: Gen 3:15 'ipsa' (the woman, i.e. Mary) instead of 'ipse/ipsum' (the seed, Christ); Gen 6:5 on the wholly evil heart of the unregenerate; Gen 9:6 on the magistrate's sword; Gen 14:18 on Melchizedek's bread and wine as sacrifice of the Mass; Num 36 on marriage within tribes; Ezra 9:8; Job 5:1 on invocation of saints; Prov 16:11; Eccl 9:1 on uncertainty of grace; Sir 5:5 on presumption; Sir 16:15 on merit; Joel 2:13; Mic 5:2. Whitaker argues each time from the Hebrew or Greek, the ancient versions and Catholic scholars (Cajetan, Andrada, Cano), concluding that the Vulgate teems with errors and the originals must be preferred.",
+    "claims": [
+      "The Vulgate contains many errors in the OT, several of which support Roman doctrines.",
+      "Gen 3:15 refers to the seed of the woman, Christ, not to Mary.",
+      "The Vulgate's renderings that support the Mass sacrifice, invocation of saints, uncertainty of grace and merit are mistranslations.",
+      "The Hebrew OT and Greek NT must be preferred to the Vulgate."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "veritas Hebraica",
+      "protevangelium",
+      "sacrificium Missae",
+      "meritum",
+      "certitudo gratiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e11073-d1e109",
+        "wWpoi1-e11073-d1e122",
+        "wWpoi1-e11073-d1e218",
+        "wWpoi1-e11073-d1e309",
+        "wWpoi1-e11073-d1e349",
+        "wWpoi1-e11073-d1e453",
+        "wWpoi1-e11073-d1e512",
+        "wWpoi1-e11073-d1e547",
+        "wWpoi1-e11073-d1e573",
+        "wWpoi1-e11073-d1e584",
+        "wWpoi1-e11073-d1e672",
+        "wWpoi1-e11073-d1e696",
+        "wWpoi1-e11073-d1e729",
+        "wWpoi1-e11073-d1e755",
+        "wWpoi1-e11073-d1e773",
+        "wWpoi1-e11073-d1e797"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, partly garbled: 'Chapter 10, in which certain corrupt places in the vulgate edition of the Old Testament are set out'.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e122": {
+    "summary": "First place, Gen 3:15 'ipsa conteret caput tuum'. Bellarmine finds it not improbable and sees a mystery in the masculine verb with a feminine subject (the woman crushes the serpent through her son), a point dropped in the Sartorius edition. Whitaker: even if all the Fathers read 'ipsa', it must be rejected: the Hebrew reads 'hu', the LXX 'autos', the Chaldee agrees, some Vulgate copies have 'ipse' or 'ipsum', and the sense requires the seed. No woman, not Mary by bearing or believing in Christ, crushes the serpent; Christ alone does. The neglect of this first promise of redemption, on which salvation depends, is culpable. Augustine misread the place; Cyprian, Irenaeus, Leo and Jerome read it of the seed, so either the Vulgate is not Jerome's or Jerome contradicts himself; Cano, Andrada, Cajetan, Clarius and Benedictus concede the error.",
+    "claims": [
+      "Gen 3:15 must read 'ipse' or 'ipsum', referring to the seed of the woman.",
+      "Only Christ crushes the serpent's head, not Mary.",
+      "Catholic scholars themselves concede the Vulgate's error here."
+    ],
+    "concepts": [
+      "protevangelium",
+      "semen mulieris",
+      "Maria",
+      "Christus redemptor",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e218": {
+    "summary": "Second place, Gen 6:5: the Vulgate 'cuncta cogitatio cordis intenta est ad malum' for 'every imagination of his heart only evil every day'. Bellarmine says the sense is the same; Whitaker replies that a translator must keep close to the words, since much lies hidden in the Spirit's words, and here the sense changes: being inclined to evil is less than being evil, and the Spirit condemns the very source of thoughts; the Vulgate adds 'intenta', narrows the 'imagination' to thoughts and omits 'only'. Against Bellarmine's claim that this is hyperbole and does not prove all human works evil, Whitaker says the Lutherans call evil only the works of the unregenerate, that there is no hyperbole (Andrada concedes the heart's first motions are evil), and that Noah's righteousness was given by God, not natural (Jerome).",
+    "claims": [
+      "A translator must keep as close as possible to the words of the Spirit.",
+      "Gen 6:5 teaches that the imaginations of the unregenerate heart are only evil.",
+      "All the works of the unregenerate are evil.",
+      "Noah's righteousness was a gift of God, not natural."
+    ],
+    "concepts": [
+      "peccatum originale",
+      "opera non renatorum",
+      "concupiscentia",
+      "iustitia donata",
+      "translatio verbalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e309": {
+    "summary": "Third place, Gen 9:6, where the Vulgate omits 'by man'. Bellarmine says the sense is complete without it; Whitaker replies the words are emphatic and variously expounded (Cajetan), and their removal destroys those expositions. The truest exposition sees here the sanction of the magistrate's authority: the murderer is to be punished by those who bear the sword, not left to God's vengeance alone.",
+    "claims": [
+      "The omission of 'by man' in Gen 9:6 impoverishes the sense.",
+      "Gen 9:6 establishes the magistrate's authority to punish murder with death."
+    ],
+    "concepts": [
+      "magistratus",
+      "poena capitalis",
+      "omissio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e218"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e349": {
+    "summary": "Fourth place, Gen 14:18, where the Hebrew has neither a verb of offering nor a causal conjunction. Bellarmine objects that the Vulgate has 'protulit' not 'obtulit'; Whitaker notes some copies have 'obtulit', the adversaries use the place for the sacrifice of the Mass, and Melchizedek brought out bread and wine as a king to refresh Abraham's soldiers, not as a priestly sacrifice; Cajetan and Andrada agree, Cajetan noting that 'for he was priest' is a separate clause in Hebrew. Against Bellarmine's argument from Ps 110:4 (Christ a priest after Melchizedek because he offered himself under bread and wine), Hebrews 5–7 explains the comparison without mentioning such a sacrifice; to make it the only point is to insult the Holy Spirit. The opponent's name is garbled ('Ecllatininus').",
+    "claims": [
+      "Melchizedek's bread and wine were royal hospitality, not a sacrifice.",
+      "Gen 14:18 gives no support to the sacrifice of the Mass.",
+      "Hebrews explains Christ's Melchizedekian priesthood without reference to bread and wine."
+    ],
+    "concepts": [
+      "Melchisedech",
+      "sacrificium Missae",
+      "sacerdotium Christi",
+      "typus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e309"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e453": {
+    "summary": "Fifth place, Num 36: the Vulgate makes the law command all men and women to marry within their tribe, whereas Scripture records inter-tribal marriages; the law concerned only heiresses, lest tribal inheritances be mixed. Bellarmine's claim that the Hebrew agrees with the Latin is refuted by Cajetan, who says the clause is not in the Hebrew and lists the translator's additions.",
+    "claims": [
+      "Num 36 restricts only heiresses, not all Israelites, to marriage within their tribe.",
+      "The Vulgate adds to the law what the Hebrew does not contain."
+    ],
+    "concepts": [
+      "lex de haeredibus",
+      "additio",
+      "veritas Hebraica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e349"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e512": {
+    "summary": "Sixth place, Ezra 9:8 'par' for 'paxillus' (a peg), a copyist's error Bellarmine admits; yet the Louvain correctors keep the false reading in the text, though they claim to correct the Vulgate. Should one receive as authentic an edition its own correctors leave so faulty?",
+    "claims": [
+      "The Louvain correctors leave admitted errors in the Vulgate text.",
+      "An edition left so faulty by its own correctors cannot be authentic."
+    ],
+    "concepts": [
+      "errores librariorum",
+      "Lovanienses",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e453"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e547": {
+    "summary": "Seventh place, Job 5:1 'ad aliquem sanctorum convertere', which Bellarmine says Chemnitz ('Remnitius') accused of being twisted to support invocation of saints. Whitaker clarifies that Chemnitz faulted not the translation but the Papists' inference that saints are to be invoked, since 'saints' in Scripture means those who live holily.",
+    "claims": [
+      "Job 5:1 gives no ground for invoking the saints.",
+      "'Saints' in Scripture are those living holily."
+    ],
+    "concepts": [
+      "invocatio sanctorum",
+      "sancti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e512"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e573": {
+    "summary": "Eighth place, Prov 16:11 'lapides saeculi' for 'sacculi' (the stones of the bag), already mentioned; Bellarmine admits 'sacculi' is true and the Vulgate, even in the new Louvain text, false.",
+    "claims": [
+      "The Vulgate reading 'saeculi' in Prov 16:11 is false, as Bellarmine admits."
+    ],
+    "concepts": [
+      "errores librariorum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e547",
+        "wWpoi1-e11073-wWpoi1-de9729-d1e774"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e584": {
+    "summary": "Ninth place, Eccl 9:1 'nescit homo utrum amore vel odio dignus sit'. Bellarmine praises the translator for weighing rather than counting words; Whitaker says he did neither: Vatablus, Pagninus, Cajetan and Jerome's other version render it 'man knows neither love nor hatred; all is before them'. The Vulgate sense, that no one knows in this life whether he is in God's love or hatred, is false and contrary to Scripture, which teaches believers to be certain of God's favour and their salvation. Cajetan and Mercerus explain the true sense: from external events one cannot judge whether God loves someone, since all things happen alike to all.",
+    "claims": [
+      "The Vulgate mistranslates Eccl 9:1.",
+      "Believers can be certain of God's favour and their salvation.",
+      "Eccl 9:1 teaches only that God's love or hatred cannot be inferred from outward fortunes."
+    ],
+    "concepts": [
+      "certitudo gratiae",
+      "certitudo salutis",
+      "favor Dei",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e573"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e672": {
+    "summary": "Tenth place, Sir 5:5 'de propitiato peccato noli esse sine metu', a bad rendering of a Greek that forbids sinning more boldly in confidence of forgiveness ('add not sin to sin'). Bellarmine misrepresents the Protestants as teaching that man should be secure of pardon; they approve no carnal security.",
+    "claims": [
+      "Sir 5:5 warns against presuming on forgiveness in order to sin.",
+      "Protestants do not approve carnal security."
+    ],
+    "concepts": [
+      "securitas",
+      "remissio peccatorum",
+      "praesumptio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e584"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e696": {
+    "summary": "Eleventh place, Sir 16:15 'misericordia faciet locum unicuique secundum meritum operum suorum', where the Greek says 'make room for all almsgiving; each will find according to his works'. Whence 'merit'? Bellarmine's claim that 'kata erga' means 'according to the merits of works' is baseless; one who cannot distinguish works from merit of works has little Greek or theology; Scripture promises reward to works, but to the merits of works only death.",
+    "claims": [
+      "Sir 16:15 in Greek speaks of works, not merit.",
+      "Reward is promised to works, but no reward to the merit of works save death."
+    ],
+    "concepts": [
+      "meritum",
+      "opera",
+      "merces",
+      "eleemosyna"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e672"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e729": {
+    "summary": "Twelfth place, Joel 2:13 'praestabilis super malitia', which Bellarmine glosses as 'excellent in mercy' or 'too good to be overcome by malice'; Whitaker calls it obscure and barbarous: the prophet means that God repents of the evil he had decreed against the people.",
+    "claims": [
+      "The Vulgate rendering of Joel 2:13 is obscure and barbarous."
+    ],
+    "concepts": [
+      "misericordia Dei",
+      "barbarismus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e696"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e755": {
+    "summary": "Thirteenth place, Mic 5:2 'parvula es in millibus Iuda', which Osiander would render 'it is little that you should be among the thousands'. Whitaker supports Osiander, since Matthew 2:6 quotes 'by no means least'.",
+    "claims": [
+      "Mic 5:2 is better rendered as Matthew quotes it."
+    ],
+    "concepts": [
+      "citatio Novi Testamenti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e729"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e773": {
+    "summary": "Concludes the review of Bellarmine's defence: only a partisan would think it successful; these faults alone show the Vulgate not pure enough to be held authentic, and there are innumerable others, which Whitaker will now illustrate.",
+    "claims": [
+      "Bellarmine's defence of the Vulgate fails.",
+      "The Vulgate's errors are innumerable."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e755"
+      ]
+    }
+  },
+  "wWpoi1-e11073-d1e797": {
+    "summary": "Runs through Genesis to list further Vulgate errors against the Hebrew: omissions (1:30 'all green herbs', distinguishing human from animal food; 39:6; the end of ch. 49, a verse on the field and cave bought from the sons of Heth), mistranslations ('paradisum voluptatis a principio' for 'garden in Eden eastward'; 4:13 'ut veniam merear', where nothing signifies merit; 4:26 'iste' for 'then'; 6:3; 21:9 Ishmael 'played with' rather than mocked Isaac, against Gal 4; 25:34 Esau despising the sale rather than the birthright; 36:24 'hot springs' for mules; 37:2; 38:5 Chezib; 38:12 Hirah 'shepherd' for 'friend'; 41:45; 49:11, 22, 24 reversed in sense), wrong numbers (8:4; 11:13 Arphaxad 303 for 403; 37:2 Joseph sixteen for seventeen), and places where the Vulgate follows the LXX rather than the Hebrew. He has deliberately passed over much; the other books are no better, and someone should write a separate book on the Vulgate's errors. The Latin teems with errors such as the adversaries have not found one of in the sources, as some Catholic leaders admit; so the Hebrew OT and Greek NT must be preferred. Several chapter references are wrong in the text (e.g. 'Gen. 49. 5' for Gen 40:5, 'Gen. cap. 28. v. vltimo' for Gen 25:34).",
+    "claims": [
+      "The Vulgate of Genesis contains many omissions, additions, mistranslations and wrong numbers.",
+      "The Vulgate often follows the LXX instead of the Hebrew.",
+      "Gen 4:13 contains no notion of merit.",
+      "The Hebrew OT and Greek NT are to be preferred to the Vulgate."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "veritas Hebraica",
+      "Septuaginta",
+      "meritum",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e11073-d1e773"
+      ]
+    }
+  }
+}

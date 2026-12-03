@@ -1,0 +1,321 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:48:04Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de1627": {
+    "summary": "Preliminary chapter, before the dispute proper, cataloguing heretics who removed certain and undoubted books from the canon, so as to separate the Protestant position from theirs. Whitaker surveys, chiefly from Irenaeus, Epiphanius, Philastrius, Augustine, Tertullian and Jerome, those who rejected the Old Testament wholly or partly (Sadducees, Simon, Manichees, Saturninus, Marcion, Cerdonians, Severians, Ptolemaeans, rejecters of the Psalms, of Ecclesiastes and the Song, of Job, Porphyry against Daniel) and the New Testament wholly or partly (Manichees, Cerdon and Marcion, Valentinians, Alogi, Ebionites, Severians, Marcionites, deniers of Philemon), defending the contested books along the way with arguments from their content and from other Scripture. He then condemns the Schwenckfeldians and Libertines who despise Scripture in favour of the inner Spirit, and finally rejects the opinion, entertained by Erasmus, Jerome (as Erasmus read him) and Melchior Cano, that the sacred writers could err even in small matters of memory, insisting with Augustine that admitting any error in Scripture would overthrow its whole authority since the Holy Spirit dictated what they wrote.",
+    "claims": [
+      "Many ancient heretics impiously removed certain canonical books from the canon, and Protestants condemn them.",
+      "The disputed canonical books (Ecclesiastes, Song of Songs, Job, Daniel, Philemon) are vindicated by their content and by the testimony of other Scripture.",
+      "Those who set the inner Spirit against Scripture are condemned by Scripture itself.",
+      "The sacred writers could not err in anything, even through lapse of memory, because the Holy Spirit dictated what they wrote.",
+      "Admitting even the slightest error in Scripture would destroy its authority."
+    ],
+    "concepts": [
+      "heresy",
+      "mutilation of the canon",
+      "Marcionism",
+      "Manichaeism",
+      "spiritualism",
+      "inerrancy of Scripture",
+      "inspiration",
+      "dictation by the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de1627-d1e109",
+        "wWpoi1-de1627-d1e118",
+        "wWpoi1-de1627-d1e138",
+        "wWpoi1-de1627-d1e191",
+        "wWpoi1-de1627-d1e199",
+        "wWpoi1-de1627-d1e212",
+        "wWpoi1-de1627-d1e306",
+        "wWpoi1-de1627-d1e391",
+        "wWpoi1-de1627-d1e400",
+        "wWpoi1-de1627-d1e424",
+        "wWpoi1-de1627-d1e432",
+        "wWpoi1-de1627-d1e489",
+        "wWpoi1-de1627-d1e531"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph: 'Caput tertium, on heretics who were sacrilegious against the sacred and canonical Scriptures.'",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e118": {
+    "summary": "Introduces the chapter as a digression before the main dispute: Whitaker will briefly censure the madness of ancient heretics who removed certain, undoubted Scriptures from the canon, listing only the more notable of the many recorded by Irenaeus, Tertullian, Epiphanius and Augustine. The function is to distinguish the Protestant rejection of the apocrypha from heretical mutilation of the true canon.",
+    "claims": [
+      "Before the main dispute it is necessary to censure heretics who removed undoubted Scriptures from the canon."
+    ],
+    "concepts": [
+      "heresy",
+      "mutilation of the canon",
+      "digression"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1436-d1e209"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e138": {
+    "summary": "Lists heretics who rejected the Old Testament wholly or in part: the Sadducees, who accepted only the five books of Moses (which explains why Christ refuted them from Moses in Matt. 22); Simon, who said the prophets need not be heeded; the Manichees, who rejected the whole Old Testament as from an evil god; Saturninus; Marcion, who reviled the God of the Law and Prophets and claimed Christ came to abolish them, refuted by Christ's own words in Matt. 5:17; and, per Augustine and Guido the Carmelite, the Cerdonians, Severians and Albanenses. Epiphanius and Augustine (against Faustus and the Adversary of the Law and Prophets) are cited as refuting this heresy.",
+    "claims": [
+      "The Sadducees received only the Pentateuch, which is why Christ refuted them from Moses.",
+      "The dualist rejection of the Old Testament as the work of an evil god is impious.",
+      "Christ's statement that he came not to abolish but to fulfil the Law and Prophets refutes Marcion."
+    ],
+    "concepts": [
+      "rejection of the Old Testament",
+      "dualism",
+      "Marcionism",
+      "Manichaeism",
+      "Sadducees",
+      "continuity of the Testaments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e191": {
+    "summary": "Brief entry in the catalogue: the Ptolemaeans condemned the books of Moses, according to Epiphanius.",
+    "claims": [
+      "The Ptolemaeans rejected the books of Moses."
+    ],
+    "concepts": [
+      "rejection of the Pentateuch",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e138"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e199": {
+    "summary": "Records that the Nicolaitans and Gnostics expelled the Psalms from the canon (Philastrius), a heresy which Whitaker says the Anabaptists have renewed; all of these are refuted by the clear authority of the New Testament, which uses the Psalms.",
+    "claims": [
+      "The Psalms were rejected by Nicolaitans and Gnostics and, in Whitaker's day, by Anabaptists.",
+      "The New Testament's authority refutes those who reject the Psalms."
+    ],
+    "concepts": [
+      "Psalms",
+      "Anabaptists",
+      "Gnosticism",
+      "New Testament testimony to the Old"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e138"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e212": {
+    "summary": "Defends Ecclesiastes and the Song of Songs, which many once rejected (Philastrius) because the former seemed to invite to pleasure and the latter to narrate love talk between Solomon and Pharaoh's daughter. Whitaker argues from content: Ecclesiastes deters from worldly pleasure ('vanity of vanities') and concludes that happiness lies in fearing God and keeping his commandments, a prophet's not an Epicurean's teaching. The Song's monstrous similes (bride compared to Pharaoh's cavalry, Carmel, a tower, an army) cannot fit a human wife, so it must refer mystically to the Church as bride of Christ. The absence of God's name is no objection, since equivalent names (shepherd, brother, friend, beloved, bridegroom) designate Christ, true God. He dismisses the Anabaptists' contempt for the book and refuses to excuse Castellio if he called it a mere conversation between Solomon and a mistress.",
+    "claims": [
+      "Ecclesiastes deters from worldly pleasure and places happiness in true piety, so its teaching is prophetic.",
+      "The imagery of the Song of Songs is unfit for a human spouse and must be read of Christ and the Church.",
+      "The absence of God's name from the Song does not argue against its canonicity, since names like Bridegroom designate Christ, who is true God.",
+      "Castellio's reading of the Song as a merely human love dialogue is inexcusable."
+    ],
+    "concepts": [
+      "Ecclesiastes",
+      "Song of Songs",
+      "allegorical interpretation",
+      "Christ and the Church",
+      "internal criteria of canonicity",
+      "Castellio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e138"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e306": {
+    "summary": "A composite paragraph. (1) Job: Anabaptists reportedly mock the book as a Hebrew tragicomedy, apparently learned from Talmudic rabbis who deny Job existed; Whitaker refutes them by Ezek. 14:14 (Noah, Daniel, Job), Paul's citation of Job 5:13 in 1 Cor. 3:19, and James 5:11, concluding that the history is true and the book canonical. (2) Daniel: Porphyry's attribution of the book to a later Daniel of Antiochus Epiphanes' time is dismissed as the calumny of a scoffer refuted by Eusebius, Apollinaris and Methodius (Jerome). (3) Transitioning to the New Testament, he notes the Manichees' charge that apostolic books are full of lies (refuted by Augustine against Faustus), and Cerdon and Marcion, who accepted only a mutilated Luke and some Pauline letters and rejected Acts and the Apocalypse (Tertullian). The paragraph ends in an OCR fragment ('sustulerunt:e').",
+    "claims": [
+      "Job was a real man and the book of Job is canonical, as Ezekiel, Paul and James attest.",
+      "Porphyry's late dating of Daniel is the calumny of an enemy of all Scripture and has been refuted.",
+      "Heretics such as the Manichees, Cerdon and Marcion attacked the New Testament as well as the Old."
+    ],
+    "concepts": [
+      "Job",
+      "Daniel",
+      "Porphyry",
+      "historicity",
+      "inner-biblical testimony",
+      "Marcion",
+      "Cerdon",
+      "rejection of the New Testament"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e138",
+        "wWpoi1-de1627-d1e391"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e391": {
+    "summary": "Records that the Valentinians admitted only the Gospel of John (Irenaeus), and rejects as entirely false the Papists' claim that Luther did the same.",
+    "claims": [
+      "The Valentinians received only John's Gospel.",
+      "The Papist charge that Luther received only John's Gospel is false."
+    ],
+    "concepts": [
+      "Valentinians",
+      "Gospel of John",
+      "Luther",
+      "polemical calumny"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e306"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e400": {
+    "summary": "Records the opposite error: a sect that rejected all of John's writings because they would not acknowledge as God the Logos John proclaims (Epiphanius' name for them, rendered by the OCR 'Sadogiani', evidently the Alogi), and the Ebionites, who used only Matthew's Gospel and rejected Paul as an apostate from the Law (Irenaeus).",
+    "claims": [
+      "The Alogi rejected John's writings because they denied the divinity of the Logos.",
+      "The Ebionites used only Matthew and rejected Paul."
+    ],
+    "concepts": [
+      "Alogi",
+      "Logos",
+      "Ebionites",
+      "rejection of Paul"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e391"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e424": {
+    "summary": "Brief catalogue entry: the Severians held the Acts of the Apostles in no account (Eusebius).",
+    "claims": [
+      "The Severians rejected Acts."
+    ],
+    "concepts": [
+      "Acts of the Apostles",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e400"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e432": {
+    "summary": "Records that the Marcionites rejected both letters to Timothy, Titus and Hebrews (Epiphanius), and that some once denied Philemon's canonicity (Chrysostom, Jerome) on the ground that the apostle did not always speak with Christ speaking in him and that this letter contained nothing worthy of apostolic authority or useful. Following Chrysostom, Whitaker lists four lessons the letter teaches (care for the lowliest, not despairing of slaves, not separating a slave from his master under pretext of religion, not being ashamed of good servants) and concludes that, being by Paul and of excellent doctrine, it cannot be rejected. He closes the catalogue, declining to list others who rejected or doubted parts of the New Testament. The paragraph ends in stray characters ('iui').",
+    "claims": [
+      "The Marcionites rejected the Pastoral Epistles and Hebrews.",
+      "Philemon is canonical because it was written by Paul and contains excellent and useful doctrine.",
+      "The view that apostles sometimes wrote merely by human spirit is used to justify rejecting books and is mistaken."
+    ],
+    "concepts": [
+      "Pastoral Epistles",
+      "Hebrews",
+      "Philemon",
+      "apostolic authority",
+      "utility of Scripture",
+      "inspiration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e424",
+        "wWpoi1-de1627-d1e531"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e489": {
+    "summary": "Condemns as worse than all these the Schwenckfeldians and Libertines, who despise all Scripture and teach attention to what the Spirit says inwardly rather than what Scripture says; Whitaker cites Hosius' report of their sayings (Scripture is a creature and a 'beggarly element', labour on it is vain). This monstrous heresy is condemned by many Scriptures: John 5:39, Rom. 15:4, 2 Tim. 3:16, and countless others, and Protestant theologians have written much against it. The paragraph aligns the Reformed position with Scripture against both Rome and radical spiritualism.",
+    "claims": [
+      "The Schwenckfeldians and Libertines are worse than the ancient heretics because they despise all Scripture.",
+      "Setting the inner Spirit against Scripture is a heresy condemned by Scripture itself.",
+      "Scripture is divinely inspired and useful for doctrine, reproof and instruction."
+    ],
+    "concepts": [
+      "spiritualism",
+      "inner word",
+      "Schwenckfeld",
+      "Libertines",
+      "inspiration",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-de1627-d1e531": {
+    "summary": "Rejects the opinion that the sacred writers erred in some places. Augustine defended that all falsity, even through forgetfulness, is absent from the Evangelists; Jerome erred if he held, as Erasmus thought, that Evangelists could slip in memory; and Erasmus himself held it neither impious nor absurd that Matthew wrote Jeremiah for Zechariah (Matt. 27). Whitaker answers that the writers wrote as moved by the Holy Spirit (2 Pet. 1:21; 2 Tim. 3:16) and since no infirmity befalls the Spirit they could not err; with Augustine to Jerome, admitting the slightest lie would undermine all authority; what the Spirit dictated to apostles and evangelists bears the same 'Thus says the Lord' as the prophets. He rejects Melchior Cano's solution to Stephen's speech (Acts 7:16) that Stephen erred but Luke reported faithfully, since Stephen too spoke by the Spirit and Luke would be culpable for not correcting him, and he distances himself from Jerome's remark that apostles used popular testimonies loosely.",
+    "claims": [
+      "The sacred writers could not err even through lapse of memory, because they wrote as moved by the Holy Spirit.",
+      "If any falsehood, however small, were admitted in Scripture, its whole authority would be undermined.",
+      "The Holy Spirit dictated what the apostles and evangelists wrote, so their writings have prophetic authority.",
+      "Cano's claim that Stephen erred while Luke reported him faithfully fails, since Stephen spoke by the Spirit and Luke would have had to correct him."
+    ],
+    "concepts": [
+      "inerrancy of Scripture",
+      "inspiration",
+      "dictation",
+      "Holy Spirit",
+      "harmonization",
+      "Erasmus",
+      "Melchior Cano"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e489"
+      ]
+    }
+  }
+}

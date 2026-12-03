@@ -1,0 +1,81 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e21435": {
+    "summary": "The eighth chapter answers Stapleton's sixth argument, Augustine's 'I would not believe the Gospel unless the authority of the catholic Church moved me' (Contra epistolam fundamenti 5). With Calvin, Musculus and Peter Martyr, Whitaker reads it as Augustine speaking of himself as a Manichee, and the context confirms it; he refutes Stapleton's six reasons for reading it of Augustine the catholic believer. Augustine elsewhere says believers understand by God illuminating the mind within, and he values the truth of doctrine above the Church's name. Being moved by the Church differs from being persuaded, as the Samaritans first came to Christ on the woman's word and then believed because they heard him. Even Driedo and Bellarmine read the text so that it gives the Church only the role of proposing the Gospel, not of being the first foundation of faith.",
+    "claims": [
+      "Augustine's dictum refers to himself as a Manichee being brought to faith by the Church's voice.",
+      "Believers believe not only on the Church's authority but through God illuminating the mind within.",
+      "Augustine valued the constant truth of doctrine above the name of the Church and the consent of nations.",
+      "Being moved by the Church to receive Scripture differs from being inwardly persuaded of it.",
+      "The Church proposes the Gospel but is not the first foundation of faith."
+    ],
+    "concepts": [
+      "Augustine",
+      "authority of the Church",
+      "Manichees",
+      "conversion",
+      "compulsion and persuasion",
+      "internal testimony of the Holy Spirit",
+      "foundation of faith"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e21435-d1e109",
+        "wWpoi1-e21435-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled: 'Caput VIII, de Adversariorum argumento sexto' (on the opponents' sixth argument).",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e116": {
+    "summary": "Stapleton's sixth argument rests on Augustine's dictum 'I would not believe the Gospel unless the authority of the catholic Church moved me', which Stapleton says tormented the Protestants and which every Papist quotes. With Calvin (Institutes 1.7), Musculus and Peter Martyr, Whitaker holds that Augustine speaks of himself as a Manichee ('I would not have believed'), as the surrounding words show ('What would you do with someone who says, I do not believe?'; 'If I obeyed those who said, Believe the Gospel...'). He answers Stapleton's six reasons for reading it of the catholic Augustine: Augustine was an heretic not obstinate but eager for truth, open to the true Church's authority; he describes the Church as he now sees it; unbelievers can be brought to faith by preaching; the necessity of believing Acts holds whether he speaks as Manichee or catholic; though as bishop Augustine was held in the Church by its name and the consent of nations, he valued the truth of doctrine more and would leave for it; and it contradicts Augustine (believers understand with God illuminating the mind within) and reason (believers have the Spirit, whose authority exceeds the Church's) to say a believer believes only on the Church's authority. Being moved differs from being persuaded: the Samaritans came to Christ on the woman's testimony but then believed because they heard him (John 4:42). Driedo applies the dictum only to the apostolic Church (now the Church is known by the Gospel), and Bellarmine's manuscript lectures say the Church is the cause proposing the Gospel, not the first foundation of faith; neither supports the claim that canonical books are distinguished only by the Church's authority.",
+    "claims": [
+      "Augustine's dictum describes his conversion from Manicheism through the Church's voice.",
+      "A sincere heretic eager for truth can be moved by the authority of the true Church.",
+      "Augustine valued the truth of doctrine above the Church's name and the consent of peoples.",
+      "Believers are held in faith by the Spirit's authority, which is greater than the Church's.",
+      "The Church's authority first moves us to acknowledge Scripture; reading it with the Spirit's inward persuasion produces true faith.",
+      "Driedo and Bellarmine concede that the Church proposes the Gospel but is not the foundation of faith.",
+      "Now the Gospel is the true mark of the Church, rather than the Church the warrant for the Gospel."
+    ],
+    "concepts": [
+      "Augustine",
+      "Contra epistolam fundamenti",
+      "Manichees",
+      "conversion",
+      "compulsion and persuasion",
+      "internal testimony of the Holy Spirit",
+      "marks of the Church",
+      "foundation of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e109",
+        "wWpoi1-e21177-d1e272",
+        "wWpoi1-e21177-d1e141"
+      ]
+    }
+  }
+}

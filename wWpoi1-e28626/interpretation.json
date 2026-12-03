@@ -1,0 +1,181 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e28626": {
+    "summary": "Reply to the Roman arguments from the Old Testament. Whitaker takes Bellarmine as his opponent and lists his four arguments (Old Testament, New Testament, the practice of the Church with the Fathers, reason), then answers the seven Old Testament texts: Moses as supreme judge (Exodus 18), the judge and priest of Deuteronomy 17, the 'one shepherd' of Ecclesiastes 12, 'ask the priests' (Haggai 2), the priest's lips keeping knowledge (Malachi 2), the prophets following their own spirit (Ezekiel 13), and Jehoshaphat's separation of royal and priestly offices (2 Chronicles 19). His recurring answers: Moses' office was extraordinary and typical, not successive; the priestly judgement was conditional on judging according to the law and concerned the external settling of legal disputes, not a perpetual authority to interpret all Scripture; the one shepherd is God or Christ; priests have ministry, not authority, and are many; Malachi states a duty, not a promise; Protestants do not appeal to a private spirit but to the Spirit speaking in Scripture; and ending disputes is different from interpreting Scripture.",
+    "claims": [
+      "None of the Old Testament texts establishes a supreme human judge with authority to interpret Scripture.",
+      "The priestly judgement of Deuteronomy 17 was conditional on judging according to the law.",
+      "Settling external disputes is different from interpreting Scripture.",
+      "Protestants appeal not to a private spirit but to the Spirit speaking in Scripture."
+    ],
+    "concepts": [
+      "supreme judge",
+      "papal authority",
+      "Old Testament priesthood",
+      "judging according to the law",
+      "private spirit",
+      "Vulgate",
+      "Hebrew text"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e28626-d1e109",
+        "wWpoi1-e28626-d1e122",
+        "wWpoi1-e28626-d1e539",
+        "wWpoi1-e28626-d1e604",
+        "wWpoi1-e28626-d1e631",
+        "wWpoi1-e28626-d1e666",
+        "wWpoi1-e28626-d1e686"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e109": {
+    "summary": "Rubric paragraph for chapter 4: 'Argumenta Adversariorum ex vetere Testamento sumpta' followed by a garbled word (presumably 'refutantur' or similar). Announces the reply to the Roman arguments from the Old Testament.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e28626-d1e122": {
+    "summary": "Reply to Bellarmine's first two Old Testament texts. Bellarmine's four arguments are listed. (1) Exodus 18: Moses as supreme judge reserving hard cases. Whitaker answers in six points: Moses was an extraordinary prophet with divine credentials the Pope lacks; from judges in each commonwealth or ministers in each church no inference to one judge of the universal Church holds (it would equally prove one supreme civil judge); the claim would suit Aaron, the ordinary priest whose successors were often idolaters, not Moses, who after Aaron's consecration was no priest (Psalm 99:6 explained); Bellarmine's analogy of Moses and the apostles as extraordinary versus Aaron and Peter as ordinary is rejected with Jerome and Cyprian on the equality of the apostles; an extraordinary authority cannot ground an ordinary one; Moses may have typified Christ, and arguments from types fail; and two supreme judges or a priest greater than the high priest is impossible. (2) Deuteronomy 17:8-13: Whitaker denies sending people to private spirits. The command was conditional (to do as the priest teaches according to the law), which he defends against Bellarmine from the Hebrew; the verse concerns civil disputes 'between blood and blood', the Vulgate's 'ex decreto iudicis' mistranslates a disjunctive 'or the judge', as Cajetan and Oleaster admit; and the text concerns the external ending of legal disputes, not a perpetual right to interpret all Scripture, since God reserved judgement in religion to himself.",
+    "claims": [
+      "Moses' extraordinary office cannot ground an ordinary papal authority.",
+      "From particular judges no argument follows to one judge of the universal Church.",
+      "All bishops succeed the apostles equally, not Peter alone.",
+      "Arguments from types are not valid.",
+      "The priest of Deuteronomy 17 was to be obeyed only when judging according to the law.",
+      "The Vulgate's rendering of Deuteronomy 17:12 corrupts a disjunctive 'or the judge'.",
+      "Deuteronomy 17 concerns ending external disputes, not interpreting Scripture."
+    ],
+    "concepts": [
+      "supreme judge",
+      "Moses",
+      "Aaronic priesthood",
+      "succession",
+      "type",
+      "conditional obedience",
+      "Vulgate",
+      "Hebrew text",
+      "civil and ecclesiastical judgement"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e109",
+        "wWpoi1-e28181-d1e506"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e539": {
+    "summary": "Third Old Testament text: Ecclesiastes 12:11-12, the words of the wise given 'by one shepherd'. Bellarmine argues that one must rest in the sentence of the supreme shepherd with the counsel of the wise, all the more for the New Testament priest. Whitaker explains the verse: heavenly doctrine goads and fixes us like nails, and the one shepherd is neither the Pope nor an Old Testament priest but God or Christ, as Salonius and Jerome read it (with Vatablus and Mercerus naming the Spirit or Christ). The only priest of the New Testament is Christ, and no promise was ever made to the Pope.",
+    "claims": [
+      "The 'one shepherd' of Ecclesiastes 12 is God or Christ, not a priest or the Pope.",
+      "Christ is the only priest of the New Testament.",
+      "No promise of authority was ever made to the Pope."
+    ],
+    "concepts": [
+      "one shepherd",
+      "Christ as sole high priest",
+      "promise"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e604": {
+    "summary": "Fourth text: Haggai 2:11, 'ask the priests concerning the law'. Whitaker grants that ministers and doctors must be asked and must answer, but it does not follow that they may define as they please: they must answer according to the law, so authority belongs to the law and theirs is only ministry. Moreover the plural 'priests' implies many judges, not one supreme judge.",
+    "claims": [
+      "Ministers must answer questions according to the law.",
+      "Authority belongs to the law; the priests have only ministry.",
+      "The plural 'priests' tells against a single supreme judge."
+    ],
+    "concepts": [
+      "ministry and authority",
+      "law",
+      "priesthood"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e631": {
+    "summary": "Fifth text: Malachi 2:7, 'the lips of the priest shall keep knowledge'. Whitaker answers that this states what priests ought to be, not what they will always be: a precept, not a promise, so the argument commits the fallacy of figure of speech. The next verse rebukes the priests for departing from the way and causing many to stumble, and Hosea 4:6 and 5:1 condemn the priests of their day; how much more the Papist clergy. The paragraph breaks off mid-sentence ('vocat Deus sacerdotes illius temporis, laqueos,'), apparently truncated in the transcription.",
+    "claims": [
+      "Malachi 2:7 is a precept about what priests should be, not a promise of what they will be.",
+      "Inferring a promise from a precept is a fallacy of figure of speech.",
+      "Scripture itself rebukes the priests of the old covenant for ignorance and error."
+    ],
+    "concepts": [
+      "precept and promise",
+      "fallacy of figure of speech",
+      "priesthood"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e666": {
+    "summary": "Sixth text, which Bellarmine cited but left out of the printed edition: Ezekiel 13:3, woe to the foolish prophets who follow their own spirit. Whitaker agrees that no one should follow his own private spirit, but following Scripture and the Spirit of God speaking publicly in Scripture is not following a private spirit.",
+    "claims": [
+      "No one should follow a private spirit in interpreting Scripture.",
+      "Following the Spirit speaking publicly in Scripture is not following a private spirit."
+    ],
+    "concepts": [
+      "private spirit",
+      "Spirit speaking in Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e28626-d1e686": {
+    "summary": "Seventh and last Old Testament text: 2 Chronicles 19:10-11, where Jehoshaphat sets Zebadiah over civil matters and the high priest Amariah over the things of God. Whitaker grants that royal and priestly offices are distinct and not to be confused, and repeats his answer to Deuteronomy 17: there must be judges of disputes, ecclesiastical ones decided by the minister from divine law and civil ones by the magistrate from civil law, but ending disputes is one thing and interpreting Scripture another. This closes the reply to Bellarmine's first argument.",
+    "claims": [
+      "Royal and priestly offices are distinct.",
+      "Ecclesiastical disputes are to be decided from divine law by ministers, civil ones by magistrates.",
+      "Settling disputes is distinct from interpreting Scripture."
+    ],
+    "concepts": [
+      "civil and ecclesiastical jurisdiction",
+      "judge of disputes",
+      "interpretation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  }
+}

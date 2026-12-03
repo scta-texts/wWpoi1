@@ -1,0 +1,75 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T02:30:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e24875": {
+    "summary": "The second chapter of the fourth question explains why God willed that much in Scripture should be somewhat obscure, drawing on Clement of Alexandria, Augustine and Gregory. Obscurity makes us pray for help, rouses our diligence, prevents boredom, makes hard-won truth more precious, humbles our pride, keeps the mysteries from the profane, draws us from worldly occupations to study Scripture, accustoms us to inner holiness, and preserves the distinction of teachers and learners in the Church. Whitaker stresses that Luther's distinctions from the first chapter answer nearly all the Catholic arguments that follow.",
+    "claims": [
+      "God deliberately left some obscurity in Scripture for our good.",
+      "The obscurity of Scripture serves prayer, diligence, humility and reverence.",
+      "Obscurity preserves the ministry of teachers in the Church."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "divine pedagogy",
+      "providence",
+      "ministry of the word",
+      "humility"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e24875-d1e109",
+        "wWpoi1-e24875-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e24875-d1e109": {
+    "summary": "The printed chapter title, encoded as a paragraph and garbled beyond recovery ('CAPUTTTTTTII' followed by Greek-like characters); only 'Caput II' can be read.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24875-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e24875-d1e116": {
+    "summary": "Whitaker urges that Luther's distinctions be kept in mind, since they answer almost all the Catholic arguments, and before turning to those arguments gives the reasons why God willed that much in Scripture be obscure, as Clement of Alexandria, Augustine (De doctrina christiana 2.6) and Gregory explain. There are nine: to keep us constant in prayer for help in interpreting; to rouse our diligence in reading, meditating and comparing; to prevent the disdain we feel for easy things; to make the sublime truth, found with labour, more precious; to tame our pride and expose our ignorance; to open the mysteries to the holy and pure and not cast them before dogs and swine, like gems that Aesop's cock despised; to draw us from external business to the study of Scripture; to accustom us to inward holiness of thought, since profane minds read without fruit; and to keep in the Church a distinction of teachers and learners, preserving the honour of Scripture and the divinely instituted ministry. This was the wisdom by which the Spirit 'tempered' the Scriptures, as Augustine says.",
+    "claims": [
+      "Luther's distinctions dissolve nearly all the Catholic arguments on obscurity.",
+      "Obscurity in Scripture moves us to pray for God's help in understanding it.",
+      "Difficulty stirs diligence and makes truth more highly valued.",
+      "Obscurity humbles human pride and exposes ignorance.",
+      "The mysteries of Scripture are open to the pure and closed to the profane.",
+      "Only those who bring holy and pure minds read Scripture with fruit.",
+      "God left obscurity so that the Church would have teachers and learners and the ministry would be honoured."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "divine pedagogy",
+      "prayer",
+      "diligence",
+      "humility",
+      "mysteries",
+      "ministry of the word",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e24381-d1e329"
+      ]
+    }
+  }
+}

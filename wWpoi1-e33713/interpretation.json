@@ -1,0 +1,168 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e33713": {
+    "summary": "Conclusion of the question: these means must be used because Scripture interprets itself, which it does, if not everywhere without doubt, then in most places and in the chief articles of faith. Whitaker gives examples of Scripture explaining itself on the spot (Isaiah 51, Genesis 15 and 11, the second commandment, Deuteronomy 7, Isaiah 1 and 53, John 6, 1 Corinthians 5, Ephesians 5 on 'mystery') and in other places (Exodus 3 by Isaiah 44 and 48; Christ refuting the devil, the Pharisees on divorce and the Sadducees from Scripture; Paul expounding the Old Testament), and then patristic and even Roman authorities for interpreting Scripture by Scripture: Basil, Irenaeus, Origen, Tertullian, Hilary, Ambrose, Chrysostom, Cyril, above all Augustine's De doctrina christiana, Jerome, Gerson, Steuchus, Theodoret and Oleaster. None of them names the Roman bishop as Scripture's interpreter.",
+    "claims": [
+      "Scripture interprets itself, clearly in most places and in the chief articles of faith.",
+      "Scripture explains obscure sayings either immediately or in other places.",
+      "Since Scripture interprets itself, the means of comparing and weighing passages must be used.",
+      "The Fathers and even Roman authors teach that Scripture is interpreted by Scripture.",
+      "No Father names the Roman bishop as the interpreter of Scripture."
+    ],
+    "concepts": [
+      "Scripture as its own interpreter",
+      "collation of passages",
+      "context",
+      "clarity of Scripture",
+      "patristic testimony",
+      "Augustine, De doctrina christiana"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e33713-d1e109",
+        "wWpoi1-e33713-d1e116",
+        "wWpoi1-e33713-d1e255",
+        "wWpoi1-e33713-d1e340",
+        "wWpoi1-e33713-d1e491",
+        "wWpoi1-e33713-d1e541"
+      ]
+    }
+  },
+  "wWpoi1-e33713-d1e109": {
+    "summary": "Rubric paragraph for chapter 13, illegible in the OCR. No content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e33713-d1e116": {
+    "summary": "It remains to show that these means must be used, which follows from Scripture being its own interpreter: those who use other means deny Scripture the right to interpret itself. Scripture interprets itself most clearly, if not in every place beyond doubt, then in most, and in the chief and most necessary heads of faith, sometimes on the spot. Examples: Isaiah 51:1-2 (the rock you were hewn from is Abraham and Sarah); Genesis 15:2-3; Genesis 11:1; the second commandment's appended explanation; Deuteronomy 7:3; Isaiah 1:2-3; Isaiah 53:1 (the arm of the Lord is the gospel); John 6, where Christ explains that the flesh profits nothing and his words are spirit and life, removing the offence by showing he spoke of spiritual eating; 1 Corinthians 5:9-11; Ephesians 5:32, where Paul, foreseeing that some would make marriage a sacrament, adds 'I speak of Christ and the Church'. The Spirit takes care to explain what he says obscurely.",
+    "claims": [
+      "The means must be used because Scripture is its own interpreter.",
+      "Those who use other means deny Scripture the right to interpret itself.",
+      "Scripture interprets itself clearly in most places and in the chief articles of faith.",
+      "Scripture often explains an obscure saying in the same place.",
+      "John 6 speaks of spiritual eating, as Christ himself explains.",
+      "Ephesians 5:32 calls the union of Christ and the Church, not marriage, a mystery."
+    ],
+    "concepts": [
+      "Scripture as its own interpreter",
+      "context",
+      "clarity of Scripture",
+      "spiritual eating",
+      "sacramentality of marriage"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33713-d1e109",
+        "wWpoi1-e32148-d1e446"
+      ]
+    }
+  },
+  "wWpoi1-e33713-d1e255": {
+    "summary": "Scripture also explains in other places what is less clear in one, and sends us from passage to passage so that we embrace its whole body; so passages must be compared. The prophets illuminate Moses and the New Testament opens the Old: 'I am who I am' (Exodus 3) is explained by Isaiah 44 and 48. Christ refuted the devil by Scripture (Matthew 4), the Jews' licence of divorce by interpreting the law from another passage (Matthew 19), and the Sadducees by Scripture (Matthew 22); the apostle constantly expounds Old Testament sentences. If we were not dull of hearing and handled Scripture without arrogance, learning Scripture from Scripture and taking the Spirit as his own best interpreter, we would labour less; following men's changing opinions we invent obscurities and seek light at noon.",
+    "claims": [
+      "Scripture explains obscure passages through other passages.",
+      "The New Testament opens the Old, and the prophets illuminate Moses.",
+      "Christ and the apostles refuted error by interpreting Scripture by Scripture.",
+      "The Holy Spirit is the best interpreter of himself.",
+      "Following human opinions rather than Scripture creates feigned obscurities."
+    ],
+    "concepts": [
+      "collation of passages",
+      "Scripture as its own interpreter",
+      "Old and New Testament",
+      "clarity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33713-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e33713-d1e340": {
+    "summary": "What the Fathers hold on these means. Basil (On the Holy Spirit 1; Shorter Rules 267) teaches that obscure passages are clarified by clear ones elsewhere; Irenaeus (2.47) that parables agree with plain sayings and are explained by them; Origen (Homily 24 on Numbers) that comparing several passages helps; Tertullian appeals to truth to interpret its own Scriptures and says Scripture suffices for itself; Hilary (De Trinitate 9) that meaning is drawn from what precedes and follows; Ambrose and Chrysostom that Paul interprets himself; Cyril that circumstances are to be observed. Above all Augustine in De doctrina christiana, whose plan Whitaker summarizes: charity as the end of Scripture and test of interpretation (book 1); unknown and ambiguous signs (books 2-3); the canon, learning faith and morals from clear passages, then the obscure; grammar, languages and recourse to Hebrew and Greek; the usefulness of the liberal arts and history, with caution; never departing from the rule of faith; and not taking figurative speech properly.",
+    "claims": [
+      "The Fathers teach that obscure passages are to be explained by clear ones.",
+      "Augustine's De doctrina christiana sets out the means of interpretation Protestants use.",
+      "An interpretation that does not build up charity is false.",
+      "Faith and morals are found in the clear passages of Scripture."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "collation of passages",
+      "Augustine, De doctrina christiana",
+      "signs",
+      "rule of faith",
+      "charity",
+      "original languages",
+      "liberal arts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33713-d1e255"
+      ]
+    }
+  },
+  "wWpoi1-e33713-d1e491": {
+    "summary": "Continuing Augustine's rules: distinguish precepts given to all from those for particular persons; not all that Scripture narrates or praises is to be imitated; the clear explains the obscure; then Tyconius's seven rules, called keys to Scripture's secrets. Whitaker finds it remarkable that Augustine, setting out the best method of interpreting, never mentions the Roman bishop as Scripture's certain interpreter. Augustine (83 Questions, q. 69) on circumstances illuminating a passage; Jerome (on Isaiah 19) on Scripture's custom of adding plain words to obscure ones, and (preface to Hosea, to Pammachius) that Scripture is a sealed book only the lion of Judah opens: so Jerome does not recognize the Pope as public interpreter, but bids us pray, 'explain this parable to us'.",
+    "claims": [
+      "Augustine's rules for interpretation never mention the Roman bishop.",
+      "Scripture customarily adds plain sayings to obscure ones.",
+      "Only Christ opens the sealed book of Scripture, to those who pray."
+    ],
+    "concepts": [
+      "Augustine, De doctrina christiana",
+      "Tyconius's rules",
+      "circumstances",
+      "prayer",
+      "papal authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33713-d1e340"
+      ]
+    }
+  },
+  "wWpoi1-e33713-d1e541": {
+    "summary": "Even Roman authors agree. Gerson says Scripture expounds its rules through its own passages, that it is like one copulative proposition whose parts explain each other, and that one passage can expound the others; Agostino Steuco (on Genesis 2) that God left no passage of Scripture that careful weighing cannot interpret; Theodoret that Scripture, when it would explain something great, clarifies itself; and Jerome Oleaster's sixteen canons for reading the Pentateuch all aim at interpreting Scripture by Scripture rather than by external means. With this Whitaker ends the question.",
+    "claims": [
+      "Roman Catholic authors also teach that Scripture interprets itself.",
+      "Every passage of Scripture can be interpreted by careful weighing.",
+      "Scripture is to be interpreted by Scripture, not by external means."
+    ],
+    "concepts": [
+      "Scripture as its own interpreter",
+      "collation of passages",
+      "testimony of adversaries"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e33713-d1e340"
+      ]
+    }
+  }
+}

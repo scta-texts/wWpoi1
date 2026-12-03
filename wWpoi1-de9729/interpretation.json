@@ -1,0 +1,438 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de9729": {
+    "summary": "Chapter 9 gives Whitaker's own arguments that the Vulgate is not authentic Scripture. (1) Jerome, its supposed author, did not think it authentic and admitted departures from the Hebrew; (2) the church did not receive it as authentic even in Gregory's time; (3) Jerome criticised much of it; (4) a translator is not a prophet, so no translation is inspired, and no church can make a human translation authentic and set it above the sources; (5) God would not let his word perish in its inspired languages; (6) the Fathers used no single Latin edition; (7) Trent either made it authentic (by what right?) or declared it so (since when?); (8) its barbarisms are unworthy of the Spirit; (9) the Papists' own admitted uses of the sources (Bellarmine, Cano, the Louvain corrections) show the sources superior; (10) the Hebrew and Greek were authentic for 600 years after Christ, and the Fathers sent Latin readers to the fountains. He refutes Bellarmine's five alleged corruptions of the Hebrew (Isa 9:6, Jer 23:6, Ps 22:17, Ps 19:5, Exod 2) and argues that if the sources are not corrupt they remain authentic. (11) The Vulgate is gravely corrupt, a point he will pursue through Bellarmine's defence of contested passages.",
+    "claims": [
+      "The Vulgate is not authentic Scripture.",
+      "A translation by a non-prophet cannot be inspired or authentic Scripture.",
+      "The church has no authority to make a human translation authentic and prefer it to the sources.",
+      "The Hebrew and Greek sources were held authentic in the church for centuries and are not corrupt.",
+      "The Papists' own admissions show that the Latin must be corrected from the sources, not the reverse.",
+      "Making Scripture authentic amounts to making it canonical, which the church admits it cannot do."
+    ],
+    "concepts": [
+      "editio authentica",
+      "Vulgata",
+      "fontes et rivuli",
+      "inspiratio",
+      "veritas Hebraica",
+      "corruptio textus",
+      "authoritas Ecclesiae"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de9729-d1e109",
+        "wWpoi1-de9729-d1e118",
+        "wWpoi1-de9729-d1e131",
+        "wWpoi1-de9729-d1e183",
+        "wWpoi1-de9729-d1e217",
+        "wWpoi1-de9729-d1e256",
+        "wWpoi1-de9729-d1e402",
+        "wWpoi1-de9729-d1e426",
+        "wWpoi1-de9729-d1e470",
+        "wWpoi1-de9729-d1e505",
+        "wWpoi1-de9729-d1e608",
+        "wWpoi1-de9729-d1e699",
+        "wWpoi1-de9729-d1e741",
+        "wWpoi1-de9729-d1e763",
+        "wWpoi1-de9729-d1e774",
+        "wWpoi1-de9729-d1e1026",
+        "wWpoi1-de9729-d1e1069",
+        "wWpoi1-de9729-d1e1212",
+        "wWpoi1-de9729-d1e1353"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e109": {
+    "summary": "Chapter title encoded as a paragraph, mostly garbled: '[Chapter 9,] in which it is proved that the [vulgate Latin edition] is not authentic Scripture'.",
+    "claims": [],
+    "concepts": [
+      "titulus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e118": {
+    "summary": "Introduces the positive part: Whitaker will now show with true and solid reasons that the Vulgate is not to be held authentic Scripture, keeping to arguments relevant to the case.",
+    "claims": [],
+    "concepts": [
+      "editio authentica",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e131": {
+    "summary": "First argument: Jerome, who on the adversaries' view made or corrected this edition, did not consider it authentic, though it was then much purer. He left readers free to interpret many places otherwise, doubting his own renderings, and sometimes confessed translating against the Hebrew (Jonah 4: 'hedera' after Aquila, though his commentary says the plant is neither ivy nor gourd). Jerome never dreamed the church would take his translation as authentic Scripture; since the adversaries rest its authority on him, they should accept his judgement.",
+    "claims": [
+      "Jerome did not regard his translation as authentic.",
+      "Jerome admitted that some of his renderings departed from the Hebrew."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "editio authentica",
+      "translatio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e183": {
+    "summary": "Second argument: had the edition been made to be authentic, the church would have received it as such at once, by Damasus' authority; but even under Gregory, two centuries later, it did not prevail alone, even at Rome (Gregory's preface to Job). If it was neither produced as authentic nor held authentic when purer, it cannot fairly be required of Protestants now.",
+    "claims": [
+      "The Latin church did not receive Jerome's version as authentic in the early centuries.",
+      "Even at Rome under Gregory it was not the sole version."
+    ],
+    "concepts": [
+      "receptio Ecclesiae",
+      "Gregorius Magnus",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e131"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e217": {
+    "summary": "Third argument: Jerome criticised many renderings in this edition (Hebrew Questions on Genesis, other works), errors still present in it; so he did not think it authentic or even true. The reply that Jerome later approved what he had criticised in his commentaries fails, since the commentaries on the prophets, where he criticises the Vulgate, postdate the version, as his Catalogue shows.",
+    "claims": [
+      "Jerome found many errors in the version now in the Vulgate.",
+      "His commentaries criticising it were written after the version, so he did not later approve it."
+    ],
+    "concepts": [
+      "Hieronymus",
+      "Vulgata",
+      "chronologia operum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e131"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e256": {
+    "summary": "Fourth argument: Jerome was no prophet; as he himself says, it is one thing to be a prophet, another an interpreter. A translation is therefore not authentic and inspired Scripture in itself: the interpreter's office is to translate authentic Scripture, not to make his translation authentic. Jerome could err and did; the Vulgate Psalter differs from his, and parts come from the apostate Theodotion, whom no one will call inspired. To the reply that the church approved Jerome's version: (1) then it approved many errors; (2) the church has no authority to declare any human translation alone authentic and preferable to the sources, since authentic Scripture is God-breathed (2 Tim 3:16) and Jerome's version is not; (3) the church never approved it as authentic before Trent, else so many learned Catholics (Lyra, Paul of Burgos, Armachanus, Valla, Eugubinus, Clarius, Cajetan, Erasmus, Faber, Vives, Lucas of Bruges) would not have criticised it; it was used only because some Latin edition was needed. So for the Papists Jerome has become their Moses, prophets, apostles and Christ. A line is lost where a running head ('CAUTTTTI') interrupts the text ('Nam Scripturam authenti¬ … omnem Scripturam esse θεόπνευστον').",
+    "claims": [
+      "An interpreter is not a prophet; a translation is not inspired Scripture.",
+      "Jerome could and did err in translating.",
+      "Authentic Scripture must be God-breathed, which no translation is.",
+      "The church cannot make a human translation authentic or set it above the sources.",
+      "The church never approved the Vulgate as authentic before Trent.",
+      "Treating Jerome's version as authentic gives Jerome the place of the prophets and apostles."
+    ],
+    "concepts": [
+      "interpres et propheta",
+      "inspiratio",
+      "theopneustia",
+      "authoritas Ecclesiae",
+      "editio authentica",
+      "Theodotion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e217"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e402": {
+    "summary": "Fifth argument: had God let Scripture perish in the Hebrew and Greek in which inspired men first wrote it, he would not have provided for his church and our faith, which arise from the prophetic and apostolic Scriptures; and these can be known as such only by consulting the prophets' and apostles' own writings. Why should God's authentic word perish in its original languages and become authentic in a new one, translated by a non-prophet, and why Latin rather than any other? The paragraph breaks off mid-question ('quam in alia quacunque'), evidently truncated.",
+    "claims": [
+      "God has preserved his word in the languages in which it was first written.",
+      "Faith and the church depend on the prophetic and apostolic writings themselves.",
+      "There is no reason God's word should become authentic in Latin rather than any other translation."
+    ],
+    "concepts": [
+      "providentia",
+      "conservatio Scripturae",
+      "fontes",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e256"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e426": {
+    "summary": "Sixth argument: the Latin Fathers (Tertullian to Bede) did not follow one Latin edition, so there was no single authentic edition for so many ages. If Trent and Andrada justify one authentic edition by the multitude of versions, that reason held much more in Augustine's time, when versions were innumerable.",
+    "claims": [
+      "The Latin Fathers used various Latin versions, none authentic.",
+      "The multiplicity of versions was greater in antiquity, so Trent's rationale fails."
+    ],
+    "concepts": [
+      "Patres Latini",
+      "versiones Latinae",
+      "editio authentica"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e402"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e470": {
+    "summary": "Seventh argument, a dilemma: did Trent make the Vulgate authentic, or only declare it so? (The Papists say the church receives canonical books not to make them canonical but to have them held so.) If it made it authentic, it was not so before, and by what right? By the same right they could make a non-sacred book canonical, which they disclaim. If it declared it, let them say when it began to be authentic, since it was not so originally.",
+    "claims": [
+      "Trent can neither make a translation authentic nor show when it became authentic.",
+      "Making a version authentic would be like making a book canonical, which the church disclaims."
+    ],
+    "concepts": [
+      "Concilium Tridentinum",
+      "editio authentica",
+      "canonicitas",
+      "declaratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e426"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e505": {
+    "summary": "Eighth argument: the Vulgate is often barbarous and full of solecisms (Gen 21:26, Gen 42:13, Ps 67:20, Ps 125:1, Matt 22, Matt 6, Matt 20, Luke 7, Luke 21, John 15, Acts 3, Jas 1), whereas the Greek of the same places is pure and elegant. Whitaker admires the simple style of Scripture, and grants that the sources contain anacolutha and hyperbata, but these occur in the best authors; the Latin barbarisms are unexampled and owe to the translator's fault (Jerome to Paulinus). With Augustine (De doctr. 4.6) he holds the sacred writers both wise and eloquent, with an eloquence fitting divine letters. The text is interrupted by a stray running head ('CAPUTTTTTTTI'), and the Greek is garbled.",
+    "claims": [
+      "The Vulgate abounds in barbarisms and solecisms absent from the sources.",
+      "The Holy Spirit does not speak barbarously; the sacred writers are eloquent in a manner fitting their matter.",
+      "The faults of style belong to the translator, not to Scripture."
+    ],
+    "concepts": [
+      "barbarismus",
+      "eloquentia Scripturae",
+      "stilus Scripturae",
+      "Vulgata",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e470"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e608": {
+    "summary": "Ninth argument: the Papists themselves admit uses of the sources that prove them necessary and more authentic. Bellarmine allows four occasions for recourse to them; the first is copyists' errors in the Latin. Examples: 1 Sam 19:24 'cecinit' for 'cecidit'; Sir 24:41 'Dorix' (Rabanus invents an Armenian river; Louvain reads 'vorax', Bellarmine 'dioryx' from the Greek); Sir 45:6 'cor ad praecepta' corrected to 'coram praecepta' in new missals but not in the Bible; Ps 41 'fontem vivum' for 'fortem'; Deut 29:23 'solis' for 'salis'. The errors stay in the text, corrections only in margins; Cano adds many more. Since the Latin is corrected from the sources and not vice versa, the sources are more authentic.",
+    "claims": [
+      "Catholic authorities admit that the Vulgate must be corrected from the Hebrew and Greek.",
+      "Known errors remain in the Vulgate text with corrections only in the margin.",
+      "What corrects is more authentic than what is corrected."
+    ],
+    "concepts": [
+      "emendatio textus",
+      "fontes",
+      "Vulgata",
+      "errores librariorum",
+      "Lovanienses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e505"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e699": {
+    "summary": "Bellarmine's second occasion: when Latin manuscripts vary and the true reading cannot be fixed. Examples: Josh 5:6 'ut ostenderet' vs 'ut non ostenderet' (the Hebrew has 'not'); Josh 11:19; Luke 1:68 'plebis' for 'plebi'. They admit that their sole authentic edition has false readings correctable from the sources, yet keep them in their Bibles; who then would not trust the sources more?",
+    "claims": [
+      "Variant Latin readings are settled by the sources, which proves their superiority.",
+      "The Papists keep readings in the Vulgate that they admit are false."
+    ],
+    "concepts": [
+      "variae lectiones",
+      "fontes",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e608"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e741": {
+    "summary": "Bellarmine's third occasion: when the Latin is ambiguous. On Luke 2:14 'hominibus bonae voluntatis' Bellarmine rightly takes 'good will' as God's (eudokia); if so, the Rheims translators erred in drawing human free will from the verse.",
+    "claims": [
+      "The Greek resolves ambiguities in the Latin.",
+      "Luke 2:14 speaks of God's good will, not human free will, as Bellarmine concedes against the Rheims annotators."
+    ],
+    "concepts": [
+      "ambiguitas",
+      "eudokia",
+      "liberum arbitrium",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e699"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e763": {
+    "summary": "Bellarmine's fourth occasion: to grasp the force and propriety of words, which extends very widely, since everything is more expressive in the sources than in any translation's streams, a mark of their excellence.",
+    "claims": [
+      "The sources express everything more forcefully than any translation."
+    ],
+    "concepts": [
+      "emphasis",
+      "proprietas verborum",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e741"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e774": {
+    "summary": "Completes the ninth argument with Cano's eight uses of the sources (disputing with infidels, emphasis, finding more senses, idioms, correcting faults, obscure places, Latin ambiguity, words like anathema and maranatha) and argues from their own confession: an edition that is corrupt, ambiguous and unable to convey the Spirit's sense is not authentic; the Vulgate is such; hence the Hebrew and Greek are authentic, to which defenders of the Latin must themselves appeal as to a higher judge. Which reading is authentic, the Louvain text or its margin? Examples of patristic misreadings built on Vulgate errors: Prov 16:11 'lapides saeculi' for 'sacculi'; Wis 12:15 read by Gregory of the Father condemning Christ; Cant 2:17 'Bether' read as 'Bethel' by Gregory and nearly all Latin interpreters. Then, without a break, the tenth argument: what was authentic before and for 600 years after Christ must still be so; the church cannot have lost the prophetic and apostolic Scripture and substituted a translation; making Scripture authentic is making it canonical, which they admit the church cannot do. Jerome (fountains purer than streams; recourse to Greek and Hebrew truth), Damasus, Ambrose, Augustine, Gratian (D.9 c.6) and Vives testify that the Fathers judged translations by the sources. The tenth argument should begin a new paragraph.",
+    "claims": [
+      "By the Papists' own admission the Vulgate lacks what authentic Scripture must have, so the Hebrew and Greek are authentic.",
+      "Latin interpreters for a thousand years built false interpretations on Vulgate errors.",
+      "Scripture authentic before and for six centuries after Christ remains authentic.",
+      "To make a version authentic is to make Scripture canonical, which is beyond the church's power.",
+      "The Fathers held that versions must be examined by the Hebrew and Greek."
+    ],
+    "concepts": [
+      "fontes et rivuli",
+      "editio authentica",
+      "canonicitas",
+      "testimonia Patrum",
+      "veritas Hebraica",
+      "corruptio textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e608",
+        "wWpoi1-de9729-d1e1026"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e1026": {
+    "summary": "Reports the adversaries' rejoinder: what the Fathers said of the sources' authority was true once, but the sources are now impure, so the Latin streams are worth more. Lindanus and Cano call the sources wholly corrupt; others are milder. Neither can support the Vulgate's authority unless they show the sources more corrupt than the Latin everywhere, which no Papist hopes to do. Bellarmine rejects Lindanus and Cano but, not to seem to oppose Trent, asserts some corruption in the sources; Whitaker turns to examine it.",
+    "claims": [
+      "The Vulgate's authority would require the sources to be more corrupt than the Latin, which no one can show.",
+      "Bellarmine rejects the thesis of a wholesale corruption of the sources."
+    ],
+    "concepts": [
+      "corruptio fontium",
+      "Vulgata",
+      "fontes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e774"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e1069": {
+    "summary": "Examines Bellarmine's five alleged corruptions of the Hebrew. (1) Isa 9:6 'vocabitur' vs 'vocabit': no difference in sense (God the Father calls him); the letters allow both; third-person verbs are often impersonal. (2) Jer 23:6 'vocabunt' vs 'vocabit': read so in Jerome's time and by the LXX; the verb can be rendered 'vocabunt'; the sense is fine either way (Tremellius and Junius). (3) Ps 22:17 'ka'ari' (like a lion) for 'karu' (they pierced): the only plausible case, but many Hebrew manuscripts read 'karu' (Andrada, Galatinus, Isaac, the Masoretes), the Masoretes note the double reading, the Chaldee combines both, and Jerome read the present text yet translated 'they bound'; no post-Jerome Jewish corruption. (4) Ps 19:5 'line' vs LXX/Paul 'sound': the LXX and Paul followed the sense (Genebrard). (5) Exod 2 lacks a sentence on Eliezer: here the Latin is corrupt, as its obelus and Cajetan show. Hebrew transliterations are garbled in the OCR.",
+    "claims": [
+      "None of Bellarmine's five passages proves corruption of the Hebrew.",
+      "Ps 22:17 is the only plausible case, and the evidence shows no Jewish falsification.",
+      "In Exod 2 the Latin, not the Hebrew, is corrupt."
+    ],
+    "concepts": [
+      "corruptio fontium",
+      "veritas Hebraica",
+      "Massoretae",
+      "critica textus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e1026"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e1212": {
+    "summary": "Concludes against Bellarmine: nothing in the Hebrew needed correction; even if these faults were granted, it would not follow that the sources are more corrupt than the Latin or that the Latin is authentic, since copyists can err in any book and the Latin has far more faults. Bellarmine has betrayed the papal cause: Trent's decree needs the thesis that the Hebrew is utterly corrupt and the Latin pure, which Lindanus and Cano defend but Bellarmine and Sixtus of Siena reject. Syllogism: if the sources are not authentic, it is because they are corrupt; they are not corrupt; so they are authentic. Not corrupted by the Jews, who were praised as the church's 'librarians', and who would have attacked messianic places, yet these are purer in Hebrew than in Latin (Ps 2:12 'kiss the son' vs 'apprehendite disciplinam'); Isaac and Andrada say the Hebrew gives more testimonies to Christ. Accidental corruption applies equally to the Latin. Why then did Trent not purge the sources rather than prefer the muddy Latin stream?",
+    "claims": [
+      "The sources are authentic because they are not corrupt.",
+      "The Jews did not corrupt the Hebrew; they preserved it faithfully.",
+      "The Hebrew gives stronger testimony to Christ than the Latin.",
+      "Accidental scribal errors no more discredit the sources than the Latin.",
+      "Trent should have purified the sources rather than prefer the Latin."
+    ],
+    "concepts": [
+      "corruptio fontium",
+      "Iudaei capsarii",
+      "fontes",
+      "editio authentica",
+      "Concilium Tridentinum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e1069"
+      ]
+    }
+  },
+  "wWpoi1-de9729-d1e1353": {
+    "summary": "Eleventh argument, the strongest: the Vulgate is evidently corrupt, not by chance copyists' slips but by grave and intolerable faults inherent in the edition, as Valla, Isaac, Erasmus and Clarius showed. Bellarmine, who dared not accuse the sources, labours to defend the Latin against Chemnitz ('Remnitio' in the OCR) and Calvin, but he is his own adversary: given the great discrepancy, either the sources or the Vulgate must be badly corrupt. Whitaker will follow Bellarmine's defence of the Vulgate's faults noted by Chemnitz in the OT, Calvin in the Psalms and others in the NT. The ordinal is misread ('Oudecimum' for 'Undecimum').",
+    "claims": [
+      "The Vulgate is gravely and inherently corrupt.",
+      "Given the discrepancy, either the sources or the Vulgate must be corrupt; Bellarmine cannot defend both."
+    ],
+    "concepts": [
+      "corruptio Vulgatae",
+      "fontes",
+      "Vulgata"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de9729-d1e1212"
+      ]
+    }
+  }
+}

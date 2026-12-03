@@ -1,0 +1,197 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:48:04Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de1265": {
+    "summary": "Opening chapter of the whole first Controversia on Scripture (placed by the EDF under Quaestio 1). Whitaker takes Christ's command 'Scrutamini Scripturas' (John 5:39) as the foundation of the entire controversy with the 'Papists': he shows that the command praises and intensifies the Jews' regard for Scripture and enjoins searching all of it, and then derives from successive aspects of that one command a six-part plan of the controversy: (1) the number of canonical books, (2) versions and vernacular reading, (3) the authority of Scripture (from itself and the Spirit or from the Church), (4) its perspicuity, (5) its interpretation and who has the right to interpret, (6) its perfection and the non-necessity of unwritten traditions. The chapter title is encoded as a paragraph.",
+    "claims": [
+      "The whole controversy about Scripture can be organized under Christ's single command to search the Scriptures.",
+      "Both sides agree Scripture is to be searched; the dispute is over how, by whom, and which writings count as Scripture.",
+      "The controversy divides into six questions: canon, versions, authority, perspicuity, interpretation, perfection."
+    ],
+    "concepts": [
+      "Scrutamini Scripturas",
+      "method of controversy",
+      "canon of Scripture",
+      "authority of Scripture",
+      "perspicuity of Scripture",
+      "interpretation of Scripture",
+      "sufficiency of Scripture",
+      "unwritten traditions"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de1265-d1e109",
+        "wWpoi1-de1265-d1e122",
+        "wWpoi1-de1265-d1e168",
+        "wWpoi1-de1265-d1e207",
+        "wWpoi1-de1265-d1e219",
+        "wWpoi1-de1265-d1e232",
+        "wWpoi1-de1265-d1e241",
+        "wWpoi1-de1265-d1e254"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e109": {
+    "summary": "Chapter title encoded as a paragraph: 'Caput primum, in which this whole controversy is distributed into its particular questions.' It announces the programmatic function of the chapter rather than making an argument.",
+    "claims": [],
+    "concepts": [
+      "chapter rubric",
+      "division of the controversy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e122": {
+    "summary": "Lays the foundation of the controversy in John 5:39. Christ, having been commended by John the Baptist's testimony, appeals to three greater witnesses: his works, the Father who sent him, and the Scriptures. Christ does not rebuke the Jews' high esteem of Scripture as containing eternal life but approves it and urges them on, requiring not casual reading but laborious, persistent investigation like the search for buried treasure. The paragraph thus frames Scripture as Christ's own witness and its diligent study as a dominical command.",
+    "claims": [
+      "Christ names the Scriptures among his witnesses, greater than John the Baptist's testimony.",
+      "Christ approves rather than rebukes the Jews' belief that eternal life is found in the Scriptures.",
+      "The command to 'search' requires diligent, laborious study of Scripture, not mere reading."
+    ],
+    "concepts": [
+      "testimony of Scripture",
+      "witnesses to Christ",
+      "diligent study of Scripture",
+      "Scripture as treasure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e168": {
+    "summary": "Draws from the unrestricted form of the command the conclusion that all Scripture, not selected parts, is to be searched, since all of it testifies to Christ. Whitaker then locates the actual dispute: Papists and Protestants alike honour Scripture and agree it must be searched, but disagree about the manner of searching, who is charged with it, and which writings are the Scriptures to be searched. He announces a sixfold division and states the first question: since one must know which books are genuine before searching them, the first question concerns the number of canonical books.",
+    "claims": [
+      "Because Christ commanded the Scriptures to be searched without exception, all of Scripture must be searched.",
+      "There is no controversy that Scripture is to be searched; the controversy concerns the manner, the persons, and the identity of the Scriptures.",
+      "Knowing which books are genuinely canonical logically precedes searching them, so the canon is the first question."
+    ],
+    "concepts": [
+      "totality of Scripture",
+      "state of the controversy",
+      "canon of Scripture",
+      "order of questions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e122",
+        "wWpoi1-de1265-d1e207"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e207": {
+    "summary": "Derives the second question from the addressees of the command: whether searching Scripture was enjoined only on the learned and those skilled in languages or on all the faithful. Hence the second question concerns versions of Scripture and vernacular reading.",
+    "claims": [
+      "The question to whom the command to search was given grounds the question of vernacular versions."
+    ],
+    "concepts": [
+      "vernacular Scripture",
+      "translation of Scripture",
+      "lay reading of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e219": {
+    "summary": "Derives the third question from the fact that Christ sends us back to the Scriptures, which shows they possess supreme dignity and authority. The question will be whether Scripture has this authority from itself and its author, the Holy Spirit, or from the testimony of the Church.",
+    "claims": [
+      "Christ's remitting us to the Scriptures shows that they possess the highest authority.",
+      "The third question is whether Scripture's authority derives from itself and the Holy Spirit or from the Church's testimony."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "autopistia",
+      "testimony of the Church",
+      "Holy Spirit as author"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e232": {
+    "summary": "Derives the fourth question from the hope implied in the command: if we do as commanded, we may understand the Scriptures and profit in searching them. Hence the fourth question concerns the perspicuity of Scripture.",
+    "claims": [
+      "The command to search implies that Scripture can be understood by those who search it."
+    ],
+    "concepts": [
+      "perspicuity of Scripture",
+      "intelligibility of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e241": {
+    "summary": "Derives the fifth question by glossing 'search' as seeking the true sense, since Scripture consists entirely in its sense. Hence the fifth question concerns interpretation: how Scripture is to be interpreted and who holds the right and authority to interpret it.",
+    "claims": [
+      "Scripture consists wholly in its sense, so searching Scripture means seeking its true sense.",
+      "The fifth question concerns both the method of interpretation and the authority to interpret."
+    ],
+    "concepts": [
+      "sense of Scripture",
+      "interpretation of Scripture",
+      "authority to interpret"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  },
+  "wWpoi1-de1265-d1e254": {
+    "summary": "Derives the sixth and last question from the identification of 'the Scriptures' with the written word of God: whether only the Scriptures are to be searched or something else besides. Whitaker announces that he will demonstrate the perfection of Scripture, i.e. that it is complete in every respect so that we may rest in it and need nothing else, and that unwritten traditions are not necessary. He states he will treat the questions in the order given.",
+    "claims": [
+      "'Scriptures' means the written word of God.",
+      "Scripture is perfect, so that one may rest in it and require nothing further.",
+      "Unwritten traditions are not necessary for us."
+    ],
+    "concepts": [
+      "perfection of Scripture",
+      "sufficiency of Scripture",
+      "written word of God",
+      "unwritten traditions",
+      "sola Scriptura"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1265-d1e168"
+      ]
+    }
+  }
+}

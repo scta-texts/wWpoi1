@@ -1,0 +1,183 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:05:50Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e42134": {
+    "summary": "Chapter 13 disposes of Bellarmine's remaining four arguments before Whitaker turns to his own. (5) That heretics always rejected traditions: the inference is invalid, the heretics named also embraced traditions, and Irenaeus' 'tradition' was the public preaching of apostolic doctrine; the Arians clung to Scripture's bare words, whereas Protestants accept non-scriptural terms expressing its sense. (6) That Jews and pagans live by unwritten laws: the Jewish secret oral law is a cabbalistic fiction, and the Church is not governed like a commonwealth, since God could easily put all necessary things in Scripture and men are blind in divine things. (7) That the Church's dignity as pillar of truth requires traditions: its privileges belong to the elect, and its privilege is the Spirit's understanding of Scripture, not a hidden doctrine. (8) That sacred mysteries require silence: the Eucharist is written by three evangelists and Paul, parables were preached to all though explained to the disciples, 'wisdom among the perfect' was the Valentinian and Marcionite argument, and the Fathers' reserve before pagans does not mean the sacraments are not in Scripture.",
+    "claims": [
+      "That heretics rejected traditions does not make all who reject traditions heretics.",
+      "Protestants accept non-scriptural terms that express Scripture's sense, unlike the Arians.",
+      "The idea of a secret oral law given by Moses is a cabbalistic fiction.",
+      "The Church is not governed by custom like a civil commonwealth, since God could put all necessary things in Scripture and men are blind in divine matters.",
+      "In religion, custom against truth is heresy.",
+      "The Church's privileges belong to the elect, whose privilege is the Spirit's understanding of Scripture.",
+      "The appeal to secret wisdom for the perfect is the argument of the ancient Gnostic heretics.",
+      "The sacraments are instituted in Scripture even if the Fathers spoke guardedly of them before pagans."
+    ],
+    "concepts": [
+      "heretics and tradition",
+      "Jewish oral law",
+      "Kabbalah",
+      "custom",
+      "Church as pillar of truth",
+      "elect",
+      "spiritual understanding",
+      "disciplina arcani"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e42134-d1e109",
+        "wWpoi1-e42134-d1e116",
+        "wWpoi1-e42134-d1e190",
+        "wWpoi1-e42134-d1e271",
+        "wWpoi1-e42134-d1e334",
+        "wWpoi1-e42134-d1e404"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e109": {
+    "summary": "Garbled chapter heading ('Caput decimum tertium', followed by an unreadable word) encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42134-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e116": {
+    "summary": "Before turning to his own arguments, Whitaker answers Bellarmine's fifth argument, from the testimony of heretics: heretics of all ages (Valentinus, Marcion, per Irenaeus III.2 and Tertullian) rejected traditions, so those who reject traditions are heretics. He replies (1) that the case of a few heretics does not prove all did, that these same heretics embraced traditions, and that 'all heretics rejected traditions' does not entail 'all who reject traditions are heretics'; (2) that it is no wonder Valentinus and Marcion rejected the tradition of the apostolic churches by which they were refuted, a tradition that was simply the preservation and propagation of apostolic doctrine through the Church's public ministry, while they despised Scripture and claimed to be wiser than the apostles. Cyprian erred not in rejecting custom and appealing to Scripture, for which Augustine praises him (Gratian concurs), but in thinking Scripture supported his opinion. The Arians appealed to Scripture alone, but clung to its bare words, whereas Protestants accept non-scriptural words whose sense is scriptural and condemn the Arians who rejected homoousios; yet religion does not consist in words, as Luther said he would not be a heretic for rejecting the word if he believed of the Son as Scripture teaches.",
+    "claims": [
+      "Some heretics rejecting traditions does not show that all who reject traditions are heretics.",
+      "Valentinus and Marcion themselves embraced traditions.",
+      "Irenaeus' apostolic tradition was the preservation and propagation of apostolic doctrine through the Church's ministry.",
+      "Cyprian rightly appealed from custom to Scripture, though he misapplied Scripture.",
+      "The Arians held to Scripture's bare words, while Protestants accept non-scriptural words with scriptural sense.",
+      "Religion consists in the sense of doctrine, not in particular words."
+    ],
+    "concepts": [
+      "heretics and tradition",
+      "Valentinus",
+      "Marcion",
+      "Arians",
+      "homoousion",
+      "Cyprian",
+      "custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1259",
+        "wWpoi1-e39175-d1e2575"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e190": {
+    "summary": "Bellarmine's sixth argument, from the practice of all nations, first the Jews, who had unwritten traditions (Origen, Hilary, Anatolius in Eusebius VII.32). Whitaker replies (1) that the idea that Moses wrote the law but hid its mysteries and entrusted them orally to the wise is Talmudic and cabbalistic, the source of the absurd deuteroseis Jerome and others mock; (2) that Bellarmine admits some Catholics deny the Jews had such traditions, and his reasons for disagreeing are feeble. His first, that not everything is in the law, rests on examples already answered (expiation of original sin in women and infants); Stapleton adds that faith in Christ the Mediator is nowhere in the Old Testament, a Jewish blasphemy contrary to Christ's saying that the Scriptures testify of him and to the apostles' and Fathers' use of the Old Testament. His second, that the people long lived without written law after Moses' birth, is irrelevant: after Moses wrote, everything was written; Moses told the people all the words of the Lord (Exodus 24:3), hiding no mysteries; Christ and the apostles always appeal to Scripture, never to hidden mysteries; and if such mysteries existed, the greater part of God's law would be unwritten.",
+    "claims": [
+      "The notion of a secret oral law given by Moses is a Talmudic and cabbalistic invention.",
+      "Some Catholics themselves deny that the Jews had such traditions.",
+      "Faith in Christ the Mediator is taught in the Old Testament, contrary to Stapleton.",
+      "Moses declared all God's words to the people and hid no mysteries.",
+      "Christ and the apostles appeal to Scripture, never to secret oral traditions."
+    ],
+    "concepts": [
+      "Jewish oral law",
+      "Kabbalah",
+      "Talmud",
+      "Christ in the Old Testament",
+      "Stapleton",
+      "Moses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e414"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e271": {
+    "summary": "Bellarmine adds that pagan nations too are largely ruled by unwritten laws and customs (Thucydides, Aristotle, Lycurgus, Cicero, Caesar, canon and civil law), to show customs have the force of written laws. Whitaker replies (1) that the Church is not governed like secular commonwealths: civil laws cannot provide for every particular, so customs are needed, but God could easily deliver everything necessary to salvation in Scripture; even in politics custom does not always prevail (Cicero, Demosthenes), and in religion Tertullian says whatever opposes truth is heresy, even old custom, Christ having called himself truth, not custom, and Gratian (Dist. 8) gives no weight to custom against truth; (2) that in civil matters men have some light of reason, but in religion they are naturally blind and cannot worship God or reach life without divine laws and words, so they must be bound to fixed written laws.",
+    "claims": [
+      "The Church is not governed like civil states, which need customs because written laws cannot cover every case.",
+      "God could easily deliver everything necessary for salvation in Scripture.",
+      "In religion, custom contrary to truth is heresy, as Tertullian says.",
+      "In divine matters human beings are blind by nature and must be bound to written divine laws."
+    ],
+    "concepts": [
+      "custom",
+      "natural law",
+      "civil law",
+      "Church and commonwealth",
+      "natural reason",
+      "Tertullian"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42134-d1e190"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e334": {
+    "summary": "Seventh argument, from the Church's dignity: the Church is pillar of truth and bride of Christ, but would have no privilege if everything were openly written, since heretics, pagans and Jews would understand the mysteries as well as Christians, and Irenaeus' saying that the apostles deposited all truth in the Church would be false. Whitaker replies (1) that these praises belong to the elect and faithful only, not to the whole multitude professing Christianity; (2) that knowledge of Scripture is twofold, of the letter and of the Spirit. The former is no privilege of the Church, since the wicked, many Catholic bishops, popes and scholastics, and the devil himself possess it; the latter is the great privilege of the Church of the elect, who alone are taught by God and understand Scripture rightly, while others hear without hearing (Luke 8:10; 1 Corinthians 2:14).",
+    "claims": [
+      "The praises of the Church apply properly to the elect, not to all who profess Christianity.",
+      "Knowledge of Scripture is twofold, literal and spiritual.",
+      "Literal knowledge of Scripture is shared by the wicked and even the devil.",
+      "The Church's privilege is the spiritual understanding of Scripture given by God to the elect."
+    ],
+    "concepts": [
+      "Church as pillar of truth",
+      "elect",
+      "visible and invisible Church",
+      "literal and spiritual knowledge",
+      "illumination of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e39175-d1e1259"
+      ]
+    }
+  },
+  "wWpoi1-e42134-d1e404": {
+    "summary": "Eighth argument, from the dignity of the mysteries, which require silence and would be known to all if written. Bellarmine's examples: only the baptised are admitted to the sacrifice of the mass; Whitaker scorns the mass, but the Eucharist itself is written by three evangelists and Paul. Christ explained parables privately to the disciples (Luke 8): Scripture is likewise not understood by all but must be set before all, true interpretation being granted to the elect. 'We speak wisdom among the perfect' (1 Corinthians 2:6): this was the very argument of Valentinus and Marcion (Irenaeus III.2), and Paul means the same written doctrine, which seems foolish to some and wise to others, as the gospel is a stumbling-block to Jews and folly to Greeks but God's power to the elect. The Fathers' formula 'the initiated know' reflects caution not to expose the mysteries to pagan ridicule, not that the institution of the sacraments is absent from Scripture. With this, Bellarmine's arguments are ended and Whitaker turns to his own.",
+    "claims": [
+      "The institution of the Eucharist is written in three Gospels and Paul.",
+      "Scripture is to be set before all, though only the elect truly understand it.",
+      "The appeal to secret wisdom for the perfect was used by Valentinus and Marcion.",
+      "The 'wisdom among the perfect' is the same written gospel, which only the elect receive as wisdom.",
+      "The Fathers' reserve about the sacraments before pagans does not mean they are absent from Scripture."
+    ],
+    "concepts": [
+      "disciplina arcani",
+      "mysteries",
+      "Eucharist",
+      "parables",
+      "wisdom among the perfect",
+      "Gnosticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e42134-d1e334"
+      ]
+    }
+  }
+}

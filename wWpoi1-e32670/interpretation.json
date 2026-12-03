@@ -1,0 +1,133 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e32670": {
+    "summary": "General reply to Stapleton's objections against the Protestant means of interpretation (Relectio, book 11, ch. 9). Stapleton grants the means are useful but calls them uncertain, and argues three things. That they are subordinate to the Roman means (rule of faith, practice of the Church, consent of the Fathers, conciliar interpretation): Whitaker accepts the rule of faith but identifies it with Scripture's constant sense, and says the other Roman means are uncertain and must themselves be judged by Scripture. That they are common to heretics, Jews and pagans: they are public, but used lawfully they condemn heresy, and Scripture is no friend of heretics. That they are human while the Roman means are divine: the Protestant means require the Spirit's teaching and are human only in being used by men, whereas the Roman means (custom, opinion, conciliar judgement, papal will) are human in substance and so uncertain.",
+    "claims": [
+      "The rule of faith is the constant sense of Scripture itself.",
+      "Church practice, patristic consent and conciliar definitions are uncertain and must be judged by Scripture.",
+      "The means of interpretation must be public; used lawfully they refute heretics rather than help them.",
+      "The Protestant means depend on the teaching of the Spirit; the Roman means are merely human."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "rule of faith",
+      "practice of the Church",
+      "consent of the Fathers",
+      "conciliar authority",
+      "Holy Spirit as interpreter"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e32670-d1e109",
+        "wWpoi1-e32670-d1e118",
+        "wWpoi1-e32670-d1e141",
+        "wWpoi1-e32670-d1e196",
+        "wWpoi1-e32670-d1e243"
+      ]
+    }
+  },
+  "wWpoi1-e32670-d1e109": {
+    "summary": "Rubric paragraph for chapter 10: the general arguments of the adversaries against these means are refuted (numeral garbled).",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e32670-d1e118": {
+    "summary": "Introduction: the adversaries neither wholly reject nor wholly accept the Protestant means. Stapleton (book 11, ch. 9) says they help much but are not firm or certain and can deceive, and attacks them with three arguments, which Whitaker will briefly answer.",
+    "claims": [
+      "Stapleton concedes the usefulness of the Protestant means but denies their certainty."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32670-d1e109",
+        "wWpoi1-e32148-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e32670-d1e141": {
+    "summary": "Stapleton's first argument: the Protestant means are subject to the Roman means (rule of faith, practice of the Church, consenting sense of the Fathers, conciliar interpretation) and are just and salutary only if they agree with them. Whitaker grants that all must agree with the rule of faith, but holds that the rule is the perpetual sense of Scripture, a means Protestants themselves posit, whereas Stapleton will not confine it to Scripture. Church practice is uncertain, changeable and often corrupt, while patristic consent and conciliar interpretation are boasted of rather than shown, since the Fathers follow no single norm, councils have not settled all controversies, and later ones differ from earlier. Those authorities must be judged by Scripture, not Scripture by them.",
+    "claims": [
+      "All interpretation must agree with the rule of faith.",
+      "The rule of faith is the constant sense of Scripture, not something outside it.",
+      "Church practice, patristic consent and conciliar interpretation are uncertain.",
+      "Church practice and patristic and conciliar teaching are to be judged by Scripture, not the reverse."
+    ],
+    "concepts": [
+      "rule of faith",
+      "practice of the Church",
+      "consent of the Fathers",
+      "conciliar interpretation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32670-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e32670-d1e196": {
+    "summary": "Stapleton's second argument: the Protestant means are common to heretics, Jews and pagans, the Roman ones proper to Catholics. Whitaker grants that all can use them, as means of interpretation must be public; but denies that heretics using them lawfully can prove their heresies, since they would find them condemned. To suggest the means favour heretics insults Scripture, which is the stronghold of Catholics and the cross of heretics; heretics using them lawfully would either cease to be heretics or be self-condemned, and if they could interpret otherwise than by Scripture they would defend themselves more easily.",
+    "claims": [
+      "The means of interpretation must be public and open to all.",
+      "Used lawfully, the means refute heresy rather than support it.",
+      "Scripture is the defence of Catholics and the ruin of heretics."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "heresy",
+      "public means",
+      "self-condemnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32670-d1e141"
+      ]
+    }
+  },
+  "wWpoi1-e32670-d1e243": {
+    "summary": "Stapleton's third argument: the Protestant means are human, the Roman divine, because the Church cannot err damnably in faith or public practice. Whitaker: if 'human' means used by men, all means are human; if it means requiring only human industry, Stapleton errs, for these means must be joined to the Spirit's teaching, hence prayer comes first. The Roman means are truly human: Church practice is custom, patristic consent opinion, conciliar definition judgement, papal decree the will of one man; the claim that Church and Pope cannot err will be refuted later. Protestants know Scripture does not err and so judge true the interpretation agreeing with it; reliance on Church, councils or Popes is human and so uncertain.",
+    "claims": [
+      "The Protestant means are human only in being used by men; they require the Spirit's teaching.",
+      "The Roman means are human in substance: custom, opinion, judgement and the will of one man.",
+      "Scripture alone is known not to err, so interpretations agreeing with it are true."
+    ],
+    "concepts": [
+      "means of interpretation",
+      "Holy Spirit as interpreter",
+      "inerrancy of Scripture",
+      "inerrancy of the Church",
+      "human authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e32670-d1e196",
+        "wWpoi1-e32148-d1e118"
+      ]
+    }
+  }
+}

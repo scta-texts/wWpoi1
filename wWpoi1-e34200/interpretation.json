@@ -1,0 +1,72 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e34200": {
+    "summary": "Opening chapter of Whitaker's sixth question on Scripture (whether Scripture is perfect and sufficient, against unwritten traditions). After a running title encoded as a paragraph, it frames the question as the last of the six questions drawn from John 5:39, states it (does the canonical Scripture contain the full and perfect doctrine necessary, or are unwritten traditions required?), documents from Lindanus, Soto and Cano how highly the Catholic side values traditions over Scripture, and lays out the seven-part plan of the whole question: the meaning of 'tradition', its divisions, the rules for discerning true traditions, the doctrines resting on them, the state of the question, the replies to the adversaries' arguments, and the Protestant arguments.",
+    "claims": [
+      "The sixth question asks whether Scripture contains the full and perfect doctrine necessary for salvation or whether unwritten traditions are needed to complete it.",
+      "The Catholic controversialists trust traditions more than Scripture and consider them the stronger weapon against heretics.",
+      "The question will be treated in seven ordered steps, ending with refutation of the adversaries and the Protestant arguments."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "perfection of Scripture",
+      "unwritten traditions",
+      "sola scriptura",
+      "method of disputation"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e34200-d1e109",
+        "wWpoi1-e34200-d1e127"
+      ]
+    }
+  },
+  "wWpoi1-e34200-d1e109": {
+    "summary": "Running title of the sixth question ('Controversiae primae quaestio sexta, de Scripturae perfectione, contra humanas Traditiones'), encoded as a paragraph and ending in OCR garble ('CAPTTTTTIII Quesa popois' for the chapter heading). It names the question's subject: the perfection of Scripture against human traditions.",
+    "claims": [],
+    "concepts": [
+      "perfection of Scripture",
+      "human traditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34200-d1e127"
+      ]
+    }
+  },
+  "wWpoi1-e34200-d1e127": {
+    "summary": "Introduction to the whole sixth question. Whitaker recalls that the six questions on Scripture all derive from Christ's 'Scrutamini Scripturas' (John 5:39), states the present question (does the canonical Scripture of both Testaments contain full and perfect doctrine, or are unwritten traditions required for the perfection of necessary doctrine?), and sets the polemical stakes by citing the extravagant praise of tradition among Catholic writers: Lindanus calls unwritten tradition Homer's 'moly' against heretical spells, the Lydian touchstone of true doctrine, Ajax's shield and the foundation of faith (following Pedro de Soto), and Cano says traditions are stronger than Scripture for refuting heretics. Whitaker contrasts the Catholic names for traditions (divine, sacred, apostolic, ecclesiastical) with the Protestant ones (human, hidden, obscure, unwritten) and announces the seven-step order of the question.",
+    "claims": [
+      "The question is whether Scripture contains the full doctrine necessary or whether unwritten traditions must be added.",
+      "The Catholic party relies more on traditions than on Scripture itself.",
+      "Lindanus and Cano make tradition the touchstone and chief weapon of faith against heretics.",
+      "Protestants regard the so-called traditions as human, hidden and unwritten."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "unwritten traditions",
+      "authority of tradition",
+      "rule of faith",
+      "polemic"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34200-d1e109"
+      ]
+    }
+  }
+}

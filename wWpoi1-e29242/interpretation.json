@@ -1,0 +1,242 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e29242": {
+    "summary": "Reply to Bellarmine's second argument, nine New Testament texts alleged for a supreme papal interpreter. Whitaker answers each: the keys of Matthew 16 signify the preaching of the gospel and were given to all the apostles (and, per Augustine, to the Church in Peter); 'tell the Church' (Matthew 18) concerns fraternal correction and the Church must be heard only when it is the true Church and commands what Christ commands; the chair of Moses (Matthew 23) binds only when doctrine agrees with the law, so a fortiori for Peter's chair; 'feed my sheep' (John 21) restored Peter personally, applies to all pastors, and means teaching, which the Pope least of all does, while the invented office of 'deciding what others must believe' belongs to Christ alone; Christ's prayer for Peter's faith (Luke 22) concerns Peter's justifying faith, not his successors' doctrinal inerrancy, which the Romanists' own admission of heretical popes refutes; the council of Acts 15 decided from Scripture under James's presidency; Paul's conference in Galatians 2 was with the whole Church and the pillars, not Peter alone; the diversity of gifts (1 Corinthians 12) touches public, not private, interpretation; and 'test the spirits' (1 John 4) shows the Spirit speaking in Scripture as public judge. Throughout he insists Protestants appeal not to a private spirit but to Scripture and the Spirit speaking in it.",
+    "claims": [
+      "None of the New Testament texts gives the Pope supreme authority to interpret Scripture.",
+      "The keys signify the preaching of the gospel and were given to all the apostles.",
+      "The Church and its pastors are to be heard only when they teach what Christ commands.",
+      "Christ's prayer for Peter concerns his saving faith, not the inerrancy of his successors.",
+      "The Jerusalem council decided from Scripture, not by its own authority.",
+      "All the godly can understand Scripture privately, though not all have the gift of public interpretation.",
+      "The only public judge is Scripture and the Spirit teaching in it."
+    ],
+    "concepts": [
+      "power of the keys",
+      "Petrine primacy",
+      "papal infallibility",
+      "chair of Moses",
+      "pastoral office",
+      "council",
+      "private and public interpretation",
+      "testing of spirits"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e29242-d1e109",
+        "wWpoi1-e29242-d1e116",
+        "wWpoi1-e29242-d1e177",
+        "wWpoi1-e29242-d1e231",
+        "wWpoi1-e29242-d1e362",
+        "wWpoi1-e29242-d1e508",
+        "wWpoi1-e29242-d1e595",
+        "wWpoi1-e29242-d1e732",
+        "wWpoi1-e29242-d1e758"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e109": {
+    "summary": "Rubric paragraph for chapter 5, garbled by OCR ('CAPPUI EsXzesigqua ex novo reffaeeiodeponpia'); evidently announcing the arguments from the New Testament. No argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e29242-d1e116": {
+    "summary": "Bellarmine's second argument, from nine New Testament testimonies; first text, Matthew 16:19 ('to you I will give the keys'), from which he infers that Peter and his successors received the authority to interpret Scripture. Whitaker answers briefly, deferring a full treatment of the keys: the keys signify not the authority to interpret obscure Scripture but to preach the gospel, which opens heaven to believers and shuts it to unbelievers; here they are only promised, and when given (Matthew 28, John 20) they are given to all the apostles equally, so all bishops and ministers succeed to them; and Augustine (Tractate 124 on John) says Peter signified the universal Church when he received them.",
+    "claims": [
+      "The keys signify the authority to preach the gospel, not to interpret Scripture.",
+      "The keys were given to all the apostles equally.",
+      "If the Pope interprets by right of the keys, so do all bishops and ministers.",
+      "Peter received the keys as a figure of the universal Church."
+    ],
+    "concepts": [
+      "power of the keys",
+      "Petrine primacy",
+      "preaching of the gospel",
+      "apostolic succession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e109",
+        "wWpoi1-e28626-d1e122"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e177": {
+    "summary": "Second text, Matthew 18:17 ('if he will not hear the Church'), which Bellarmine extends from private injuries to public ones such as heresy and reads of the pastors and bishops. Whitaker answers that Christ speaks of fraternal correction and excommunication, not of interpreting Scripture; and that the Church must indeed always be heard, but with two exceptions: we must be certain from Scripture that it is Christ's true Church, and it is to be heard only when it commands what Christ approves; faith is given to the Church only for Christ's word, and not even an angel teaching otherwise is to be believed (Galatians 1:8).",
+    "claims": [
+      "Matthew 18:17 concerns fraternal correction, not the interpretation of Scripture.",
+      "The true Church can be identified only from Scripture.",
+      "The Church is to be heard only when it commands what Christ prescribes.",
+      "Faith is given to the Church only for the sake of Christ's word."
+    ],
+    "concepts": [
+      "fraternal correction",
+      "excommunication",
+      "marks of the Church",
+      "authority of the Church",
+      "conditional obedience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e231": {
+    "summary": "Third text, Matthew 23:2-3 (the scribes and Pharisees sit in Moses' chair; do what they say), from which Bellarmine argues a fortiori for those in Peter's chair. Whitaker: to sit in Moses' chair is to succeed him in teaching; the scribes were to be heard only when they taught according to the law, otherwise Christ would contradict himself, since he refutes their false interpretations (Matthew 5-7), warns against their leaven, and they rejected the prophet Moses foretold; the lesson is that true teaching is to be heeded even from wicked pastors. He rejects Bellarmine's use of Cyprian (accusing him of misreporting it), answering that Christ rebuked not the office but its abuse; the a fortiori holds only with the same condition; and Augustine's remark that no traditor sat in the Roman succession down to Anastasius means only that bad bishops would not defile the Church, not that Peter's successors cannot misinterpret the law.",
+    "claims": [
+      "Teachers in Moses' chair were to be heard only when they taught according to the law.",
+      "Christ rebuked not the teaching office but its abuse.",
+      "Good doctrine is to be received even from wicked pastors.",
+      "Augustine's list of Roman bishops proves no inerrancy of Peter's successors."
+    ],
+    "concepts": [
+      "chair of Moses",
+      "chair of Peter",
+      "argument a fortiori",
+      "teaching office",
+      "Donatism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e177"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e362": {
+    "summary": "Fourth text, John 21:16 ('feed my sheep'), from which Bellarmine draws three observations. (1) What was said to Peter was said to his successors: Whitaker answers that the words restored Peter personally after his threefold denial, can be applied to successors only by accommodation, and in any case apply equally to all bishops and ministers who succeed Peter in preaching. (2) 'Feeding' means teaching: granted, which shows the words least of all concern the Pope, who least of all teaches. (3) 'Sheep' means all the faithful: Christ said 'feed my sheep', not 'all my sheep', and gave the same command to teach all nations to all the apostles jointly. Bellarmine concedes the Pope cannot teach all by preaching or writing commentaries, so he posits a singular kind of teaching, deciding what all must teach and believe; Whitaker calls this a dictatorial power reserved to Christ ('hear him', Matthew 17:5, with Cyprian), unknown to Scripture, Fathers or Church, and contradicted by Peter's own preaching and letters.",
+    "claims": [
+      "'Feed my sheep' restored Peter personally after his denial.",
+      "The command to feed belongs equally to all pastors who preach.",
+      "Feeding means teaching, which the Pope least of all performs.",
+      "A power to decree what all must believe belongs to Christ alone.",
+      "Peter himself taught and wrote rather than merely decreeing."
+    ],
+    "concepts": [
+      "pastoral office",
+      "Petrine primacy",
+      "teaching office",
+      "dictatorial authority",
+      "Christ as sole teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e508": {
+    "summary": "Fifth text, Luke 22:32 ('I have prayed for you, that your faith fail not'), from which Bellarmine, citing Bernard and the decretals, infers that Peter teaching ex cathedra, and so his successors, cannot err. Whitaker answers: the prayer was for Peter, not his successors, and especially because he faced the gravest temptation; the faith meant is true, persevering, justifying faith of the heart, not the historical faith of doctrine the Romanists mean, since they admit a pope may be wicked; and if Christ prayed for all popes not to err he was not heard, since many popes erred even ex cathedra and, as Alphonsus de Castro admits, a pope may be a heretic. A supreme judge must be one who cannot err or be a heretic, which only Christ and Scripture are; and since heresy cannot coexist with faith, the Romanist reading makes Christ's prayer fail.",
+    "claims": [
+      "Christ's prayer in Luke 22:32 was for Peter personally.",
+      "The faith prayed for is persevering justifying faith, not doctrinal inerrancy.",
+      "Popes have erred even when deciding controversies, and Roman authors admit a pope can be a heretic.",
+      "The supreme judge of controversies must be unable to err; only Christ and Scripture qualify."
+    ],
+    "concepts": [
+      "papal infallibility",
+      "justifying faith",
+      "historical faith",
+      "heretical pope",
+      "supreme judge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e595": {
+    "summary": "Sixth text, Acts 15 (the Jerusalem council), from which Bellarmine argues that disputants were sent not to the private spirit but to a council over which Peter presided, and that the Spirit always attends councils presided over by Peter's successors. Whitaker: Protestants send no one to a private spirit but to Scripture and the Spirit speaking in it, which is exactly what this council did, defining the question from Scripture; let councils still meet and decide likewise. James, not Peter, presided, since the decree follows his words and no primacy is given Peter, and others spoke before Peter. The Spirit was present because the decision is confirmed by Scripture, which says nothing for papal councils. The paragraph then runs on, without a break, into the seventh text, Galatians 2:2 (Paul conferring his gospel with those of repute), from which Bellarmine infers Peter's judgement over doctrine: Whitaker answers that Paul conferred with the whole Church and privately with James, Peter and John, not Peter alone; the Church ought to believe a preaching apostle without Peter's approval, though it might believe more readily; Paul went to remove suspicion that he taught differently from the others.",
+    "claims": [
+      "The Jerusalem council decided from Scripture, not from its own authority.",
+      "James, not Peter, presided at the council.",
+      "The Spirit's presence at that council was shown by its agreement with Scripture.",
+      "Paul conferred his gospel with the Church and several apostles, not with Peter alone.",
+      "The Church owed faith to a preaching apostle independently of Peter's confirmation."
+    ],
+    "concepts": [
+      "council",
+      "Jerusalem council",
+      "Petrine primacy",
+      "private spirit",
+      "apostolic equality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e116",
+        "wWpoi1-e29242-d1e732"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e732": {
+    "summary": "Eighth text, 1 Corinthians 12:8-10 (to some is given interpretation), from which Bellarmine concludes that not all have the spirit of interpretation, so not all can interpret Scripture. Whitaker grants the point but charges an equivocation: interpretation is either public or private. Not all have the gift of interpreting Scripture publicly, but all the godly, taught by the Spirit, can understand Scripture privately and recognize its true sense.",
+    "claims": [
+      "Not all have the gift of public interpretation.",
+      "All the godly, taught by the Holy Spirit, can privately understand Scripture's true sense.",
+      "Bellarmine's argument equivocates on 'interpretation'."
+    ],
+    "concepts": [
+      "private and public interpretation",
+      "gifts of the Spirit",
+      "equivocation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e595"
+      ]
+    }
+  },
+  "wWpoi1-e29242-d1e758": {
+    "summary": "Ninth and last text, 1 John 4:1 (test the spirits), from which Bellarmine argues that the private spirit cannot be judge of Scripture since it must itself be judged. Whitaker says Bellarmine misunderstands the state of the question: Protestants do not say each should rest in what his private spirit dictates, which would open the door to fanatics, but that the judge is the Spirit speaking openly in Scripture, by whom all spirits, that is, all doctrines, are to be tested. The only public judge is Scripture and the Spirit teaching in it; no one says 'believe this because my spirit judges it true', but 'because the Holy Spirit in Scripture taught us so'. This ends the reply to the second argument.",
+    "claims": [
+      "Protestants do not make the private spirit judge of Scripture.",
+      "The judge of doctrines is the Spirit speaking openly in Scripture.",
+      "'Spirits' in 1 John 4:1 means doctrines.",
+      "Scripture with the Spirit teaching in it is the only public judge."
+    ],
+    "concepts": [
+      "private spirit",
+      "testing of spirits",
+      "public judge",
+      "Spirit speaking in Scripture",
+      "fanaticism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29242-d1e732"
+      ]
+    }
+  }
+}

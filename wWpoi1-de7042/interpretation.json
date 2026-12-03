@@ -1,0 +1,169 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T03:02:53Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-de7042": {
+    "summary": "Closing chapter of the first question, on the New Testament. Whitaker states there is no controversy: the Reformed receive all and only the New Testament books listed by Trent. He refuses to answer for Luther's doubts about James, Jude and others, though he notes that ancient churches and Fathers doubted the same books and that Cajetan rejected more than Luther (James, 2 Peter, 2-3 John, Jude, Hebrews, the adulteress pericope, Mark's ending). The only doubt is the authorship of Hebrews, which is fully canonical: he surveys those who denied it to Paul and the many who affirmed it, leaves the question open, and argues with Jerome and Gregory that the human author matters little since the Holy Spirit is the author. He lists New Testament apocrypha admitted by all (false gospels, the Epistle to the Laodiceans, arising from a Vulgate misreading of Col. 4:16) and the Shepherd of Hermas, which Stapleton says the Church could make canonical; he attacks Gratian's corruption of Augustine to place papal decretals among the canonical Scriptures, used by Guerrero, Torquemada and Cajetan, before closing the question.",
+    "claims": [
+      "Protestants and Papists agree on the New Testament canon; the Reformed receive all and only the books listed by Trent.",
+      "The Reformed do not follow or defend Luther's doubts about certain New Testament books.",
+      "Ancient churches and Fathers, and Cajetan himself, doubted more New Testament books than Luther.",
+      "Hebrews is canonical whatever its human author, since the Holy Spirit is its author.",
+      "The Epistle to the Laodiceans and the false gospels are apocryphal.",
+      "Papal decretals are not canonical Scripture; Gratian's claim rests on a corruption of Augustine.",
+      "The Church cannot make an apocryphal book canonical."
+    ],
+    "concepts": [
+      "New Testament canon",
+      "antilegomena",
+      "Luther",
+      "Cajetan",
+      "Epistle to the Hebrews",
+      "authorship",
+      "Holy Spirit as author",
+      "New Testament apocrypha",
+      "Epistle to the Laodiceans",
+      "Shepherd of Hermas",
+      "papal decretals",
+      "Gratian"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-de7042-d1e109",
+        "wWpoi1-de7042-d1e116",
+        "wWpoi1-de7042-d1e218",
+        "wWpoi1-de7042-d1e301",
+        "wWpoi1-de7042-d1e348"
+      ]
+    }
+  },
+  "wWpoi1-de7042-d1e109": {
+    "summary": "Chapter rubric encoded as a paragraph and garbled by OCR ('CAPTII XUbygressanet').",
+    "claims": [],
+    "concepts": [
+      "chapter rubric"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7042-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-de7042-d1e116": {
+    "summary": "Turns to the New Testament, about which there is no controversy: the Reformed churches receive all and only the books Trent lists. If Luther or some followers judged otherwise of James, Jude or other parts, they must answer for themselves; the Reformed neither follow nor defend Luther here. Yet Luther can cite ancient churches and Fathers who removed from the canon all that he questioned, so the Papists' attacks on him are unjust, and Cajetan rejected more than Luther did: James, 2 Peter, 2-3 John, Jude, Hebrews (which Luther never did), the adulteress story (John 8), Mark's last chapter and other passages. Not everyone who doubted a canonical book was counted a heretic. The Reformed doubt no New Testament book's authority, and only the authorship of Hebrews: it is canonical, but whether Paul wrote it is unclear. The Roman church once denied it (Eusebius) but now affirms it; Jerome reports doubts because of style; Tertullian ascribed it to Barnabas, others to Luke; Gaius counted only thirteen Pauline letters.",
+    "claims": [
+      "The Reformed receive exactly the New Testament books listed by Trent.",
+      "The Reformed do not follow or defend Luther's judgment on James, Jude and other parts.",
+      "Ancient churches and Fathers doubted the same books Luther doubted, so Luther should not be condemned more harshly than they.",
+      "Cajetan rejected more New Testament books and passages than Luther.",
+      "Doubting a canonical book did not formerly make one a heretic.",
+      "Hebrews is canonical, though its Pauline authorship is uncertain."
+    ],
+    "concepts": [
+      "New Testament canon",
+      "Luther",
+      "Cajetan",
+      "antilegomena",
+      "Epistle to the Hebrews",
+      "authorship",
+      "Council of Trent",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de1627-d1e432",
+        "wWpoi1-de1627-d1e391"
+      ]
+    }
+  },
+  "wWpoi1-de7042-d1e218": {
+    "summary": "Lists the many who ascribe Hebrews to Paul: according to Jerome all Greek writers, Origen, Clement of Alexandria, Eusebius, Laodicea, Athanasius, Irenaeus, Cyril, Chrysostom, Nazianzen, Theophylact, Damascene, and among the Latins Augustine, Ambrose and Gregory; and 2 Pet. 3:15 ('as our brother Paul wrote to you'), addressed to Hebrews, seems to attest it. Whitaker nevertheless leaves the question undecided: arguments against Pauline authorship are refuted by Flacius, Hyperius and others, but the matter need not be pressed, since the letter's authority stands either way. Jerome says it matters little whose it is since it is by a churchman and read daily in the churches, and Gregory says of Job that it is superfluous to ask who wrote it when the Holy Spirit is believed to be its author, like asking which pen wrote a great man's letter. Since the Holy Spirit is the author of Hebrews, anxious inquiry into the 'pen' is superfluous and affirming without proof rash.",
+    "claims": [
+      "Most Greek and Latin Fathers attribute Hebrews to Paul.",
+      "Second Peter 3:15 seems to attest Paul's authorship of a letter to the Hebrews.",
+      "The question of the human author can be left open without affecting the letter's authority.",
+      "The Holy Spirit is the author of Scripture; the human writer is like the pen.",
+      "To affirm the human author without certain argument is rash."
+    ],
+    "concepts": [
+      "Epistle to the Hebrews",
+      "authorship",
+      "Holy Spirit as author",
+      "human author as instrument",
+      "patristic consensus",
+      "Gregory the Great"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7042-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de7042-d1e301": {
+    "summary": "Lists New Testament apocrypha admitted by all: the many spurious gospels of Thomas, Andrew, Nicodemus, the Nazarenes and others (Gratian, Dist. 15, Sancta Romana), once read and esteemed but now lost, by God's providence preserving the true gospels while the fictitious perished; and the Epistle to the Laodiceans, rejected by all (Jerome) and repudiated by Nicaea II. Whitaker suggests the idea of such a letter arose from the ambiguous Vulgate of Col. 4:16, whereas the Greek ('from Laodicea') shows Paul meant a letter written from, not to, Laodicea, as all Greek interpreters note.",
+    "claims": [
+      "The spurious gospels are apocryphal by common consent.",
+      "Providence preserved the true gospels while the spurious ones perished.",
+      "The Epistle to the Laodiceans is apocryphal.",
+      "Colossians 4:16 refers to a letter from Laodicea, not to it; the opposite opinion arose from the ambiguous Latin."
+    ],
+    "concepts": [
+      "New Testament apocrypha",
+      "apocryphal gospels",
+      "Epistle to the Laodiceans",
+      "providence",
+      "Vulgate",
+      "Greek text"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7042-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-de7042-d1e348": {
+    "summary": "The Shepherd of Hermas, praised by Jerome, is admitted apocryphal by the Papists, but Stapleton says the Church could judge and make it canonical, and says the same of Clement's Constitutions. Not surprising, since Gratian, corrupting a passage of Augustine, numbered papal decretal letters among the canonical Scriptures (Dist. 19), a corruption recognized and rejected by Alfonso de Castro and Andrada, yet repeated by Alfonso Guerrero, and used by Torquemada and Cajetan to prove papal primacy. Whitaker remarks sarcastically that the New Testament would be greatly enlarged if all decretals were added, and invites readers to check Augustine (De doctrina christiana 2.8), who says nothing of decretals or popes, exposing Gratian's ignorance or fraud. He declares the first question, on the canonical books, concluded.",
+    "claims": [
+      "The Shepherd of Hermas is apocryphal.",
+      "Stapleton's claim that the Church could make the Shepherd or Clement's Constitutions canonical is mistaken.",
+      "Gratian corrupted Augustine to place papal decretals among the canonical Scriptures.",
+      "Papal decretals are not canonical Scripture, as even some Catholic theologians admit.",
+      "Augustine's passage on the canon says nothing about decretals or Roman pontiffs."
+    ],
+    "concepts": [
+      "Shepherd of Hermas",
+      "Stapleton",
+      "Church's power over the canon",
+      "papal decretals",
+      "Gratian",
+      "forgery",
+      "papal primacy",
+      "Cajetan",
+      "Torquemada"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-de7042-d1e301",
+        "wWpoi1-de2179-d1e519"
+      ]
+    }
+  }
+}

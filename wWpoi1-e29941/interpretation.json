@@ -1,0 +1,333 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:45:24Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e29941": {
+    "summary": "Reply to Bellarmine's third argument, from the practice of the Church in councils and from testimonies of popes, emperors and Fathers. Whitaker grants that synods of godly and learned men are a very useful way of finding the sense of Scripture, but holds that the great controversies were decided in councils by the authority of Scripture, not of the council, as at Jerusalem and Nicaea (Constantine's appeal to the prophetic and apostolic books). He dismisses the papal letters (Damasus, Innocent, Leo, Gelasius, Gregory) as reflecting an arrangement by agreement that grew into usurpation, as spurious or immodest, and as testimony in their own cause; the imperial testimonies (Constantine, Gratian, Theodosius, Marcian, Valentinian, Basil, Theoderic) show only that bishops, not laymen, judge church causes; and the patristic ones (Irenaeus, Athanasius, Basil, Nazianzen, Chrysostom, Cyril, Tertullian, Cyprian, Ambrose, Augustine, Jerome, Martin, Prosper, Vincent, Gregory) are misread, concern other questions, or show only that bishops judge according to Scripture. None proves that the Roman bishop is supreme judge and interpreter, and human testimonies cannot yield a demonstrative argument anyway.",
+    "claims": [
+      "Councils are useful for finding the sense of Scripture but decided controversies by Scripture's authority, not their own.",
+      "Rome's appellate role arose from episcopal agreement and grew into usurpation.",
+      "The papal decretals cited are spurious or partisan.",
+      "The imperial testimonies show only that bishops, not laymen, judge church causes.",
+      "The patristic testimonies do not make the Roman bishop supreme interpreter of Scripture.",
+      "Human testimonies cannot produce a demonstrative argument."
+    ],
+    "concepts": [
+      "councils",
+      "practice of the Church",
+      "papal decretals",
+      "imperial authority in the Church",
+      "patristic testimony",
+      "Vincent of Lerins",
+      "papal primacy"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e29941-d1e109",
+        "wWpoi1-e29941-d1e116",
+        "wWpoi1-e29941-d1e246",
+        "wWpoi1-e29941-d1e309",
+        "wWpoi1-e29941-d1e369",
+        "wWpoi1-e29941-d1e408",
+        "wWpoi1-e29941-d1e439",
+        "wWpoi1-e29941-d1e474",
+        "wWpoi1-e29941-d1e494",
+        "wWpoi1-e29941-d1e505",
+        "wWpoi1-e29941-d1e595",
+        "wWpoi1-e29941-d1e632",
+        "wWpoi1-e29941-d1e669",
+        "wWpoi1-e29941-d1e711"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e109": {
+    "summary": "Rubric paragraph for chapter 6, truncated in the transcription to 'CAPTTII DE'. No content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e29941-d1e116": {
+    "summary": "Bellarmine's third general argument, from the practice of the Church in councils and the testimony of Fathers. Whitaker grants that it is very useful for godly and learned men to meet and examine a question, provided they pronounce only from Scripture: truth is more easily found by many and errors more easily repressed by common judgement; but councils cannot be convened for every doubt. The great controversies were settled in councils not by the council's absolute authority but by that of Scripture, as at Jerusalem (Acts 15), against the Novatians, and against the Arians at Nicaea, where Constantine urged the Fathers to resolve disputes from the inspired books. Then to the popes Bellarmine cites (Damasus, Innocent, Leo, Gelasius, Gregory), who say graver causes of faith belong to the apostolic see: Whitaker answers that such causes were once referred to Rome by episcopal agreement for the sake of peace, from which the Roman bishops gradually usurped a divine right; that the decretals of Damasus, Julius and others are spurious, Innocent's letters unworthy (Erasmus), Gelasius immodest, and even Leo and Gregory exceed Christian humility; and that these bishops are not to be heard in their own cause.",
+    "claims": [
+      "Synods of godly and learned men are a useful means of finding the sense of Scripture, provided they pronounce only from Scripture.",
+      "Councils decided the great controversies by the authority of Scripture, not their own.",
+      "Referral of grave causes to Rome began as an arrangement among bishops and became a usurped divine right.",
+      "The papal decretals cited are spurious or exceed due humility.",
+      "Popes are not to be heard as witnesses in their own cause."
+    ],
+    "concepts": [
+      "councils",
+      "Council of Nicaea",
+      "authority of Scripture",
+      "papal decretals",
+      "appeal to Rome",
+      "usurpation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e109",
+        "wWpoi1-e29242-d1e595"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e246": {
+    "summary": "The emperors, first Constantine: Bellarmine cites his waiting for the bishops' assent before sitting at Nicaea, his letter that conciliar decrees are to be ascribed to God's will, Ambrose's report that he left judgement free to priests, and Augustine's report that he remitted the Donatists to Pope Miltiades. Whitaker answers that this is irrelevant: Protestants do not make Constantine president of Nicaea (nor did the Roman bishop preside); his deference shows piety; holy councils' decrees are God's will because holy bishops decree only what Scripture says, and not all conciliar decrees are divine; leaving judgement free to priests still requires them to judge by Scripture; and Constantine did not send the Donatists to the Roman bishop as their proper judge, since he later appointed other judges and finally judged himself, which Bellarmine omits.",
+    "claims": [
+      "The decrees of holy councils are divine only because they follow Scripture.",
+      "Not all decrees of all councils are to be held divine.",
+      "Constantine did not treat the Roman bishop as the Donatists' proper judge."
+    ],
+    "concepts": [
+      "imperial authority in the Church",
+      "Council of Nicaea",
+      "Donatist controversy",
+      "conciliar authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e309": {
+    "summary": "The remaining emperors: Gratian left a dispute to bishops; Theodosius the Younger barred non-bishops from ecclesiastical deliberations; Marcian forbade reopening what was judged; Valentinian the Elder refused to meddle in bishops' affairs; Emperor Basil at the eighth synod and Theoderic at Symmachus's Roman synod said laymen should leave ecclesiastical controversies to bishops. Whitaker replies that none of this concerns the interpretation of Scripture or the Pope's supreme authority: what a synod has judged according to Scripture should not be reopened, but that does not validate whatever the Pope decides against Scripture; and the most that follows is that bishops, not laymen, decide church causes, not that the Roman bishop is supreme interpreter or that bishops may define faith other than from Scripture.",
+    "claims": [
+      "Imperial deference to bishops proves nothing about papal authority to interpret Scripture.",
+      "What a synod has decided according to Scripture should not be reopened.",
+      "Bishops may define controversies of faith only from Scripture."
+    ],
+    "concepts": [
+      "imperial authority in the Church",
+      "conciliar authority",
+      "lay jurisdiction",
+      "papal primacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e246"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e369": {
+    "summary": "The Fathers, first Irenaeus (Against Heresies 3.2-3), alleged to say controversies cannot be ended by Scripture alone and to send heretics to the Roman Church. Whitaker charges Bellarmine with fraud: Irenaeus there reports, and blames, the heretics' own refusal of Scripture on the ground that it admits various senses. As for chapter 3, Irenaeus rightly sent heretics to the Roman Church because it then was the most illustrious church and kept the apostolic tradition uncorrupted; it has since fallen and changed.",
+    "claims": [
+      "Irenaeus attributes the claim that Scripture is insufficient to the heretics, not to himself.",
+      "Irenaeus appealed to the Roman Church because it then kept apostolic tradition uncorrupted.",
+      "The present Roman Church has fallen from what it was."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "apostolic tradition",
+      "sufficiency of Scripture",
+      "Roman Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e408": {
+    "summary": "Athanasius's protest, against the Arian Constantius, that the Church's judgement never received its authority from the emperor. Whitaker agrees: lawful judgements of the Church on faith borrow their authority from God, not man; whoever presumes to decide faith at his own pleasure, as Constantius did, usurps divine authority, and so does the Roman pontiff or all pontiffs together, whose task is to declare what God has judged, through Scripture, always submitting their sentence to Scripture's rule.",
+    "claims": [
+      "The Church's lawful judgements on faith derive their authority from God, not from any man.",
+      "Whoever decides faith at his own pleasure usurps divine authority, the Pope included.",
+      "Church judgements must declare what God has judged, through Scripture, and be measured by it."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "imperial authority in the Church",
+      "rule of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e369"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e439": {
+    "summary": "Basil's letter to Athanasius proposing to ask the Roman bishop to send men to the East to undo the acts of Rimini. Whitaker grants Basil said so but asks what it proves: Catholic bishops ought to condemn heresy and seek peace; Basil asked the Roman bishop to choose suitable envoys on his own because a common synodical decree was hard to obtain, so that they would show Rimini was ruled by force and fraud, not reason or Scripture. Nothing here gives Rome a supreme right or dictatorship over interpreting Scripture.",
+    "claims": [
+      "Basil's request to Rome was a practical measure for the peace of the churches.",
+      "It confers no supreme right on the Roman bishop to interpret Scripture."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "Council of Rimini",
+      "papal primacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e369"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e474": {
+    "summary": "Gregory Nazianzen (on flight; to his frightened citizens), who forbids the sheep to feed the shepherd or judge the judge. Whitaker says nothing here favours the adversaries: Nazianzen forbids rashness in judging, not lay contradiction of whatever bishops decree; indeed the people must judge heretical bishops who occupy the place of pastors and judges if they do not wish to err and perish.",
+    "claims": [
+      "Nazianzen forbids rash judging of pastors, not all judgement of their doctrine.",
+      "The people must judge heretical bishops if they would not perish."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "lay judgement of doctrine",
+      "heretical pastors"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e369"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e494": {
+    "summary": "Chrysostom (last homily on John): Christ set Peter over the whole world as teacher. Whitaker: but not alone, and Chrysostom says nothing of the Pope being the world's appointed teacher.",
+    "claims": [
+      "Peter was not appointed teacher of the world alone.",
+      "Chrysostom says nothing of the Pope."
+    ],
+    "concepts": [
+      "Petrine primacy",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e369"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e505": {
+    "summary": "Cyril, as cited by Aquinas against the Greeks: Whitaker says the passage is not in Cyril's Thesaurus and is apocryphal, like the other testimonies on which papal primacy rests. The paragraph then continues, without a break, to Bellarmine's Latin Fathers. Tertullian (De praescriptione) says not to dispute with heretics from Scripture: Whitaker agrees that with those who reject the Scriptures one must argue from the Church's testimony or other arguments, and that truth was chiefly sought in apostolic churches, but nothing follows for the Pope. Cyprian says schisms arise from disobedience to the one priest and judge: Cyprian means each Catholic bishop in his own church, speaking of himself against the Novatians, and even if of Cornelius, of the bishop of Rome, not of all churches. Ambrose rebukes Valentinian II for usurping judgement in causes of faith from bishops: granted that pastors judge such causes, but this neither makes the Pope supreme judge nor lets bishops judge at will.",
+    "claims": [
+      "The Cyril passage Aquinas cites is apocryphal.",
+      "With those who reject Scripture one must argue from other grounds, which concedes nothing to Rome.",
+      "Cyprian's 'one priest and judge' is each bishop in his own church.",
+      "That pastors judge causes of faith does not make the Pope supreme judge."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "spurious testimony",
+      "papal primacy",
+      "episcopal authority",
+      "argument with heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e369"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e595": {
+    "summary": "Augustine (Against Cresconius 1.33): 'whoever fears to be deceived, let him consult the Church'. Whitaker agrees, with Augustine's own condition, that the Church to be consulted is the one Scripture demonstrates, which can be known only from Scripture. In every cause of faith the Church is to be consulted and the Church must consult Scripture. Godly teachers are to be sought out (Augustine, prologue to De doctrina christiana), but we must test their answers lest our faith rest on human documents rather than divine testimony; faith placed on human authority, not hanging on God's word, is not faith.",
+    "claims": [
+      "The Church to be consulted is the one Scripture shows to be the Church.",
+      "The Church must itself consult Scripture.",
+      "Faith that rests on human authority rather than God's word is not faith."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "marks of the Church",
+      "faith and authority",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e505"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e632": {
+    "summary": "Jerome's letter to Damasus ('I will not fear to say three hypostases, if you command'), which Bellarmine takes as total submission to papal authority. Whitaker explains that Jerome, holding three persons, suspected the word 'hypostasis' of implying three gods, and, isolated in the desert, consulted the bishop of the church of which he was a presbyter to learn its usage. The controversy was about a word, not the thing, and Jerome sought agreement with the Roman church's usage, not an oracle on doctrine.",
+    "claims": [
+      "Jerome consulted Damasus about a term, not a doctrine.",
+      "Jerome deferred to his own church's usage, not to a supreme interpretive authority."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "hypostasis",
+      "Trinitarian terminology",
+      "papal primacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e595"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e669": {
+    "summary": "Sulpicius's account of Martin telling Maximus that a secular judge must not judge a cause of the Church, and Prosper against Cassian. Whitaker grants that judgement of doctrine belongs to bishops, not emperors, but denies it follows that the Roman pontiff alone judges or interprets, and rebukes Bellarmine's leap from such premises. Prosper does not prove that the Pelagians were heretics only because Roman bishops condemned them: he refuted them with many arguments from Augustine and only at the end recorded their condemnation by Innocent, Zosimus, Boniface and Celestine. The paragraph's final sentence ('Hoc nil aliud fuit, quam probare, non aliter haereticos esse Pelagianos, quam quia damnati fuerant...') as transcribed contradicts the argument and seems to have lost a negation or a phrase.",
+    "claims": [
+      "Judgement of doctrine belongs to bishops, not secular rulers, but not to the Roman pontiff alone.",
+      "Prosper refuted the Pelagians by argument before mentioning their condemnation by Rome."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "lay jurisdiction",
+      "Pelagian controversy",
+      "papal condemnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e505"
+      ]
+    }
+  },
+  "wWpoi1-e29941-d1e711": {
+    "summary": "Vincent of Lerins, who adds to the canon of Scripture the norm of Catholic sense, and Gregory the Great on pious princes not meddling in priestly business. Whitaker accepts that individuals must not be left to private opinion but must keep the analogy of faith and the line of prophetic and apostolic interpretation; he values conciliar decrees and patristic consent, but with discrimination, since not all decrees are sound and patristic consent can never be proved; and Vincent, discussing right interpretation, never mentions the Roman pontiff. Gregory's words concern whether princes should care for religion, not who interprets Scripture. Anselm and Bernard are excused for their times. More and sharper human testimonies would still not make a demonstrative argument. This ends the reply to the third argument.",
+    "claims": [
+      "Interpretation must keep the analogy of faith and the line of prophetic and apostolic interpretation.",
+      "Conciliar decrees and patristic consent are to be used with discrimination; patristic consent can never be proved.",
+      "Vincent of Lerins never assigns interpretation to the Roman pontiff.",
+      "Human testimonies cannot yield a demonstrative argument."
+    ],
+    "concepts": [
+      "Vincent of Lerins",
+      "analogy of faith",
+      "consent of the Fathers",
+      "conciliar authority",
+      "demonstrative argument"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e29941-d1e505"
+      ]
+    }
+  }
+}

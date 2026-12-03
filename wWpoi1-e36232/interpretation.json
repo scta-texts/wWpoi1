@@ -1,0 +1,407 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-03T00:49:31Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "generation_method": "hierarchical"
+  },
+  "wWpoi1-e36232": {
+    "summary": "Chapter 9 answers Bellarmine's three arguments that Scripture is not sufficient without traditions. (1) Against the claim that neither single books nor the whole canon suffice because canonical books have perished, Whitaker says sufficiency belongs to the canon extant in each age, that lost books (Solomon's natural histories) were not necessary, and that the alleged losses (prophetic histories, an epistle to the Laodiceans) are mostly illusory. (2) Against the claim that the apostles wrote without a mandate, he argues that Scripture is inspired, that the Great Commission and explicit commands to write cover it, and that Augustine makes Christ the author of all the apostles wrote. (3) Against thirteen examples of necessary things allegedly not in Scripture, he answers one by one: remedies for women and infants under the old law and gentile salvation (faith saves without sacraments), the canon and the authenticity of particular books (Scripture attests itself to those with the Spirit, the Church's testimony being secondary; knowing every book's author is not necessary for salvation), the obscurity of doctrines like the homoousion, procession of the Spirit and original sin (Fathers proved them from Scripture; what is deduced is written), Christ's descent into hell (not certain in the Catholic sense), the sacraments, Mary's perpetual virginity, the date of Easter (a free custom), infant baptism, Luther on purgatory, and the self-reference objection (the principle itself is written).",
+    "claims": [
+      "Sufficiency belongs to the whole canon extant in each age of the Church, not to single books.",
+      "The loss of some books has not impaired the sufficiency of Scripture, and fewer books are lost than Catholics claim.",
+      "The apostles wrote by divine mandate and inspiration, so Scripture was intended as the Church's permanent rule.",
+      "Scripture authenticates itself to those who have the Spirit; the Church's reception is a secondary testimony.",
+      "Knowing the human author of each book is not necessary for salvation.",
+      "Doctrines deducible from Scripture, even with difficulty, are written, not unwritten traditions.",
+      "Faith, not sacraments, was the means of salvation for those under the old law who lacked circumcision.",
+      "Matters like the date of Easter are free customs, not necessary traditions.",
+      "That all necessary doctrine is in Scripture is itself taught in Scripture."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "canon of Scripture",
+      "inspiration",
+      "self-authentication of Scripture",
+      "necessary consequence",
+      "homoousion",
+      "descent into hell",
+      "Easter controversy",
+      "infant baptism"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "wWpoi1-e36232-d1e109",
+        "wWpoi1-e36232-d1e118",
+        "wWpoi1-e36232-d1e233",
+        "wWpoi1-e36232-d1e414",
+        "wWpoi1-e36232-d1e567",
+        "wWpoi1-e36232-d1e697",
+        "wWpoi1-e36232-d1e771",
+        "wWpoi1-e36232-d1e902",
+        "wWpoi1-e36232-d1e927",
+        "wWpoi1-e36232-d1e1086",
+        "wWpoi1-e36232-d1e1111",
+        "wWpoi1-e36232-d1e1163",
+        "wWpoi1-e36232-d1e1239",
+        "wWpoi1-e36232-d1e1285",
+        "wWpoi1-e36232-d1e1311"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e109": {
+    "summary": "Garbled chapter heading ('Caput nonum. Argumenta Adversariorum, quibus probant Scripturas sine Traditionibus non esse sufficientes') encoded as a paragraph, announcing the adversaries' arguments against the sufficiency of Scripture.",
+    "claims": [],
+    "concepts": [
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e118": {
+    "summary": "Bellarmine's first argument against sufficiency: if Scripture suffices, either the whole canon or each book does; neither, because many genuinely canonical books have perished. Whitaker concedes that sufficiency is claimed for the whole canon, not each book, and adds that in each age the canon then extant was sufficient: the five books of Moses sufficed, and with the prophets sufficed more fully. On lost books: Chrysostom thought 'he shall be called a Nazarene' and 'out of Egypt have I called my son' were in lost books because he followed the Septuagint and knew no Hebrew, but Jerome finds them in Isaiah 11:1 and Hosea 11:1; some books of Solomon (on plants and creatures) are lost, but without loss to faith, as God knew they were unnecessary; the books of Samuel, Gad, Nathan and Ahijah are the extant histories they wrote; and the 'epistle from Laodicea' (Colossians 4:16) was from the Laodiceans to Paul, not by Paul, a mistake arising from an ambiguous translation that Bellarmine, as a Greek scholar, should have seen.",
+    "claims": [
+      "The whole canon, not each single book, contains sufficient doctrine.",
+      "In each age the canon then extant was sufficient for that state of the Church.",
+      "Some writings once in the canon may be lost, but the remaining canon contains all that is necessary.",
+      "Passages Chrysostom assigned to lost books are found in the Hebrew Bible.",
+      "The histories ascribed to Samuel, Gad, Nathan and Ahijah are the extant historical books.",
+      "Colossians 4:16 refers to a letter from the Laodiceans, not a lost epistle of Paul."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "canon of Scripture",
+      "lost books",
+      "progressive revelation",
+      "Septuagint and Hebrew",
+      "epistle to the Laodiceans"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e567"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e233": {
+    "summary": "Bellarmine's second argument: if Christ or the apostles had meant to reduce God's word to a written compendium, Christ would have commanded them to write and they would have said so; they did not. Whitaker denies the minor: the apostles did not write on slight occasions without authority, for Scripture is God-breathed (2 Timothy 3:16) and holy men spoke as moved by the Spirit (2 Peter 1:21), so that they were instruments and the Spirit dictated. Moses wrote at God's command (Exodus 24:4, conceded by Cano; Hosea 8:12 'I wrote for them'), the command 'teach all nations' (Matthew 28:19) covers teaching by writing as the Spirit judged best, so that a written doctrine would suffice for all ages, and John is expressly told to write (Revelation 1:11, 14:13). Augustine (De consensu evangelistarum I.35) says Christ the head wrote whatever his members wrote, so their books should be received as if written by his own hand; Irenaeus, Athanasius and Gregory (Scripture as God's letter to his creature) agree. To Lindanus' objection that the apostles would then have written a catechism, Whitaker replies that God guided who should write, how much and when; the Creed, if composed by the apostles, is an epitome of Scripture whose articles, as Augustine says, are gathered from Scripture.",
+    "claims": [
+      "The apostles and evangelists wrote by the authority and impulse of the Holy Spirit, not on chance occasions.",
+      "The human authors were instruments; the Spirit dictated Scripture.",
+      "The command to teach all nations includes teaching by writing, so that a written doctrine would serve all ages.",
+      "Augustine teaches that Christ himself wrote what his apostles wrote.",
+      "God so guided the writers that they wrote as much as suffices.",
+      "The Creed is a summary gathered from Scripture."
+    ],
+    "concepts": [
+      "inspiration",
+      "divine mandate to write",
+      "dictation",
+      "authorship of Scripture",
+      "Great Commission",
+      "Apostles' Creed"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e118",
+        "wWpoi1-e36009-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e414": {
+    "summary": "Bellarmine's third argument: many things we must know are not in Scripture; Whitaker examines the examples. (1) Women under the old law must have had a remedy for original sin replacing circumcision: Whitaker answers that circumcision extended to women through their fathers and husbands, and Lombard (Sentences IV d.1) says faith and good works justified them, or sacrifices; also circumcision signified the transmission of sin, which passes through men. (2) Infants dying before the eighth day: their salvation does not depend on sacraments; not all who had sacraments were saved nor all without them damned, and God would not have deferred circumcision if those dying before were lost. (3) Gentiles saved under the old law: they were justified by faith in the Mediator without sacraments, and the law on proselytes is in Moses. These three spring from the error that salvation is enclosed in sacraments. (4) We must believe there are canonical books, yet Scripture cannot show this: Whitaker replies that Scripture's doctrine confirms itself and it declares itself God-breathed; comparing it to the Koran's claim of heavenly origin is impious, since the Koran contains manifest falsehoods and those with the Spirit cannot fail to recognise God speaking in Scripture (cf. question 3). Faith as taught in the Creed rests on Scripture alone, all its articles being there, and faith is born from Scripture rightly understood (Luke 24:45).",
+    "claims": [
+      "The efficacy of circumcision extended to women through the men to whom they belonged, and faith justified them.",
+      "The salvation of infants does not depend on sacraments.",
+      "Gentiles under the old law were justified by faith in the Mediator without sacraments.",
+      "The Catholic examples rest on the error that salvation is tied to sacraments.",
+      "Scripture testifies to its own divinity, and those with the Spirit recognise God speaking in it.",
+      "Comparing Scripture's self-testimony to the Koran's is impious.",
+      "All articles of the Creed are contained in Scripture, so faith rests on Scripture alone."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "circumcision",
+      "salvation of infants",
+      "justification by faith",
+      "sacramental necessity",
+      "self-authentication of Scripture",
+      "Koran"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e567"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e567": {
+    "summary": "Fifth example: we must know not only that there is a canon but which books are canonical (Mark's and Luke's Gospels genuine, those of Bartholomew and Thomas not; Romans Pauline, the letter to the Laodiceans not), which Scripture cannot tell us. Whitaker mocks the idea that Romans' authorship is not evident from its own inscription and repeats that Colossians implies a letter from the Laodiceans; Jerome attests a spurious Laodiceans rejected by all, and the extant one is unworthy of an apostle. He replies first that knowing which books are canonical is necessary, but not absolutely and equally for all: many in antiquity doubted some books yet were saved, and the Spirit does not work equally in all believers, so not all who have the Spirit recognise every canonical book; many Catholics too removed the apocrypha. Secondly, the books prove themselves by their purity and divine character to those who have the Spirit, and are confirmed secondarily by the Church, which always received these and rejected those. Augustine (De consensu I.1) gives two reasons for rejecting other gospels: the Church of that time did not credit them, and their authors inserted things contrary to the apostolic rule of faith, which could only be known from the books themselves. Bellarmine's view that the only difference between canonical and rejected books is the Church's decision is impious and absurd.",
+    "claims": [
+      "Knowing exactly which books are canonical is necessary, but not absolutely and equally for every believer.",
+      "Those who in antiquity doubted some canonical books could still be saved.",
+      "The Spirit does not give equal discernment to all who possess him.",
+      "The canonical books testify to their own divine origin to those who have the Spirit.",
+      "The Church's reception is a secondary confirmation of the canon.",
+      "Rejected gospels were excluded because their contents contradicted the apostolic rule of faith, not merely by the Church's decision.",
+      "It is impious to make the Church's decision the only difference between canonical and non-canonical books."
+    ],
+    "concepts": [
+      "canon of Scripture",
+      "self-authentication of Scripture",
+      "testimony of the Spirit",
+      "authority of the Church",
+      "apocryphal gospels",
+      "epistle to the Laodiceans"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e414",
+        "wWpoi1-e36232-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e697": {
+    "summary": "Sixth example: we must also know that the very book we have is Mark's Gospel, which Scripture cannot show. Whitaker answers that believing this Gospel was written by Mark is not absolutely necessary for salvation: one must believe it divine and true, but one who doubts its authorship, though blameworthy without cause, is not a heretic or excluded from salvation, since Scripture's authority comes from the Spirit, not from human authors. It is no more necessary than believing Hebrews is Paul's or Revelation John's; many books' authors are unknown (Joshua, Ruth, Chronicles, Esther), others name them. The same applies to the Creed (against Lindanus): doubting that the apostles composed it is not heresy if one holds its doctrine; Augustine says its contents are scattered through Scripture and collected from it, so it was not written by all the apostles, some of whom died before any book was written.",
+    "claims": [
+      "Belief that a book is divine and true is necessary, but belief in its human authorship is not strictly necessary for salvation.",
+      "The authority of Scripture comes from the Holy Spirit, not from its human authors.",
+      "Many biblical books have unknown authors without loss to their authority.",
+      "Doubting the apostolic authorship of the Creed is not heresy if one holds its doctrine.",
+      "The Creed is collected from Scripture and was not composed by all the apostles together."
+    ],
+    "concepts": [
+      "authorship of Scripture",
+      "authority of Scripture",
+      "necessity for salvation",
+      "Apostles' Creed",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e567"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e771": {
+    "summary": "Seventh example: Scripture must be understood, not only read, but much in it is ambiguous and can be understood only through those who cannot err; Bellarmine distinguishes words (the scabbard) from sense (the Spirit's sword), cites Basil that the gospel without interpretation is a bare name, and gives as obscure examples the equality of the divine persons, the procession of the Spirit, original sin and Christ's descent into hell, which can be deduced from Scripture only with great difficulty. Whitaker replies (1) that if they can be deduced from Scripture, however hard, they are written, not unwritten, as the Fathers taught; (2) that other Catholics disagree with Bellarmine and call these unwritten: Stapleton says the homoousion and the Spirit's deity cannot be proved from Scripture, Cochlaeus says the mass is easier to prove than the homoousion or the Trinity, and it is these Catholics who resemble the heretics Nazianzen mentions who called the Spirit a strange, unscriptural God. The Fathers proved the sense of these words from Scripture though not the words: Tertullian against Praxeas, Epiphanius (the homoousion is in Scripture in sense), Ambrose De fide, and Augustine against Maximinus, who sets aside both Nicaea and Rimini and argues from Scripture alone, and against Pascentius says John and Paul approve the term. Hence the Arians were refuted by Scripture, not tradition.",
+    "claims": [
+      "Whatever can be deduced from Scripture, however difficult, is written and not unwritten tradition.",
+      "Catholic writers contradict each other about whether the Trinity and homoousion are in Scripture.",
+      "Catholics who deny that the Spirit's deity is in Scripture resemble the ancient pneumatomachian heretics.",
+      "The Fathers proved the homoousion and Trinity from Scripture in sense, even though the word is not there.",
+      "Augustine against Maximinus appeals from councils to Scripture as the common judge.",
+      "The Arians were refuted by Scripture rather than by tradition."
+    ],
+    "concepts": [
+      "obscurity of Scripture",
+      "interpretation of Scripture",
+      "homoousion",
+      "Trinity",
+      "necessary consequence",
+      "Arian controversy",
+      "authority of councils"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e902",
+        "wWpoi1-e36232-d1e927",
+        "wWpoi1-e35444-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e902": {
+    "summary": "Second of Bellarmine's 'obscure' doctrines, the procession of the Holy Spirit from the Father and the Son: Whitaker says the Church rightly held it against the later Greeks, whose error was condemned at the Council of Lyons; Bonaventure, replacing Aquinas who died on the way, proved it from Scripture there, Aquinas proves it elsewhere (De potentia q.10; he cites Summa I-II q.36 a.2), and Augustine before them (In Ioannem tract. 99) proves it from Scripture. The point is that the doctrine was always defended from Scripture, not from unwritten tradition.",
+    "claims": [
+      "The procession of the Holy Spirit from the Father and the Son was defended from Scripture by Augustine, Aquinas and Bonaventure.",
+      "This doctrine is not an unwritten tradition."
+    ],
+    "concepts": [
+      "procession of the Holy Spirit",
+      "filioque",
+      "Council of Lyons",
+      "scriptural proof"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e771"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e927": {
+    "summary": "Third and fourth 'obscure' doctrines. Original sin is shown clearly enough from Scripture though the term is absent (Romans 5:12, Psalm 51), and Bellarmine favours the Pelagians by saying it is hard to prove, whereas Augustine proved it abundantly from Scripture. On Christ's descent into hell, Whitaker grants that it is hard to prove from Scripture in the Catholic sense; Andrada denies it can be proved at all (and so infers that something necessary is not in Scripture), Bellarmine says it can with difficulty, which would make it written; some Catholics misuse Psalm 16:10, Acts 2 and 1 Peter 3:19. To Andrada's appeal to the Creed, Whitaker cites Rufinus that the article was lacking in the Roman and Eastern creeds of his day and meant the same as 'buried'; the Nicene creed has burial but no descent, the Athanasian descent but no burial, suggesting one article. He then exposes the variety of Catholic opinions on the causes of the descent (Roman Catechism: freeing the fathers and showing power; Clement of Alexandria: preaching to the damned; Aquinas' three or four reasons), Augustine's admission that he had not found what the descent gave the righteous, and the uncertainty about its duration: if Christ was in hell as long as his body was in the tomb (Catechism, Aquinas), how was he with the thief in paradise that day, paradise being in heaven (2 Corinthians 12)? Hence the descent in the Catholic sense cannot be proved from Scripture and need not be believed.",
+    "claims": [
+      "Original sin can be shown clearly from Scripture, though the term is absent.",
+      "Saying original sin is hard to prove from Scripture favours the Pelagians.",
+      "Christ's descent into hell in the Catholic sense cannot be proved from Scripture.",
+      "According to Rufinus the descent article was absent from early creeds and meant the same as burial.",
+      "Catholic authorities disagree about the causes and duration of the descent.",
+      "Christ's promise to the thief places paradise in heaven, not in hell, contradicting the Catholic account of the descent.",
+      "It is not necessary to believe the descent in the Catholic sense."
+    ],
+    "concepts": [
+      "original sin",
+      "descent into hell",
+      "Apostles' Creed",
+      "limbo of the fathers",
+      "paradise",
+      "Pelagianism"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e36232-d1e771"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e1086": {
+    "summary": "Eighth example: we must believe that all sacraments were instituted by Christ as to their essence, but Scripture says this of at most two or three (Whitaker notes this argument is missing from the Sartorius edition of Bellarmine). He replies that Protestants recognise only two sacraments, instituted by Christ in matter and form, whose whole essence is in Scripture; it is no wonder the essence of the other Catholic sacraments is not declared there, since some lack matter, some form, some both.",
+    "claims": [
+      "There are only two sacraments, whose whole essence, matter and form, is set out in Scripture.",
+      "The other Catholic sacraments lack scriptural matter or form or both, so they are not true sacraments."
+    ],
+    "concepts": [
+      "sacraments",
+      "matter and form",
+      "institution by Christ",
+      "number of sacraments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e1111": {
+    "summary": "Ninth example: Mary's perpetual virginity must be believed but is not in Scripture; Cochlaeus adds the title Theotokos. Whitaker calls the latter a calumny, since the Fathers proved Mary Theotokos from Scripture against the Nestorians (Matthew 1:23, Luke 1:35). On perpetual virginity he declines to dispute it but notes that the Fathers opposing Helvidius used Scripture, not mere traditions: Proclus of Cyzicus (Ezekiel's closed gate), Ambrose (Christ commending his mother to John, which he would not have done if she had other children), Epiphanius against the Antidicomarianites, Jerome against Helvidius. So the doctrine is not wholly unwritten if the Fathers were right; Scripture calls her a virgin and nowhere says she ceased to be one. Moreover Basil says we need not dispute it curiously; it suffices that she had no children before Christ, so it is not a necessary article.",
+    "claims": [
+      "The title Theotokos was proved by the Fathers from Scripture against the Nestorians.",
+      "The Fathers defended Mary's perpetual virginity from Scripture, not from unwritten tradition.",
+      "Scripture affirms Mary's virginity and never says she bore other children.",
+      "According to Basil, perpetual virginity is not a necessary article of faith."
+    ],
+    "concepts": [
+      "perpetual virginity of Mary",
+      "Theotokos",
+      "patristic exegesis",
+      "necessary articles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e1163": {
+    "summary": "Tenth example: Christians must celebrate Easter on Sunday, since the early Church held the Quartodecimans heretics, and Scripture does not say so. Whitaker replies that the ancient controversy was over a trifle: Victor threatened to excommunicate the Eastern churches and was rebuked by Irenaeus and other bishops (Eusebius V.24/25); the East claimed John and Philip, the West Peter and Paul; Sozomen reports Polycarp and Victor agreed that each follow his own custom. So the custom was free, not necessary; perhaps the apostles kept certain days for the weak, which later hardened into law. Socrates says the apostles made no laws about feasts, the Pasch being a type that has passed away. He concludes that there was no need for the dispute and no necessity of any particular day, that the custom was ancient but free, and that the Quartodecimans were opposed from Scripture, because Christ rose on Sunday and the Christian Pasch must differ from the Jewish.",
+    "claims": [
+      "The date of Easter is a matter of free custom, not a necessary tradition.",
+      "The ancient Easter controversy was needless, as Irenaeus' rebuke of Victor shows.",
+      "According to Socrates the apostles legislated nothing about feast days, and the Pasch was a type that has ceased.",
+      "The Quartodecimans were refuted from Scripture, since Christ rose on Sunday."
+    ],
+    "concepts": [
+      "Easter controversy",
+      "Quartodecimans",
+      "adiaphora",
+      "feast days",
+      "church custom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34475-d1e244"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e1239": {
+    "summary": "Eleventh example: Lutherans and Calvinists cannot prove infant baptism from Scripture, since Lutherans require actual faith which infants lack, though Catholics can. Whitaker answers that Bellarmine contradicts himself, having earlier called infant baptism an unwritten tradition, and points out a discrepancy between the Sartorius printed edition ('neither Catholics nor Lutherans can prove it from Scripture alone') and the manuscript lectures ('Catholics can prove it from Scripture, Lutherans cannot'), which concedes it can be proved from Scripture, if not from it alone. The Lutherans can answer for themselves about infant faith, which they hold may exist though hidden; it suffices that Bellarmine concedes infant baptism can be proved from Scripture.",
+    "claims": [
+      "Bellarmine contradicts himself by calling infant baptism an unwritten tradition and then saying Catholics can prove it from Scripture.",
+      "The printed and manuscript versions of Bellarmine's lectures differ on this point.",
+      "Bellarmine's concession that infant baptism can be proved from Scripture suffices for the Protestant case."
+    ],
+    "concepts": [
+      "infant baptism",
+      "faith of infants",
+      "Lutherans",
+      "textual history of Bellarmine's Controversies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e34733-d1e294"
+      ]
+    }
+  },
+  "wWpoi1-e36232-d1e1285": {
+    "summary": "Twelfth example: Luther believed in purgatory (Assertio art. 17) yet said it could not be proved from Scripture, so something must be held that is not in Scripture. Whitaker replies that Luther believed it not as certain but as probable, 'as I believe Thomas Aquinas is a saint', that is, hardly at all, and that he wrote this early in his conflict with Rome and later changed his view.",
+    "claims": [
+      "Luther held purgatory only as a probable opinion, not as an article of faith.",
+      "Luther's early statement was later revised and cannot serve as an example of a necessary unwritten belief."
+    ],
+    "concepts": [
+      "purgatory",
+      "Luther",
+      "probable opinion",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "wWpoi1-e36232-d1e1311": {
+    "summary": "Thirteenth and last objection, a retort: Protestants say nothing must be believed that is not in Scripture; where is that written? Whitaker answers (1) that Protestants do not deny there was unwritten word of God (Christ and the apostles said much unwritten) but hold that every head of doctrine, not every particular, is written: whatever cannot be unknown without loss of faith and salvation is fully explained in Scripture; (2) that this principle itself is written, as will be shown later; (3) that the word of Deuteronomy 4:2 ('you shall not add to the word') is written, since verses 8–9 identify it with the whole law that parents must teach their children, which could not be a hidden, mystical oral law, and Moses divides it into ceremonial, judicial and moral law.",
+    "claims": [
+      "Protestants admit that Christ and the apostles spoke words not written, but hold that every necessary head of doctrine is written.",
+      "Whatever cannot be unknown without loss of faith and salvation is fully explained in Scripture.",
+      "The principle that all necessary doctrine is in Scripture is itself taught by Scripture.",
+      "The word to which nothing may be added in Deuteronomy 4:2 is the written law, not a secret oral law."
+    ],
+    "concepts": [
+      "sufficiency of Scripture",
+      "self-referential objection",
+      "heads of doctrine",
+      "Deuteronomy 4:2",
+      "written law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e35444-d1e109"
+      ]
+    }
+  }
+}
