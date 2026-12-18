@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e18191": {
@@ -31,8 +31,27 @@
       "input_ids": [
         "wWpoi1-e18191-d1e109",
         "wWpoi1-e18191-d1e125",
-        "wWpoi1-e18191-d1e365"
-      ]
+        "wWpoi1-e18191-d1e144",
+        "wWpoi1-e18191-d1e162",
+        "wWpoi1-e18191-d1e183",
+        "wWpoi1-e18191-d1e211",
+        "wWpoi1-e18191-d1e235",
+        "wWpoi1-e18191-d1e261",
+        "wWpoi1-e18191-d1e284",
+        "wWpoi1-e18191-d1e289",
+        "wWpoi1-e18191-d1e319",
+        "wWpoi1-e18191-d1e332",
+        "wWpoi1-e18191-d1e341",
+        "wWpoi1-e18191-d1e36a",
+        "wWpoi1-e18191-d1e374",
+        "wWpoi1-e18191-d1e365",
+        "wWpoi1-e18191-d1e451",
+        "wWpoi1-e18191-d1e467",
+        "wWpoi1-e18191-d1e478",
+        "wWpoi1-e18191-d1e500",
+        "wWpoi1-e18191-d1e511"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e18191-d1e109": {
@@ -46,58 +65,377 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e18191-Hd1e106"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e18191-d1e125": {
-    "summary": "Whitaker opens the question from Christ's 'Search the Scriptures' (John 5:39), from which Scripture's supreme authority follows; the dispute with the 'Papists' is where that authority comes from, which he calls perhaps the gravest controversy between them. Since Trent defined nothing and Bellarmine treats the matter only briefly under councils, he reconstructs the Catholic view from other authors. He first cites the frank subordinationists: Eck (the Church is older than Scripture and Scripture is authentic only by the Church's authority), canon law's 'the Church is above Scripture', Pighius (all Scripture's authority depends on Church tradition, which is why Mark's Gospel is received and Thomas's is not), the Hermann who said Scripture without the Church is worth no more than Aesop's fables, and Hosius who defended him. He then turns to the more cautious formula of Cochlaeus, Cano, Stapleton, Bellarmine and Andrada: Scripture is firm and divine in itself but needs the Church's approval 'for us' because of our weak intellect. Whitaker argues that this is no real difference, since deciding which books are canonical is deciding what reverence is owed to Scripture, and he quotes Andrada's harsher statement that the books themselves have no divinity that binds us to believe them. He ends by saying that the precise point of the controversy is still to be shown.",
+    "summary": "Whitaker opens the question from Christ's 'Search the Scriptures' (John 5:39): since Christ sends us to the Scriptures, their trustworthiness and authority are supreme. The dispute with the 'Papists' is where that authority comes from and what it rests on, which he calls perhaps the gravest controversy between them.",
     "claims": [
       "Christ's command to search the Scriptures implies their supreme authority and trustworthiness.",
-      "Eck, Pighius, Hermann and Hosius openly make the Church's authority greater than Scripture's.",
-      "The distinction between Scripture's authority in itself and for us is evasive: to make the canon depend on the Church is to make Scripture's reverence depend on the Church.",
-      "Andrada's claim that the sacred books contain nothing divine that binds belief shows the real tendency of the Catholic position."
+      "The question at issue is the source of Scripture's authority."
     ],
     "concepts": [
       "authority of Scripture",
-      "authority of the Church",
-      "canon",
-      "tradition",
-      "quoad se / quoad nos",
-      "approbation of Scripture",
       "status quaestionis"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e18191-d1e109",
-        "wWpoi1-e18191-d1e365"
+        "wWpoi1-e18191-d1e109"
       ]
     }
   },
-  "wWpoi1-e18191-d1e365": {
-    "summary": "Whitaker clarifies what the Catholics mean by 'Church' in this question: not the apostolic Church only (Cano and Stapleton fault Thomas Netter on this) but the succeeding and present Church, and within it the pastors, whether bishops, councils or the pope, not the whole people. He reports Stapleton's distinction that the Church as pastors commends and seals Scripture for the people subject to them, making it authentic not absolutely but 'for us'. He then states the Protestant position: the Church does approve, receive, promulgate and commend Scripture and its testimony is true and to be received; but believers do not trust Scripture only because of that commendation, since there is a surer witness, the inward testimony of the Holy Spirit, without which the Church's commendation would carry no weight. Scripture is autopistos, received because it comes from God, which is known from the Spirit; and the Church is the whole multitude of the faithful, in whose minds the Spirit has sealed this persuasion. The state of the controversy is therefore whether the Scriptures are believed sacred and canonical only on the Church's testimony or through the Spirit's internal persuasion.",
+  "wWpoi1-e18191-d1e144": {
+    "summary": "Whitaker explains his sources and his method. He would rather have drawn the Catholic view from Trent, but the council defined nothing on this, so it must be gathered from other books; Bellarmine treats the question only briefly, under councils, while Whitaker places it here because the nature of Scripture includes its authority.",
     "claims": [
-      "For the Catholics, 'Church' here means the present Church's pastors, councils or pope.",
-      "Protestants do not reject the Church's testimony to Scripture; they accept and commend it.",
-      "The inward testimony of the Holy Spirit is a surer witness than the Church's, and without it the Church's testimony is mute.",
-      "Scripture is autopistos and has all its authority from God.",
-      "The Church that knows Scripture's divinity from the Spirit is the whole body of the faithful, not the clergy alone."
+      "The Council of Trent defined nothing on the source of Scripture's authority.",
+      "The question of Scripture's authority belongs to the treatment of Scripture's nature."
     ],
     "concepts": [
-      "Church",
-      "pastors",
-      "internal testimony of the Holy Spirit",
-      "autopistia",
-      "testimony of the Church",
-      "status quaestionis",
-      "faithful"
+      "authority of Scripture",
+      "method",
+      "Council of Trent"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e18191-d1e125"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e162": {
+    "summary": "Whitaker announces the charge he will prove. The more learned Catholics, Bellarmine among them, deny that they put Scripture below the Church and complain of injustice; he replies that their own leading theologians make Scripture's authority hang on the Church, so the charge is fair.",
+    "claims": [
+      "Catholic theologians of standing make Scripture's authority depend on the Church, and so make Scripture inferior to it."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "authority of the Church",
+      "subordination of Scripture to the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e144"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e183": {
+    "summary": "First witness for the charge: Eck holds that the Church is older than Scripture, that Scripture is authentic only by the Church's authority, and that it is heretical to rank Scripture's authority above the Church's. Whitaker sees here an open subjection of Scripture to the Church, matching the canon-law tag 'the Church is above Scripture'.",
+    "claims": [
+      "Eck openly subjects Scripture to the Church by making its authenticity depend on the Church's authority."
+    ],
+    "concepts": [
+      "authority of the Church",
+      "authenticity of Scripture",
+      "priority of the Church",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e162"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e211": {
+    "summary": "Second witness: Pighius argues that all the authority Scripture has for us depends necessarily on Church tradition. His proof is the reception of the Gospels: Mark and Luke, who were not apostles or had not seen Christ, are received, while those of Thomas and Nicodemus are rejected.",
+    "claims": [
+      "Pighius makes all of Scripture's authority among us depend on the tradition of the Church.",
+      "For Pighius the selection of the Gospels shows that the Church, not the author's standing, decides canonicity."
+    ],
+    "concepts": [
+      "tradition",
+      "authority of the Church",
+      "canon",
+      "reception of the Gospels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e183"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e235": {
+    "summary": "Third witness: a certain Hermann said that without the Church's testimony the Scriptures are worth no more than Aesop's fables, and Hosius defended the saying as pious against Brenz. Whitaker calls it blasphemous and concludes from all these authors that the Catholics in fact hold the Church's authority to be greater than Scripture's.",
+    "claims": [
+      "The claim that Scripture without the Church's testimony has no more weight than fables is blasphemous.",
+      "These authors show that the Catholics hold the Church's authority to be greater than Scripture's."
+    ],
+    "concepts": [
+      "testimony of the Church",
+      "authority of the Church",
+      "blasphemy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e261": {
+    "summary": "Whitaker turns to the more cautious Catholics. Cochlaeus distinguishes Scripture in itself, which is firm, clear and worthy of belief as God's work, from Scripture for us, which needs the Church's approval because our mind is weak; he supports this with Aristotle's comparison of our intellect to the eyes of owls in sunlight.",
+    "claims": [
+      "Cochlaeus holds that Scripture is certain in itself but needs the Church's approval for us because of the weakness of our intellect."
+    ],
+    "concepts": [
+      "quoad se / quoad nos",
+      "approbation of Scripture",
+      "weakness of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e235"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e284": {
+    "summary": "Cano takes the same cautious position: it is not evident to us that the Scriptures came from God except by the testimony of the Church.",
+    "claims": [
+      "Cano holds that Scripture's divine origin is known to us only through the Church's testimony."
+    ],
+    "concepts": [
+      "testimony of the Church",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e261"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e289": {
+    "summary": "Stapleton's statement of the question: it is not whether Scripture is sacred in itself, but how we know that it is. He therefore blames Calvin for saying that the Catholics make the reverence due to Scripture depend on the Church, since that concerns Scripture in itself, while what depends on the Church is which books are counted in the canon, which concerns us.",
+    "claims": [
+      "Stapleton distinguishes the reverence owed to Scripture in itself from the Church's judgement about which books are canonical for us."
+    ],
+    "concepts": [
+      "status quaestionis",
+      "quoad se / quoad nos",
+      "canon",
+      "reverence for Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e284"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e319": {
+    "summary": "Whitaker's reply to Stapleton's distinction: the two statements come to the same thing. The reverence due to Scripture is found only in the canonical books, so whoever makes the canon depend on the Church's judgement makes the reverence depend on it too.",
+    "claims": [
+      "To make the canon depend on the Church's judgement is to make the reverence due to Scripture depend on it."
+    ],
+    "concepts": [
+      "canon",
+      "reverence for Scripture",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e289"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e332": {
+    "summary": "Bellarmine holds the same view as Stapleton: Scripture does not need the Church's approval, and when the Church is said to approve the books, this means only that it declares them canonical.",
+    "claims": [
+      "Bellarmine reduces the Church's approval of Scripture to a declaration that the books are canonical."
+    ],
+    "concepts": [
+      "approbation of Scripture",
+      "declaration of the canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e319"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e341": {
+    "summary": "Andrada's two statements are set side by side. In one he says, tolerably, that the Church does not give Scripture its authority but declares it to us; in the other, 'much more perversely', that the books themselves contain no divinity that binds us to believe, and that only the Church's authority makes it impious to resist them.",
+    "claims": [
+      "The view that Scripture is divine in itself but recognised only through the Church could seem tolerable.",
+      "Andrada's denial that anything in the books themselves binds us to believe shows a worse doctrine beneath the moderate formula."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "declaration of the canon",
+      "divinity of Scripture",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e332"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e36a": {
+    "summary": "Canisius is cited for the claim that the Church's authority is necessary to us first of all for telling the true and canonical Scriptures from the spurious.",
+    "claims": [
+      "Canisius holds the Church's authority necessary for distinguishing canonical from spurious Scriptures."
+    ],
+    "concepts": [
+      "canon",
+      "authority of the Church",
+      "discernment of books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e341"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e374": {
+    "summary": "Whitaker sums up the refined Catholic position: Scripture depends on the Church not in itself but for us. He finds the formula obscure, grants that it may look acceptable, and promises to show where the real point of the controversy lies.",
+    "claims": [
+      "The refined Catholic position is that Scripture has authority in itself, but that this is evident to us only through the Church."
+    ],
+    "concepts": [
+      "quoad se / quoad nos",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e36a"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e365": {
+    "summary": "Whitaker clarifies what the Catholics mean by 'Church' in this question: not only the apostolic Church (Cano and Stapleton fault Thomas Netter for that) but the present one, and in it the pastors, councils or pope, not the whole people. Stapleton adds that the Church as pastors commends and seals Scripture to those under them, making it authentic not absolutely but for us, while the Church as people only reveres it.",
+    "claims": [
+      "For the Catholics, 'Church' here means the pastors, councils or pope of the present Church.",
+      "Stapleton holds that the pastors' sealing makes Scripture authentic for us, not in itself."
+    ],
+    "concepts": [
+      "Church",
+      "pastors",
+      "quoad se / quoad nos",
+      "consignation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e374"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e451": {
+    "summary": "Whitaker begins the Protestant position with what is conceded: it belongs to the Church to approve, acknowledge, receive, promulgate and commend Scripture, and its testimony is true and to be received by all. The charge that Protestants reject the Church's testimony is false.",
+    "claims": [
+      "The Church rightly approves, receives and commends Scripture, and its testimony is true.",
+      "Protestants do not reject the Church's testimony to Scripture."
+    ],
+    "concepts": [
+      "testimony of the Church",
+      "approbation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e365"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e467": {
+    "summary": "The Protestant denial: Scripture is not believed only because of the Church's commendation. A surer and clearer testimony persuades us that these books are sacred, the inward testimony of the Holy Spirit, without which the Church's commendation would carry no weight with us.",
+    "claims": [
+      "Scripture is not believed solely on the Church's commendation.",
+      "The inward testimony of the Holy Spirit is surer than the Church's, which has no weight without it."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "testimony of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e451"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e478": {
+    "summary": "Against the charge that Protestants despise the Church's authority, Whitaker says they accept its testimony gladly but hold another to be surer and more august. The sum of their view is that Scripture is autopistos: it has all its authority from itself and is received not only because the Church ordered it but because it came from God, which is known from the Holy Spirit.",
+    "claims": [
+      "Scripture is autopistos, having all its authority and credibility from itself.",
+      "Scripture is to be received because it comes from God, which is known with certainty from the Holy Spirit."
+    ],
+    "concepts": [
+      "autopistia",
+      "testimony of the Church",
+      "divine origin of Scripture",
+      "internal testimony of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e467"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e500": {
+    "summary": "Whitaker gives his own meaning of 'Church': not pastors, bishops, councils or pope, but the whole multitude of the faithful, who have learned from the Holy Spirit that this Scripture is sacred and in whose minds the Spirit has sealed that persuasion.",
+    "claims": [
+      "The Church that knows Scripture to be divine is the whole body of the faithful, taught by the Spirit."
+    ],
+    "concepts": [
+      "Church",
+      "faithful",
+      "internal testimony of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e478"
+      ]
+    }
+  },
+  "wWpoi1-e18191-d1e511": {
+    "summary": "The state of the controversy in its final form: whether the Scriptures are to be believed sacred and canonical only because of the Church's testimony, or rather because of the Holy Spirit's internal persuasion, which makes Scripture appear to us as it is in itself and without which the Church's testimony is mute and powerless.",
+    "claims": [
+      "The question is whether Scripture is believed canonical only on the Church's testimony or through the Spirit's internal persuasion."
+    ],
+    "concepts": [
+      "status quaestionis",
+      "testimony of the Church",
+      "internal testimony of the Holy Spirit",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e18191-d1e500"
       ]
     }
   }

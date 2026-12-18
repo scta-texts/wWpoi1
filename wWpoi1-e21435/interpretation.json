@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e21435": {
@@ -31,8 +31,22 @@
       "generation_method": "descendant_summaries",
       "input_ids": [
         "wWpoi1-e21435-d1e109",
-        "wWpoi1-e21435-d1e116"
-      ]
+        "wWpoi1-e21435-d1e116",
+        "wWpoi1-e21435-d1e123",
+        "wWpoi1-e21435-d1e137",
+        "wWpoi1-e21435-d1e179",
+        "wWpoi1-e21435-d1e202",
+        "wWpoi1-e21435-d1e214",
+        "wWpoi1-e21435-d1e230",
+        "wWpoi1-e21435-d1e246",
+        "wWpoi1-e21435-d1e270",
+        "wWpoi1-e21435-d1e296",
+        "wWpoi1-e21435-d1e305",
+        "wWpoi1-e21435-d1e316",
+        "wWpoi1-e21435-d1e345",
+        "wWpoi1-e21435-d1e375"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e21435-d1e109": {
@@ -44,37 +58,272 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e21435-Hd1e106"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e21435-d1e116": {
-    "summary": "Stapleton's sixth argument rests on Augustine's dictum 'I would not believe the Gospel unless the authority of the catholic Church moved me', which Stapleton says tormented the Protestants and which every Papist quotes. With Calvin (Institutes 1.7), Musculus and Peter Martyr, Whitaker holds that Augustine speaks of himself as a Manichee ('I would not have believed'), as the surrounding words show ('What would you do with someone who says, I do not believe?'; 'If I obeyed those who said, Believe the Gospel...'). He answers Stapleton's six reasons for reading it of the catholic Augustine: Augustine was an heretic not obstinate but eager for truth, open to the true Church's authority; he describes the Church as he now sees it; unbelievers can be brought to faith by preaching; the necessity of believing Acts holds whether he speaks as Manichee or catholic; though as bishop Augustine was held in the Church by its name and the consent of nations, he valued the truth of doctrine more and would leave for it; and it contradicts Augustine (believers understand with God illuminating the mind within) and reason (believers have the Spirit, whose authority exceeds the Church's) to say a believer believes only on the Church's authority. Being moved differs from being persuaded: the Samaritans came to Christ on the woman's testimony but then believed because they heard him (John 4:42). Driedo applies the dictum only to the apostolic Church (now the Church is known by the Gospel), and Bellarmine's manuscript lectures say the Church is the cause proposing the Gospel, not the first foundation of faith; neither supports the claim that canonical books are distinguished only by the Church's authority.",
+    "summary": "Stapleton's sixth argument is Augustine's dictum: 'I would not believe the Gospel unless the authority of the catholic Church moved me' (Contra epistolam fundamenti 5).",
     "claims": [
-      "Augustine's dictum describes his conversion from Manicheism through the Church's voice.",
-      "A sincere heretic eager for truth can be moved by the authority of the true Church.",
-      "Augustine valued the truth of doctrine above the Church's name and the consent of peoples.",
-      "Believers are held in faith by the Spirit's authority, which is greater than the Church's.",
-      "The Church's authority first moves us to acknowledge Scripture; reading it with the Spirit's inward persuasion produces true faith.",
-      "Driedo and Bellarmine concede that the Church proposes the Gospel but is not the foundation of faith.",
-      "Now the Gospel is the true mark of the Church, rather than the Church the warrant for the Gospel."
+      "Stapleton rests his sixth argument on Augustine's dictum about the Gospel and the Church."
     ],
     "concepts": [
       "Augustine",
-      "Contra epistolam fundamenti",
-      "Manichees",
-      "conversion",
-      "compulsion and persuasion",
-      "internal testimony of the Holy Spirit",
-      "marks of the Church",
-      "foundation of faith"
+      "authority of the Church",
+      "Gospel"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e21435-d1e109",
-        "wWpoi1-e21177-d1e272",
-        "wWpoi1-e21177-d1e141"
+        "wWpoi1-e21435-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e123": {
+    "summary": "Stapleton boasts that these words tormented the Protestants. Whitaker answers that they also misled some scholastics, as Stapleton admits, and that every Papist brings them up within three words of conversation.",
+    "claims": [],
+    "concepts": [
+      "Augustine",
+      "polemic"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e137": {
+    "summary": "The Protestant reply (Calvin, Musculus, Peter Martyr): Augustine speaks of himself as a Manichee, so 'I would not believe' means 'I would not have believed'. Whitaker confirms it from the context: just before he asks what one would do with a man who says 'I do not believe', and just after he speaks of obeying those who told him to believe the Gospel. He is describing how the Church's voice made a catholic of a Manichee.",
+    "claims": [
+      "Augustine's dictum describes himself as a Manichee moved by the Church to believe the Gospel.",
+      "The context of the dictum shows that he speaks as one who does not yet believe."
+    ],
+    "concepts": [
+      "Augustine",
+      "Manichees",
+      "conversion",
+      "exegesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e123"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e179": {
+    "summary": "Stapleton holds that Augustine speaks as a catholic. His first reason is that an unbeliever grants nothing to the Church's authority. Whitaker replies that Augustine was not an unbeliever but a heretic by mistake, eager for truth and never doubting that he should agree with the true Church. Such people are easily moved by its authority.",
+    "claims": [
+      "A heretic who errs without malice and seeks the truth can be moved by the Church's authority."
+    ],
+    "concepts": [
+      "Augustine",
+      "heresy",
+      "good faith",
+      "conversion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e137"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e202": {
+    "summary": "Stapleton's second reason: a heretic is not moved by the authority of a catholic Church that he does not recognise. Whitaker replies that Augustine speaks of the Church as he sees it now, as a catholic, not as he saw it when a Manichee.",
+    "claims": [
+      "Augustine names the Church as he now understands it, not as he did as a Manichee."
+    ],
+    "concepts": [
+      "Augustine",
+      "catholic Church",
+      "Manichees"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e179"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e214": {
+    "summary": "Stapleton's third reason: unbelievers do not believe preaching ministers, as Augustine says he did. Whitaker replies that they do not while they remain unbelievers, but preaching can bring them to faith, and then they obey; this is how Augustine became a catholic.",
+    "claims": [
+      "Unbelievers can be brought to faith by the preaching of the word."
+    ],
+    "concepts": [
+      "preaching",
+      "conversion",
+      "unbelief",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e202"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e230": {
+    "summary": "Stapleton's fourth reason: Augustine says that he must believe Acts, so he speaks as a catholic. Whitaker finds no force in this: Manichee or catholic, he had to believe it because it was God's word, and everyone must receive or reject Gospels and Acts alike.",
+    "claims": [
+      "The obligation to believe Acts rests on its being God's word, whoever is speaking."
+    ],
+    "concepts": [
+      "Acts of the Apostles",
+      "word of God",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e214",
+        "wWpoi1-e21177-d1e290"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e246": {
+    "summary": "Stapleton's fifth reason: Augustine says that even as a bishop he was held in the Church by its name and the consent of peoples. Whitaker grants it but points to a firmer argument in the same chapter, the truth of doctrine: if the Manichees could show it, Augustine would leave name and consent for them.",
+    "claims": [
+      "Augustine gave more weight to the truth of doctrine than to the Church's judgement and authority."
+    ],
+    "concepts": [
+      "Augustine",
+      "truth of doctrine",
+      "consent of peoples",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e230"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e270": {
+    "summary": "Stapleton's last reason: elsewhere Augustine has the Church seal the canon for believers, so he speaks here as a believer. First reply: it contradicts Augustine for a believer to believe the Gospel only on the Church's authority, since he says (chapter 14) that those made stronger in faith understand what they believe by God himself illuminating the mind within, not by men.",
+    "claims": [
+      "Believers understand what they believe through God illuminating the mind within.",
+      "Believers do not believe only on the Church's authority."
+    ],
+    "concepts": [
+      "illumination",
+      "faith and understanding",
+      "Augustine",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e246"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e296": {
+    "summary": "Second reply: it also contradicts reason. All believers have the Holy Spirit, whose authority is greater than the Church's, so it is his rather than the Church's authority that keeps them in true faith.",
+    "claims": [
+      "Believers are kept in faith by the Spirit's authority, which is greater than the Church's."
+    ],
+    "concepts": [
+      "Holy Spirit",
+      "faith",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e270",
+        "wWpoi1-e21435-d1e179"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e305": {
+    "summary": "Third reply, by concession: believers too are moved by the Church's authority to receive Scripture; no Christian is unmoved when Christ's Church commends it. But it does not follow that they are fully persuaded in this way, or for no stronger reason.",
+    "claims": [
+      "The Church's commendation moves believers but does not by itself fully persuade them."
+    ],
+    "concepts": [
+      "compulsion and persuasion",
+      "testimony of the Church",
+      "faithful"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e296"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e316": {
+    "summary": "Being moved differs from being persuaded, as with the Samaritans of John 4: the woman's testimony moved them to go to Christ, but they then believed because they had heard him themselves. So the Church first moves us to acknowledge Scripture; reading and understanding it, we come to true faith, above all because the Spirit persuades us within that this is God's voice.",
+    "claims": [
+      "To be moved to consider Scripture is different from being persuaded of its truth.",
+      "As the Samaritans believed from hearing Christ, we believe Scripture from reading it with the Spirit's inward persuasion."
+    ],
+    "concepts": [
+      "compulsion and persuasion",
+      "Samaritan woman",
+      "internal testimony of the Holy Spirit",
+      "occasion and ground of belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e305",
+        "wWpoi1-e21177-d1e208"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e345": {
+    "summary": "Whitaker calls Catholic authors against Stapleton's use of the dictum. Driedo restricts it to the primitive Church of the apostles; of the present one Augustine would rather say that he would not recognise it as Christian unless the Gospels taught him. So the Church is now believed because of the Gospel, and the Gospel is the truest mark of the Church.",
+    "claims": [
+      "Driedo applies Augustine's dictum only to the apostolic Church.",
+      "The Church is now recognised by the Gospel, which is its truest mark."
+    ],
+    "concepts": [
+      "Driedo",
+      "primitive Church",
+      "marks of the Church",
+      "Gospel"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e316"
+      ]
+    }
+  },
+  "wWpoi1-e21435-d1e375": {
+    "summary": "Bellarmine's manuscript lectures are cited as a second Catholic witness: Augustine speaks of the Church as the cause that proposes the Gospel, not as the first foundation of faith. Whitaker agrees that without the Church's commendation we would never emerge from error, but not that the canonical books are distinguished only by its authority.",
+    "claims": [
+      "The Church proposes the Gospel but is not the first foundation of faith.",
+      "The Church's necessary role in commending Scripture does not make its authority the only criterion of the canon."
+    ],
+    "concepts": [
+      "Bellarmine",
+      "proposal of faith",
+      "foundation of faith",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21435-d1e345"
       ]
     }
   }

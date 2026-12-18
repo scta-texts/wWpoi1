@@ -36,7 +36,10 @@
         "wWpoi1-e24381-d1e109",
         "wWpoi1-e24381-d1e122",
         "wWpoi1-e24381-d1e329"
-      ]
+      ],
+      "revalidated": true,
+      "generated_at": "2026-12-18T17:36:05Z",
+      "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c"
     }
   },
   "wWpoi1-e24381-d1e109": {
@@ -81,7 +84,10 @@
         "wWpoi1-e24381-d1e109",
         "wWpoi1-e24381-d1e329",
         "wWpoi1-e18191-d1e125"
-      ]
+      ],
+      "revalidated": true,
+      "generated_at": "2026-12-18T17:36:05Z",
+      "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c"
     }
   },
   "wWpoi1-e24381-d1e329": {

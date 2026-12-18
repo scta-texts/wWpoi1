@@ -58,7 +58,10 @@
         "wWpoi1-e26036-d1e1450",
         "wWpoi1-e26036-d1e1476",
         "wWpoi1-e26036-d1e1511"
-      ]
+      ],
+      "revalidated": true,
+      "generated_at": "2026-12-18T17:36:05Z",
+      "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c"
     }
   },
   "wWpoi1-e26036-d1e109": {
@@ -202,8 +205,11 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e26036-d1e232",
-        "wWpoi1-e18902-d1e365"
-      ]
+        "wWpoi1-e18902-d1e507"
+      ],
+      "revalidated": true,
+      "generated_at": "2026-12-18T17:36:05Z",
+      "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c"
     }
   },
   "wWpoi1-e26036-d1e412": {

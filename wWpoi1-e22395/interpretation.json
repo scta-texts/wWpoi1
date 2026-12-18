@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T02:30:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e22395": {
@@ -40,28 +40,112 @@
       "input_ids": [
         "wWpoi1-e22395-d1e109",
         "wWpoi1-e22395-d1e118",
+        "wWpoi1-e22395-d1e120",
+        "wWpoi1-e22395-d1e133",
+        "wWpoi1-e22395-d1e165",
+        "wWpoi1-e22395-d1e185",
+        "wWpoi1-e22395-d1e226",
         "wWpoi1-e22395-d1e229",
         "wWpoi1-e22395-d1e277",
+        "wWpoi1-e22395-d1e311",
+        "wWpoi1-e22395-d1e365",
         "wWpoi1-e22395-d1e333",
+        "wWpoi1-e22395-d1e432",
+        "wWpoi1-e22395-d1e448",
+        "wWpoi1-e22395-d1e467",
+        "wWpoi1-e22395-d1e484",
+        "wWpoi1-e22395-d1e502",
         "wWpoi1-e22395-d1e403",
+        "wWpoi1-e22395-d1e579",
         "wWpoi1-e22395-d1e462",
         "wWpoi1-e22395-d1e510",
+        "wWpoi1-e22395-d1e708",
+        "wWpoi1-e22395-d1e723",
+        "wWpoi1-e22395-d1e736",
+        "wWpoi1-e22395-d1e758",
         "wWpoi1-e22395-d1e582",
         "wWpoi1-e22395-d1e634",
         "wWpoi1-e22395-d1e655",
+        "wWpoi1-e22395-d1e876",
         "wWpoi1-e22395-d1e684",
+        "wWpoi1-e22395-d1e925",
         "wWpoi1-e22395-d1e721",
         "wWpoi1-e22395-d1e739",
+        "wWpoi1-e22395-d1e1031",
+        "wWpoi1-e22395-d1e1055",
+        "wWpoi1-e22395-d1e1073",
+        "wWpoi1-e22395-d1e1084",
+        "wWpoi1-e22395-d1e1102",
+        "wWpoi1-e22395-d1e1140",
+        "wWpoi1-e22395-d1e1158",
+        "wWpoi1-e22395-d1e1179",
+        "wWpoi1-e22395-d1e1223",
+        "wWpoi1-e22395-d1e1245",
+        "wWpoi1-e22395-d1e1270",
+        "wWpoi1-e22395-d1e1307",
+        "wWpoi1-e22395-d1e1335",
         "wWpoi1-e22395-d1e985",
+        "wWpoi1-e22395-d1e1382",
+        "wWpoi1-e22395-d1e1406",
+        "wWpoi1-e22395-d1e1435",
         "wWpoi1-e22395-d1e1087",
+        "wWpoi1-e22395-d1e1512",
+        "wWpoi1-e22395-d1e1529",
+        "wWpoi1-e22395-d1e1563",
+        "wWpoi1-e22395-d1e1605",
+        "wWpoi1-e22395-d1e1654",
+        "wWpoi1-e22395-d1e1689",
+        "wWpoi1-e22395-d1e1705",
+        "wWpoi1-e22395-d1e1723",
+        "wWpoi1-e22395-d1e1752",
         "wWpoi1-e22395-d1e1292",
+        "wWpoi1-e22395-d1e1803",
+        "wWpoi1-e22395-d1e1823",
+        "wWpoi1-e22395-d1e1866",
+        "wWpoi1-e22395-d1e1894",
+        "wWpoi1-e22395-d1e1938",
+        "wWpoi1-e22395-d1e1962",
+        "wWpoi1-e22395-d1e1978",
         "wWpoi1-e22395-d1e1431",
+        "wWpoi1-e22395-d1e2036",
+        "wWpoi1-e22395-d1e2065",
+        "wWpoi1-e22395-d1e2092",
+        "wWpoi1-e22395-d1e2119",
+        "wWpoi1-e22395-d1e2144",
         "wWpoi1-e22395-d1e1966",
+        "wWpoi1-e22395-d1e2203",
+        "wWpoi1-e22395-d1e2217",
+        "wWpoi1-e22395-d1e2241",
+        "wWpoi1-e22395-d1e2262",
+        "wWpoi1-e22395-d1e2285",
+        "wWpoi1-e22395-d1e2303",
+        "wWpoi1-e22395-d1e2316",
         "wWpoi1-e22395-d1e1674",
+        "wWpoi1-e22395-d1e2402",
+        "wWpoi1-e22395-d1e2426",
+        "wWpoi1-e22395-d1e2435",
         "wWpoi1-e22395-d1e2290",
+        "wWpoi1-e22395-d1e2527",
         "wWpoi1-e22395-d1e1826",
-        "wWpoi1-e22395-d1e1896"
-      ]
+        "wWpoi1-e22395-d1e2586",
+        "wWpoi1-e22395-d1e2642",
+        "wWpoi1-e22395-d1e1896",
+        "wWpoi1-e22395-d1e2666",
+        "wWpoi1-e22395-d1e2706",
+        "wWpoi1-e22395-d1e2733",
+        "wWpoi1-e22395-d1e2760",
+        "wWpoi1-e22395-d1e2774",
+        "wWpoi1-e22395-d1e2788",
+        "wWpoi1-e22395-d1e2805",
+        "wWpoi1-e22395-d1e2832",
+        "wWpoi1-e22395-d1e2845",
+        "wWpoi1-e22395-d1e2869",
+        "wWpoi1-e22395-d1e2878",
+        "wWpoi1-e22395-d1e2903",
+        "wWpoi1-e22395-d1e2925",
+        "wWpoi1-e22395-d1e2939"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e109": {
@@ -76,32 +160,126 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e22395-Hd1e106"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e118": {
-    "summary": "Having answered the Catholic arguments, Whitaker gives the first Protestant argument: if Scripture had divine authority before any public judgement of the Church, it has canonical authority for us of itself. He proves the minor four ways. The Catholics admit the Church only declares Scripture authentic; but 'authentic' means self-sufficient and self-commending, so what is authentic in itself must be authentic for us, or it could not be declared so. The judgements of Fathers and councils are recent compared with Scripture, so for centuries there would have been no canon, yet the Fathers and councils treat the books as already canonical. The supposed judgement of the Church must be found somewhere: in the Fathers and councils, whose authenticity is no surer than Scripture's, or in the present Church's living voice, which can be shown to be the true Church only from Scripture. And a council gathered to seal the canon must act by some authority: private revelation outside the word (which Protestants reject as fanatical and Anabaptist) or Scripture, which would then have canonical authority before the Church's judgement.",
-    "claims": [
-      "What is authentic in itself must be authentic for us, or it could not be declared authentic.",
-      "The Fathers and councils received the Scriptures as already canonical before any formal judgement.",
-      "The authenticity of the Fathers' writings and councils' decrees is no surer than that of Scripture.",
-      "The true Church can be proved only from Scripture's authority.",
-      "A council that seals the canon must act on Scripture's authority, unless it claims revelation outside the word."
-    ],
+    "summary": "Transition from the refutation of the Catholic arguments, which Whitaker thinks should satisfy any fair reader, to the arguments for the Protestant position.",
+    "claims": [],
     "concepts": [
-      "authenticity",
-      "priority of Scripture over the Church",
-      "councils",
-      "living voice of the Church",
-      "enthusiasm",
-      "marks of the Church"
+      "method"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e109",
-        "wWpoi1-e18902-d1e966"
+        "wWpoi1-e22395-d1e109"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e120": {
+    "summary": "First argument: if Scripture had divine authority before any public judgement of the Church, it has canonical authority for us from itself and does not depend on the Church. The major premise is taken as evident, and four reasons are to prove the minor, that Scripture did have such authority first.",
+    "claims": [
+      "If Scripture had divine authority before any public judgement of the Church, its authority for us does not depend on the Church."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "priority of Scripture",
+      "judgement of the Church",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e133": {
+    "summary": "First reason for the minor: the Catholics themselves say that the Church does not make Scripture authentic but only declares it so. From the meaning of 'authentic' (what suffices for itself, commends itself and has credit from itself) Whitaker argues that what is authentic in itself must be authentic for us too; otherwise it could not even be declared so. This undercuts the distinction between Scripture in itself and for us.",
+    "claims": [
+      "The authentic is what has credit and authority from itself.",
+      "What is authentic in itself is authentic also for us, so the Church's declaration presupposes it."
+    ],
+    "concepts": [
+      "authenticity of Scripture",
+      "autopistia",
+      "declaration of the canon",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e165": {
+    "summary": "Second reason: the judgement of Fathers, councils and Church is recent compared with Scripture. If Scripture's authority depended on it, there would have been no certain canon for many centuries. The Fathers and councils list books that were already held canonical, and any public judgement the opponents produce will turn out to be later than the recognition of the books.",
+    "claims": [
+      "The books were held canonical before any public judgement of Fathers or councils.",
+      "If the canon depended on such a judgement, there would have been no certain canon for centuries."
+    ],
+    "concepts": [
+      "antiquity of Scripture",
+      "canon",
+      "councils",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e133",
+        "wWpoi1-e22395-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e185": {
+    "summary": "Third reason, pursued as a chain of questions: where is this judgement of the Church found? If in the Fathers and councils, their books are no better attested than those of Moses and Paul. If in the Church's living voice, the appeal to the ancient Church is given up; and that the present voice is the true Church's can be proved only from Scripture, whose authority is therefore more certain.",
+    "claims": [
+      "The authorship of patristic and conciliar texts is no more certain than that of the biblical books.",
+      "The true Church can be proved only from Scripture, so Scripture's authority is more certain than the Church's."
+    ],
+    "concepts": [
+      "judgement of the Church",
+      "living voice of the Church",
+      "certainty",
+      "marks of the Church",
+      "regress"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e165",
+        "wWpoi1-e22395-d1e120"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e226": {
+    "summary": "Fourth reason, a dilemma about the assembly that is to seal the canon: by what authority does it meet? If by inward revelation apart from the word, that is fanatical and Anabaptist; if by Scripture's authority, Scripture was canonical before the Church confirmed it. To grant this only for the part of Scripture that authorises the Church is arbitrary. This ends the first argument.",
+    "claims": [
+      "A Church assembling to seal the canon must already rely on Scripture's authority.",
+      "Revelations apart from the word are to be rejected."
+    ],
+    "concepts": [
+      "dilemma",
+      "councils",
+      "canon",
+      "private revelation",
+      "priority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e185",
+        "wWpoi1-e22395-d1e120",
+        "wWpoi1-e18902-d1e1182"
       ]
     }
   },
@@ -122,73 +300,225 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e118"
-      ]
+        "wWpoi1-e22395-d1e120"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e277": {
-    "summary": "Third argument: if the Church's authority for us depends on Scripture's, Scripture's cannot depend on the Church's. Asked how they know the Church does not err in sealing the canon, the Catholics say it is ruled by the Spirit, as Christ promised; and they cite Matt 28:20, Matt 18:20, John 15:26 and 16:13. Whitaker accepts these as clear testimonies, but they show that the Church's authority depends on Scripture. It is a vicious circle to claim to give Scripture authority for us while drawing all one's own authority from Scripture.",
+    "summary": "Third argument, stated as a syllogism: if the Church's authority for us depends on Scripture's, then Scripture's authority for us does not in turn depend on the Church's. The consequence is taken as firm, and the minor premise is proved in what follows.",
     "claims": [
-      "The Church's claim to be ruled by the Spirit rests on Christ's promises in Scripture.",
-      "Therefore the Church's authority depends on Scripture, not the reverse.",
-      "To give Scripture authority while drawing one's authority from Scripture is circular."
+      "If the Church's authority for us depends on Scripture, Scripture's authority for us does not depend on the Church."
     ],
     "concepts": [
       "authority of the Church",
-      "infallibility",
-      "promises of Christ",
-      "circular reasoning",
-      "priority of Scripture over the Church"
+      "authority of Scripture",
+      "dependence",
+      "circularity"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e118"
+        "wWpoi1-e22395-d1e229"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e311": {
+    "summary": "Proof of the minor premise by questioning the Church's claim not to err about the canon. The Catholics say that it is ruled by the Holy Spirit; Whitaker grants that a Church always so ruled would not err, but asks how we know that it is. They answer that Christ promised it, and for the promise they cite texts of Scripture (Matt 28:20; 18:20; John 15:26; 16:13).",
+    "claims": [
+      "The Church's claim to inerrancy rests on promises found in Scripture."
+    ],
+    "concepts": [
+      "infallibility of the Church",
+      "Holy Spirit",
+      "promises of Christ",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e277"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e365": {
+    "summary": "The conclusion turned on the Catholics: the texts are clear and certain, but they show that the Church's authority depends on Scripture. It is a circle to claim to give Scripture its authority for us while taking all one's own authority from it. Books that give the Church its credit must have greater authority and be authentic of themselves.",
+    "claims": [
+      "The Church's authority depends on Scripture, not Scripture's on the Church.",
+      "It is circular to derive the Church's authority from Scripture and Scripture's from the Church."
+    ],
+    "concepts": [
+      "circularity",
+      "authority of the Church",
+      "authority of Scripture",
+      "retorsion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e311"
       ]
     }
   },
   "wWpoi1-e22395-d1e333": {
-    "summary": "Fourth argument: Scripture has such power in itself to seize and persuade our minds that it is autopistos, canonical and authentic for us. The word is a seed (Luke 8:11; 1 Pet 1:23) that shows itself and bears fruit; Paul preached not in persuasive words of wisdom but in demonstration of the Spirit and power (1 Cor 2:4); the hearts of the Emmaus disciples burned as Christ opened the Scriptures (Luke 24:32); the word is living, effective and sharper than a two-edged sword (Heb 4:12); and prophecy lays bare an unbeliever's heart so that he worships God (1 Cor 14:24-25). A divine force in Scripture penetrates the heart and proves its divinity.",
+    "summary": "Fourth argument: if Scripture has such power that it draws, persuades and convinces our minds by itself, it is self-authenticating and canonical for us. The minor premise is proved from Scripture, beginning with the comparison of God's word to a seed (Luke 8:11) and an immortal seed (1 Pet 1:23): as seed shows itself in its fruit, the word breaks out and declares its own force.",
     "claims": [
-      "Scripture has an inherent power that seizes and persuades the mind.",
-      "What persuades of its own truth by its own power is autopistos and authentic for us.",
-      "The word, like a seed, reveals itself by its working."
+      "What has the power to persuade by itself is self-authenticating.",
+      "God's word, like a seed, shows its own force in its effects."
     ],
     "concepts": [
-      "efficacy of the word",
+      "efficacy of Scripture",
       "autopistia",
-      "seed of the word",
-      "demonstration of the Spirit",
-      "self-authentication of Scripture"
+      "word as seed"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e18902-d1e365"
+        "wWpoi1-e22395-d1e365",
+        "wWpoi1-e18902-d1e507"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e432": {
+    "summary": "Second text for Scripture's power: Paul's preaching was not in the persuasive words of human wisdom but, as the garbled Greek shows, in demonstration of the Spirit (1 Cor 2:4).",
+    "claims": [
+      "Apostolic preaching persuades by the demonstration of the Spirit, not by human wisdom."
+    ],
+    "concepts": [
+      "efficacy of Scripture",
+      "preaching",
+      "Holy Spirit",
+      "human wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e333"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e448": {
+    "summary": "Third text: the disciples on the way to Emmaus felt their hearts burn within them while Christ opened the Scriptures to them (Luke 24:32), an example of the word's inward effect.",
+    "claims": [
+      "The Scriptures, when opened by Christ, move the heart inwardly."
+    ],
+    "concepts": [
+      "efficacy of Scripture",
+      "inward effect of the word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e432",
+        "wWpoi1-e22395-d1e333"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e467": {
+    "summary": "Fourth text: the word of God is living and effective, sharper than any two-edged sword, and judges the thoughts of the heart (Heb 4:12).",
+    "claims": [
+      "God's word is living and effective and reaches the inmost thoughts."
+    ],
+    "concepts": [
+      "efficacy of Scripture",
+      "word of God",
+      "judgement of the heart"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e448",
+        "wWpoi1-e22395-d1e333"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e484": {
+    "summary": "Fifth text: when all prophesy, an unbeliever who comes in is convicted, the secrets of his heart are laid open, and he confesses that God is truly among them (1 Cor 14:24-25). The word thus convinces even someone who does not yet believe.",
+    "claims": [
+      "The prophetic word can convict an unbeliever and lead him to acknowledge God."
+    ],
+    "concepts": [
+      "efficacy of Scripture",
+      "prophecy",
+      "unbelief",
+      "conviction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e467",
+        "wWpoi1-e22395-d1e333"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e502": {
+    "summary": "Conclusion of the fourth argument: these texts show a divine force in Scripture that reaches past the ears to the depths of the heart and proves its divinity. A Scripture that shows and proves itself so openly is canonical and authentic of itself.",
+    "claims": [
+      "Scripture's inward power proves its divinity.",
+      "Scripture is canonical and authentic of itself."
+    ],
+    "concepts": [
+      "efficacy of Scripture",
+      "self-evidence of Scripture",
+      "autopistia",
+      "divinity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e484",
+        "wWpoi1-e22395-d1e333"
       ]
     }
   },
   "wWpoi1-e22395-d1e403": {
-    "summary": "Fifth argument, from John 5:34, 'I receive not testimony from man': Christ is known by himself and rests on no human testimony, so neither does Scripture, whose authority is no less than Christ's, whose voice it is. To the objection that Christ used John's testimony, Whitaker answers that John gave Christ testimony but no authority, even for us; likewise the Church testifies to and commends Scripture but gives it no authority, only wider recognition. Even Cano's reading ('I need no man's testimony, but cite John for your sake') implies that Scripture needs no Church testimony.",
+    "summary": "Fifth argument, from Christ's words 'I do not receive testimony from man' (John 5:34): Christ is known through himself and rests on no one's testimony, so neither does Scripture, which is his voice. To the objection that Christ used John's testimony, Whitaker answers that John gave testimony, not authority, even for us. Likewise the Church commends Scripture so that people may recognise it better, not so that it may gain authority.",
     "claims": [
-      "Christ needs no human testimony, and Scripture, being his voice, has no less authority.",
-      "Testimony can commend without conferring authority.",
+      "As Christ needs no human testimony for his authority, neither does Scripture, which is his voice.",
+      "To give testimony to something is not to give it authority.",
       "The Church's commendation makes Scripture better known, not more authoritative."
     ],
     "concepts": [
-      "testimony of John the Baptist",
-      "authority of Scripture",
-      "testimony of the Church",
-      "self-authentication of Scripture"
+      "testimony of Christ",
+      "John the Baptist",
+      "testimony and authority",
+      "autopistia",
+      "testimony of the Church"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
+        "wWpoi1-e22395-d1e502",
         "wWpoi1-e22395-d1e462",
-        "wWpoi1-e18902-d1e248"
+        "wWpoi1-e18902-d1e348"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e579": {
+    "summary": "Cano tries to weaken the text by glossing it: Christ means that he does not need human testimony, but offers John's for the hearers' sake. Whitaker accepts the gloss and draws his own conclusion from it: then Scripture does not need the Church's testimony either.",
+    "claims": [
+      "If Christ did not need John's testimony, Scripture does not need the Church's."
+    ],
+    "concepts": [
+      "John the Baptist",
+      "testimony of the Church",
+      "retorsion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e403"
       ]
     }
   },
@@ -211,29 +541,106 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e22395-d1e403"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e510": {
-    "summary": "Seventh argument, from 1 Thess 2:13: the Thessalonians received Paul's preaching not as man's word but as God's, having heard no judgement of any church; so Scripture must have divine authority for us without the Church's judgement. Ambrose says they showed they understood it was God's word, which they could know only from the doctrine and the Spirit's testimony, since Paul himself was unknown to them and had authority only through his doctrine. Likewise the Galatians received Paul as an angel of God (Gal 4:14), commended by no church, and the Bereans tested Paul's preaching against Scripture, not any church's judgement (Acts 17:11).",
+    "summary": "Seventh argument, from 1 Thess 2:13: the Thessalonians received Paul's preaching as God's word, not men's. They had only heard Paul and knew of no Church's judgement, so Scripture's teaching must have divine authority among us without such a judgement.",
     "claims": [
-      "The Thessalonians recognized God's word with no Church judgement to guide them.",
-      "The apostle's authority came from the doctrine he preached.",
-      "Doctrine commends itself and its minister by its own authority.",
-      "The Bereans tested apostolic preaching against Scripture, not against a church's judgement."
+      "The Thessalonians accepted the apostolic teaching as divine without any Church's judgement.",
+      "Scripture's teaching has divine authority for us without the Church's judgement."
     ],
     "concepts": [
-      "word of God",
       "reception of the word",
       "apostolic preaching",
-      "self-authentication of Scripture",
-      "internal testimony of the Holy Spirit"
+      "judgement of the Church",
+      "authority of Scripture"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e333"
+        "wWpoi1-e22395-d1e462"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e708": {
+    "summary": "Ambrose's comment on the verse, that the Thessalonians' devotion proved that they understood the word to be God's, leads Whitaker to ask how they could know it. His answer: from the teaching itself and the Spirit's testimony, not from the authority of any Church or even of the apostle.",
+    "claims": [
+      "The Thessalonians recognised God's word from the doctrine itself and the Spirit's testimony."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "doctrine",
+      "recognition",
+      "authority of the apostles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e510"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e723": {
+    "summary": "Confirmation from the circumstances: no Church could have persuaded the Thessalonians to receive Paul, who was unknown to them and had no authority except through the teaching he served. The teaching won credit for itself.",
+    "claims": [
+      "Paul had authority only because of the doctrine he preached.",
+      "The doctrine won its own authority and credit."
+    ],
+    "concepts": [
+      "authority of the apostles",
+      "doctrine",
+      "autopistia",
+      "ministry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e708"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e736": {
+    "summary": "A parallel case: the Galatians received Paul as an angel of God, even as Christ (Gal 4:14). No Church's commendation gained him this standing; the teaching he brought moved them and commended both itself and its minister.",
+    "claims": [
+      "The Galatians received Paul because of his doctrine, not a Church's commendation."
+    ],
+    "concepts": [
+      "reception of the word",
+      "doctrine",
+      "authority of the apostles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e723",
+        "wWpoi1-e22395-d1e510"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e758": {
+    "summary": "A second parallel: the Beroeans tested Paul's teaching by the standard of Scripture, not by a Church's judgement (Acts 17:11). Whitaker concludes the seventh argument: Scripture has divine and canonical authority from itself, also for us.",
+    "claims": [
+      "The Beroeans judged apostolic preaching by Scripture.",
+      "Scripture has canonical authority from itself, also for us."
+    ],
+    "concepts": [
+      "Beroeans",
+      "Scripture as rule",
+      "autopistia",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e736",
+        "wWpoi1-e22395-d1e510"
       ]
     }
   },
@@ -257,8 +664,9 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e434"
-      ]
+        "wWpoi1-e22005-d1e484"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e634": {
@@ -278,21 +686,21 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e22395-d1e655"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e655": {
-    "summary": "Tenth argument, from 1 John 5:9: 'If we receive the witness of men, the witness of God is greater.' No testimony is greater or surer than God's. The Church's judgement is human; if the Catholics call it divine, they must mean the Spirit's testimony and so agree with the Protestants. Aquinas takes 'the witness of men' to mean the prophets; but the Church's testimony cannot be surer than the prophets', so if something is greater than theirs, the Church's testimony is not the greatest.",
+    "summary": "Tenth argument, from 1 John 5:9: 'if we receive the testimony of men, the testimony of God is greater'. No testimony is surer than God's, but the Church's judgement is human. If the Catholics call it divine, they must mean the Spirit's testimony, and then they say what Protestants say.",
     "claims": [
-      "God's testimony is greater than any human testimony.",
-      "The Church's judgement is human; if it is divine, it is the Spirit's testimony.",
-      "The Church's testimony cannot exceed the prophets', which God's testimony surpasses."
+      "God's testimony is greater than any other.",
+      "The Church's judgement is human, and can be called divine only by reference to the Spirit's testimony."
     ],
     "concepts": [
-      "testimony of God",
+      "divine testimony",
       "human testimony",
-      "testimony of the Church",
-      "Aquinas"
+      "judgement of the Church",
+      "internal testimony of the Holy Spirit"
     ],
     "_metadata": {
       "level": "paragraph",
@@ -302,24 +710,61 @@
       ]
     }
   },
-  "wWpoi1-e22395-d1e684": {
-    "summary": "Eleventh argument, from John 5:47: 'If you believe not Moses' writings, how will you believe my words?' Those who do not believe the Scriptures will not believe even Christ's testimony, still less the Church's voice. Jansenius reads it as an argument from the greater, since it is worse to disbelieve what is written; Theophylact contrasts written and unwritten words. So those not moved by Scripture's own authority to embrace it can be moved by no other authority.",
+  "wWpoi1-e22395-d1e876": {
+    "summary": "Support from Thomas Aquinas, who takes 'the testimony of men' in this verse as that of the prophets. The Church's testimony cannot be surer than the prophets'; so if something is greater than theirs, the Church's is not the greatest testimony by which the truth of faith is commended to us.",
     "claims": [
-      "Whoever does not believe the Scriptures will not believe Christ's spoken words, still less the Church.",
-      "Disbelieving the written word is more culpable than disbelieving spoken words.",
-      "No authority can persuade those whom Scripture's own authority does not move."
+      "The Church's testimony is not more certain than the prophets'.",
+      "The Church's testimony is not the greatest by which we are persuaded of the faith."
     ],
     "concepts": [
-      "authority of Scripture",
-      "written word",
-      "argument from the greater",
-      "unbelief"
+      "testimony of the prophets",
+      "testimony of the Church",
+      "divine testimony"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e403"
+        "wWpoi1-e22395-d1e655"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e684": {
+    "summary": "Eleventh argument, from John 5:47: 'if you do not believe Moses's writings, how will you believe my words?' Whoever does not believe the Scriptures will not believe even Christ's testimony, and still less the voice of the Church.",
+    "claims": [
+      "Those who do not believe Scripture will not be brought to faith by the Church's voice."
+    ],
+    "concepts": [
+      "unbelief",
+      "authority of Scripture",
+      "testimony of Christ",
+      "testimony of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e876"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e925": {
+    "summary": "Two interpreters confirm the reading: the Catholic Jansen says that the argument runs from the greater, since what is written is firmer and disbelief in it more blameworthy; Theophylact contrasts Moses's written words with Christ's unwritten ones. So those whom Scripture's authority does not move cannot be brought to believe by any other.",
+    "claims": [
+      "What is committed to writing is firmer than the spoken word.",
+      "Those not moved by Scripture's authority cannot be brought to faith by any other."
+    ],
+    "concepts": [
+      "written word",
+      "unwritten word",
+      "unbelief",
+      "authority of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e684"
       ]
     }
   },
@@ -338,53 +783,42 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e22395-d1e739"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22395-d1e739": {
-    "summary": "Twelfth argument (Calvin's first): if the canon depends on the Church's determination, so do the truth and credibility of all Scripture's promises of eternal life, and consciences would have no assurance. Stapleton replies that the Church's judgement is not merely human but divine and infallible. Whitaker asks whether it is merely divine, and points out that the question is not whether the Church's judgement is divine in itself but how we know it to be: 'God speaks through the Church' differs from 'we can be certain of Scripture only because the Church testifies'. Stapleton, like Cochlaeus, says the Church makes Scripture's contents believed, so all faith hangs on the Church; but whoever believes God's promise only on another's authority makes God a liar (1 John 5:10), the Church would be lord of our faith (2 Cor 1:24), and faith would be finally resolved into the Church's voice, which some scholastics affirmed and recent Catholics, Stapleton included, deny. The Church's judgement is divine only relatively, insofar as it agrees with Scripture and the Spirit, and is received for God's sake. Alphonsus de Castro's answer (the Church tells us which Scripture is divine, then Scripture binds by itself) fails similarly. And that Christ gave pastors to keep the people in the faith (Eph 4:11) does not mean the people believe on their authority, as subjects kept in peace by magistrates obey the prince's authority.",
+    "summary": "Twelfth argument, Calvin's first: if the canon depends on the Church's determination, the truth of all the promises of salvation in Scripture depends on human judgement, and consciences have no security. Stapleton answers that the Church's judgement here is not merely human but divine and infallible, so the faithful can rest in it safely.",
     "claims": [
-      "If the canon depended on the Church, God's promises of salvation would rest on human judgement and consciences would lack assurance.",
-      "The question is not whether the Church's judgement is divine in itself but how we know it to be divine.",
-      "Whoever believes God's promise only on another's authority trusts that other more than God.",
-      "The Church is not lord of our faith; faith is the gift of the Spirit.",
-      "On Stapleton's view faith is ultimately resolved into the Church's voice, which he himself denies.",
-      "The Church's judgement is divine only relatively, insofar as it agrees with Scripture and the Spirit.",
-      "Pastors keep the people in faith, but the people believe on God's authority, not the pastors'."
+      "If the canon rests on the Church's determination, God's promises rest on human judgement and consciences lose their security.",
+      "Stapleton answers that the Church's judgement is divine and infallible."
     ],
     "concepts": [
-      "assurance",
       "promises of God",
+      "certainty of salvation",
+      "conscience",
       "infallibility of the Church",
-      "resolution of faith",
-      "lordship over faith",
-      "ministry of pastors",
-      "authority of the Church"
+      "Calvin"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e721",
-        "wWpoi1-e18576-d1e116"
+        "wWpoi1-e22395-d1e721"
       ]
     }
   },
-  "wWpoi1-e22395-d1e985": {
-    "summary": "Thirteenth argument (Calvin's second): if Scripture were received only on the Church's judgement, its truth would be exposed to the mockery of the impious, as though it had only a precarious authority borrowed from men. Stapleton concedes that Scripture and all faith have authority not by men's favour but by God's testimony speaking through men, which Whitaker gladly accepts: but God's testimony through the Church is different from the Church itself, and what God speaks through the Church is to be believed for God's authority, not the Church's. When Stapleton falls back on Scripture's 'precarious authority for us', he contradicts himself, since authority resting on divine testimony cannot be precarious. Either he distinguishes God speaking through the Church from the Church, and concedes the Protestant view, or he confuses the principal efficient cause with its instrument.",
+  "wWpoi1-e22395-d1e1031": {
+    "summary": "First reply to Stapleton: 'not merely human' is not enough. The truth of the promises of eternal life must rest on a purely divine testimony, and Stapleton does not say openly that the Church's is one. The real question, whether the promises are believed only on the Church's authority or on some surer judgement, he leaves unanswered.",
     "claims": [
-      "If Scripture's authority depended on the Church it would be precarious and exposed to ridicule.",
-      "God's testimony through the Church is distinct from the Church's own testimony.",
-      "What God speaks through the Church is believed for God's authority, not the Church's.",
-      "Authority resting on divine testimony cannot be precarious.",
-      "Identifying God speaking through the Church with the Church confuses principal cause and instrument."
+      "The promises of eternal life require a purely divine testimony.",
+      "Stapleton evades the question of the ground on which the promises are believed."
     ],
     "concepts": [
-      "precarious authority",
-      "testimony of God",
-      "instrumental cause",
-      "principal efficient cause",
-      "ministry of the Church"
+      "divine testimony",
+      "promises of God",
+      "judgement of the Church",
+      "status quaestionis"
     ],
     "_metadata": {
       "level": "paragraph",
@@ -394,76 +828,557 @@
       ]
     }
   },
-  "wWpoi1-e22395-d1e1087": {
-    "summary": "Fourteenth argument (Calvin's third): the Spirit's testimony surpasses all authority, so the Spirit best persuades us that God speaks in Scripture. Stapleton concedes this in word but demands a public and manifest testimony of the Spirit, lest seducing spirits creep in, and identifies it with the Church's judgement. Whitaker asks to whom it is public: not to all, or all would submit; if to a few, it is not public; and the few will turn out to be the pastors or the pope. The question is how all the faithful know Scripture's authority. Scripture teaches that the Spirit's testimony is inward and private: God sealed us and gave the Spirit's earnest in our hearts (2 Cor 1:21), the Spirit witnesses with our spirit (Rom 8:16), the believer has the witness in himself (1 John 5:10), the Father revealed Christ to Peter (Matt 16:17), the anointing abides in believers (1 John 2:20, 27), and the Spirit, like the wind, is hidden (John 3:8), though certain to those anointed. Even Hosius grants that the Gospels are believed because of God's voice speaking within. The Church's testimony is the Spirit's only by likeness, when it agrees with him. Against seducing spirits Christ left only Scripture. Protestants do not make the Church's judgement merely human: when it agrees with the Spirit and the word it is divine, but believed for the truth it follows. Stapleton never proves the Church's judgement divine except by the Church's own word, a circle.",
+  "wWpoi1-e22395-d1e1055": {
+    "summary": "Second reply: Stapleton calls the Church's judgement divine because God speaks through the Church, so that we can rest in its voice. If that is enough, Whitaker asks, why not rest equally in Scripture's own judgement, which Stapleton must also hold divine?",
     "claims": [
-      "There is no public court of the Holy Spirit; the Spirit's testimony is inward and private by nature.",
-      "A testimony public to only a few, pastors or pope, is not public.",
-      "The question is how all the faithful know Scripture is divine, not how the pope or pastors know it.",
-      "The Church's testimony is the Spirit's only by likeness, when it agrees with the Spirit.",
-      "Christ left Scripture as the only remedy against seducing spirits.",
-      "The Church's judgement is divine when it agrees with the word, but is believed for God's sake.",
-      "Proving the Church's judgement divine from the Church's own claim is circular."
+      "If a judgement may be rested in because it is divine, Scripture's own judgement may be rested in as much as the Church's."
     ],
     "concepts": [
-      "internal testimony of the Holy Spirit",
-      "public judgement",
-      "private testimony",
-      "seal and earnest of the Spirit",
-      "anointing",
-      "seducing spirits",
-      "circular reasoning"
+      "judgement of the Church",
+      "judgement of Scripture",
+      "divine testimony",
+      "retorsion"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e985",
-        "wWpoi1-e21177-d1e141"
+        "wWpoi1-e22395-d1e1031"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1073": {
+    "summary": "Third reply: Stapleton misses the question. It is not whether the Church's judgement is divine in itself, but how we know that it is, and this he does not show.",
+    "claims": [
+      "The question is how we know the Church's judgement to be divine, not whether it is divine in itself."
+    ],
+    "concepts": [
+      "status quaestionis",
+      "judgement of the Church",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1055",
+        "wWpoi1-e22395-d1e739"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1084": {
+    "summary": "Whitaker grants that God speaks through the Church but presses two questions: whether what God says through it is believed only on the Church's authority, and whether only the Church's own testimony shows that God speaks through it. By not answering, Stapleton evades the point at issue.",
+    "claims": [
+      "That God speaks through the Church does not show that we believe only on the Church's authority."
+    ],
+    "concepts": [
+      "ministry of the Church",
+      "testimony of the Church",
+      "evasion",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1073"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1102": {
+    "summary": "The distinction stated: 'God speaks through the Church' is very different from 'we can be certain of Scripture only because the Church testifies to it'. Cochlaeus holds the second, and so does Stapleton when he says that the Church makes the contents of Scripture believed as true, though not true. Calvin's charge therefore stands: all our faith would depend on the Church's human judgement.",
+    "claims": [
+      "Saying that God speaks through the Church does not imply that the Church's testimony is the only source of certainty.",
+      "On Stapleton's view the whole of faith depends on human judgement."
+    ],
+    "concepts": [
+      "ministry of the Church",
+      "certainty of faith",
+      "human testimony",
+      "credibility of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1084",
+        "wWpoi1-e18576-d1e199",
+        "wWpoi1-e18576-d1e239"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1140": {
+    "summary": "Scripture teaches otherwise: 'whoever does not believe God makes him a liar' (1 John 5:10). Whoever believes God's promise only on another's authority believes that other more than God, and so makes God a liar.",
+    "claims": [
+      "To believe God only on another's authority is to believe that other more than God."
+    ],
+    "concepts": [
+      "divine truthfulness",
+      "faith",
+      "promises of God",
+      "authority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1102"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1158": {
+    "summary": "A further absurdity: the Church would be mistress of our faith, against Paul's 'we do not lord it over your faith' (2 Cor 1:24). Faith is the gift of the Spirit, not of the Church, so it is by his authority that we persevere in it.",
+    "claims": [
+      "The Church is not mistress of our faith.",
+      "Faith is the gift of the Holy Spirit, by whose authority believers persevere."
+    ],
+    "concepts": [
+      "faith as gift",
+      "Holy Spirit",
+      "lordship over faith",
+      "perseverance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1140",
+        "wWpoi1-e22395-d1e739"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1179": {
+    "summary": "Another consequence: the last resolution of our faith would be into the Church's voice. Some scholastics of great name said so, but more recent Catholics deny it, and Stapleton himself argues against it elsewhere. Yet if the Church makes the books canonical for us, it also makes what they contain believed, so faith is resolved into its voice; Stapleton overturns his own view without noticing.",
+    "claims": [
+      "If we believe Scripture because of the Church, faith is ultimately resolved into the Church's voice.",
+      "Stapleton denies this resolution elsewhere and so contradicts himself."
+    ],
+    "concepts": [
+      "resolution of faith",
+      "authority of the Church",
+      "inconsistency",
+      "scholastics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1158"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1223": {
+    "summary": "Further proof of the same consequence: since Stapleton calls the Church's judgement divine and infallible and lets the faithful rest in it, he should also admit that faith is ultimately resolved into it. On his view all Scripture's promises are confirmed for us only by the Church, so, as Calvin says, consciences are robbed of all security.",
+    "claims": [
+      "A judgement in which faith can rest as infallible is its ultimate resolution.",
+      "On Stapleton's view consciences are deprived of all security."
+    ],
+    "concepts": [
+      "resolution of faith",
+      "infallibility of the Church",
+      "conscience",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1179",
+        "wWpoi1-e22395-d1e739"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1245": {
+    "summary": "Stapleton asks why this should be wrong if the Church's testimony is divine. Whitaker distinguishes: the Church's judgement is divine in a certain respect, not absolutely, insofar as it agrees with Scripture, the Spirit and God's will. It is then to be received because of God's authority, with which it agrees, not because of the Church.",
+    "claims": [
+      "The Church's judgement is divine only insofar as it agrees with Scripture and the Holy Spirit.",
+      "Such a judgement is received because of God's authority, not the Church's."
+    ],
+    "concepts": [
+      "judgement of the Church",
+      "secundum quid",
+      "divine authority",
+      "consensus with Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1223"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1270": {
+    "summary": "Alfonso de Castro answers Calvin differently: from the Church we learn what divine Scripture is, and once that is settled Scripture itself obliges us to believe it. Whitaker replies that if the Church makes Scripture authentic for us, it also makes its contents true for us. Stapleton saw this and preferred to say openly that we believe everything because of the Church.",
+    "claims": [
+      "De Castro holds that the Church identifies Scripture, which then binds belief of itself.",
+      "If the Church makes Scripture authentic for us, it also makes its contents true for us."
+    ],
+    "concepts": [
+      "authenticity of Scripture",
+      "authority of the Church",
+      "quoad se / quoad nos",
+      "resolution of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1245",
+        "wWpoi1-e22395-d1e739"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1307": {
+    "summary": "Stapleton adds from Eph 4:11 that Christ left apostles, prophets, evangelists, pastors and teachers to keep the people in the faith. Whitaker replies that the people are kept in faith through pastors but not only because of their authority: they recognise a greater one, God's, without which pastors could never hold them.",
+    "claims": [
+      "The people are kept in faith through pastors, but by God's greater authority."
+    ],
+    "concepts": [
+      "pastors",
+      "ministry of the Church",
+      "divine authority",
+      "perseverance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1270"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1335": {
+    "summary": "The point illustrated from civil life: the king's magistrates and officers keep the people in peace, but the greater authority because of which peace is kept is the prince's own.",
+    "claims": [
+      "As magistrates keep the peace by the prince's authority, pastors keep the people in faith by God's."
+    ],
+    "concepts": [
+      "analogy",
+      "civil authority",
+      "instrumental cause",
+      "ministry of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1307"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e985": {
+    "summary": "Thirteenth argument, Calvin's second: if Scripture were received only on the Church's judgement, its truth would be exposed to the mockery of the impious and come under suspicion, as though it had only a precarious authority by human favour. Stapleton, Whitaker says, is forced into the truth: Scripture and all our faith have authority not by human favour but by the testimony of God speaking through men.",
+    "claims": [
+      "If received only on the Church's judgement, Scripture is exposed to ridicule and suspicion.",
+      "Stapleton concedes that Scripture has its authority from the testimony of God speaking through men."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "precarious authority",
+      "divine testimony",
+      "Calvin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1335",
+        "wWpoi1-e22395-d1e721"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1382": {
+    "summary": "Whitaker welcomes the concession and separates the two things it joins. God does speak through men, but the testimony of God speaking through the Church is one thing and the Church itself another. What God says through the Church is to be believed on the authority of God, who speaks, not of the Church through which he speaks.",
+    "claims": [
+      "The testimony of God speaking through the Church is distinct from the Church itself.",
+      "What God says through the Church is believed on God's authority."
+    ],
+    "concepts": [
+      "divine testimony",
+      "ministry of the Church",
+      "instrumental cause",
+      "formal ground of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e985"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1406": {
+    "summary": "Stapleton retreats to his old distinction: Scripture receives a precarious authority from the Church not in itself but among us. Whitaker finds a contradiction with what he had just said, that we believe by the testimony of God speaking through the Church, since an authority resting on God's testimony cannot be called precarious.",
+    "claims": [
+      "An authority resting on divine testimony cannot be called precarious.",
+      "Stapleton contradicts himself about the ground of Scripture's authority among us."
+    ],
+    "concepts": [
+      "quoad se / quoad nos",
+      "precarious authority",
+      "inconsistency",
+      "divine testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1382",
+        "wWpoi1-e22395-d1e985"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1435": {
+    "summary": "A dilemma on Stapleton's explanation that God, speaking through the Church, commends Scripture to us. If he distinguishes God's testimony from the Church's, he concedes that Scripture's authority for us rests on God's; if he does not, he confuses the principal efficient cause with its instrument. He who speaks is not that through which he speaks, so it is God and not the Church who gives Scripture authority, also for us.",
+    "claims": [
+      "God speaking through the Church is the principal cause and the Church only the instrument.",
+      "God, not the Church, gives Scripture its authority, also for us."
+    ],
+    "concepts": [
+      "principal and instrumental cause",
+      "divine testimony",
+      "dilemma",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1406"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1087": {
+    "summary": "Fourteenth argument, Calvin's third: the Spirit's testimony is more excellent than any authority, so the Spirit will best persuade us that God has spoken in Scripture, for God alone is a fit witness of himself. Stapleton grants the premise in words but empties it by requiring this testimony to be public, to keep out seducing spirits, and by making that public testimony the Church's judgement.",
+    "claims": [
+      "The Holy Spirit's testimony is superior to every other authority.",
+      "God alone is a fit witness of himself.",
+      "Stapleton requires the Spirit's testimony to be public and identifies it with the Church's judgement."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "public testimony",
+      "judgement of the Church",
+      "Calvin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1435",
+        "wWpoi1-e22395-d1e985"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1512": {
+    "summary": "Whitaker notes what Stapleton has had to admit, that the Spirit's testimony is necessary and most certain, and rejects his version of it: there is no such public testimony by which the Church's external judgement counts as the Spirit's and whatever the Church decrees comes from him. Christ set up no such court.",
+    "claims": [
+      "Christ instituted no public court whose judgement counts as the Spirit's testimony."
+    ],
+    "concepts": [
+      "public testimony",
+      "judgement of the Church",
+      "internal testimony of the Holy Spirit",
+      "ecclesiastical court"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1087"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1529": {
+    "summary": "Whitaker asks to whom this testimony is public. Not to all, or all would submit to it; if only to a few, it is hardly public, and the few shrink to the pastors or the pope alone. The question is how all the faithful know that Scripture is divine, so the Catholics end by relying on a private testimony themselves, hidden in one man.",
+    "claims": [
+      "A testimony known only to pastors or the pope is not public.",
+      "The Catholic position itself rests on a private testimony, the pope's."
+    ],
+    "concepts": [
+      "public testimony",
+      "papacy",
+      "private testimony",
+      "faithful",
+      "retorsion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1512"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1563": {
+    "summary": "Scripture itself teaches that the Spirit's testimony is private and inward, not given in a public court: God has sealed us and given the pledge of the Spirit in our hearts (2 Cor 1:21-22), the Spirit testifies to our spirit (Rom 8:16), and whoever believes has the testimony in himself (1 John 5:10).",
+    "claims": [
+      "According to Scripture the Spirit's testimony is inward and private."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "sealing of the Spirit",
+      "adoption",
+      "heart"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1529",
+        "wWpoi1-e21177-d1e245"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1605": {
+    "summary": "More texts for the inward testimony: flesh and blood did not reveal to Peter what he confessed, but the Father (Matt 16:17); the faithful have an anointing from the Holy One that remains in them and teaches them (1 John 2:20, 27); and God's Spirit is in his people (Isa 59:21).",
+    "claims": [
+      "Peter's confession came from an inward revelation.",
+      "The anointing of the faithful is inward and confirms all truth to them."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "anointing",
+      "revelation",
+      "Peter's confession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1563"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1654": {
+    "summary": "An argument from the Spirit's nature: his testimony is like himself, hidden, since he breathes where he wills (John 3:8), yet certain to those who have the anointing. Even Hosius admits it: the Gospels are to be accepted as the word of God teaching within, and believed only because of God's voice speaking within.",
+    "claims": [
+      "The Spirit's testimony is hidden, as the Spirit is, but certain to those who receive it.",
+      "Hosius admits that the Gospels are believed because of God's voice speaking within."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "certainty",
+      "nature of the Spirit",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1605"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1689": {
+    "summary": "The Church's testimony can be called the Spirit's only by likeness, insofar as it agrees with his. The Church's public judgement may coincide with the Spirit's hidden testimony, but then it is received because of the Spirit, not the Church.",
+    "claims": [
+      "The Church's testimony can be called the Spirit's only insofar as it agrees with his."
+    ],
+    "concepts": [
+      "testimony of the Church",
+      "internal testimony of the Holy Spirit",
+      "similitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1654"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1705": {
+    "summary": "Stapleton's reason for a public judgement, the danger of false spirits, is answered: he wants to be wiser than Christ, who foresaw this evil and left no remedy but Scripture. Whoever does not rest in Scripture's judgement will despise the Church's authority too.",
+    "claims": [
+      "Scripture is the only remedy Christ left against deceiving spirits."
+    ],
+    "concepts": [
+      "discernment of spirits",
+      "sufficiency of Scripture",
+      "judgement of Scripture",
+      "enthusiasm"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1689"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1723": {
+    "summary": "Whitaker rejects the charge that Protestants make the Church's judgement merely human. The Church consists of men, but its testimony is divine when it agrees with the Spirit and the word; it is then believed because of the truth it follows and of God, whom the Church serves. Only churches that teach what Christ taught are God's churches.",
+    "claims": [
+      "The Church's testimony is divine when it agrees with the Spirit and the word of God.",
+      "Only churches that teach what Christ taught are churches of God."
+    ],
+    "concepts": [
+      "judgement of the Church",
+      "ministry of the Church",
+      "true Church",
+      "truth of doctrine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1705"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1752": {
+    "summary": "Whitaker brings the dispute back to the one question, how we know that the Church's judgement is true and divine. Stapleton offers no argument: he calls those who do not believe it impudent, or proves the same by the same (the Church is ruled by the Spirit because it says so). With better right one could say that it is impudent not to believe Scripture, which says of itself that it is divine.",
+    "claims": [
+      "The Church's claim to divine judgement on its own word is circular.",
+      "Scripture's testimony to itself has a better right to belief than the Church's to itself."
+    ],
+    "concepts": [
+      "circularity",
+      "judgement of the Church",
+      "self-testimony of Scripture",
+      "status quaestionis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1723",
+        "wWpoi1-e22395-d1e1073"
       ]
     }
   },
   "wWpoi1-e22395-d1e1292": {
-    "summary": "Fifteenth argument (Calvin's fourth): the Church is built on the foundation of the prophets and apostles (Eph 2:20), i.e. their doctrine, so that doctrine and its approval preceded the Church. Stapleton alleges two equivocations, on 'foundation' and 'Church'. On the first Whitaker answers four ways. Even if 'foundation' means the apostles' preaching, that preaching was the same as Scripture, since Paul taught nothing beyond Moses and the prophets (Acts 26:22) and the Bereans tested it by Scripture (Acts 17:11). The foundation is Scripture, since the prophets named with the apostles no longer preached and survived only in writing; Stapleton's New Testament prophets will not do, since 'prophets' in Scripture means the Old Testament (2 Pet 1:19; Heb 1:1; Rom 1:2; Luke 1:70), Paul omits evangelists and pastors, and Chrysostom understands the old prophets. Preaching was a passing act, while the foundation must last to the world's end, i.e. the doctrine handed down in writing. And Ambrose, Aquinas and Dionysius the Carthusian read it of the two Testaments.",
+    "summary": "Fifteenth argument, Calvin's fourth: the Church is built on the foundation of the prophets and apostles (Eph 2:20), that is, on their teaching. So their teaching, which is all of Scripture, and its approval came before the Church, which would never have existed without it.",
     "claims": [
-      "The apostles' preaching was the same doctrine as Scripture.",
-      "The foundation of the prophets and apostles in Eph 2:20 is the written Scripture of both Testaments.",
-      "'Prophets' in this verse are the Old Testament prophets, as Chrysostom held.",
-      "The Church's perpetual foundation must be the written doctrine, not the transient act of preaching.",
-      "Ambrose, Aquinas and Dionysius the Carthusian support this reading against Stapleton."
+      "The Church is founded on prophetic and apostolic doctrine.",
+      "Scripture and its approval precede the Church."
     ],
     "concepts": [
       "foundation of the Church",
-      "Ephesians 2:20",
-      "apostolic preaching",
-      "prophets",
-      "written word",
-      "priority of Scripture over the Church"
+      "priority of Scripture",
+      "apostolic doctrine",
+      "Calvin"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e1431"
+        "wWpoi1-e22395-d1e1752"
       ]
     }
   },
-  "wWpoi1-e22395-d1e1431": {
-    "summary": "On the second equivocation: Stapleton takes 'Church' in Eph 2:20 to mean the people, not the pastors. Whitaker replies that the apostle lays the foundation of the whole Church, pastors included; pastors have no other foundation than prophetic and apostolic doctrine, whose cornerstone is Christ. So Calvin's argument stands: Scripture is the Church's foundation, therefore Scripture and its approval precede the Church. Stapleton's distinction that Scripture is posterior to the Church 'in acceptance for us' is ridiculous, since acceptance and approval are the same. His claim that pastors are known before Scripture begs the question: we must first know from Scripture how good pastors feed before we can recognize good pastors, unless he means a confused knowledge (Aristotle, Physics 1.1), which is conjecture. Augustine may call pastors foundations and gates, because their constancy upholds the weak and their preaching opens heaven; but pastors are founded on the word and judged by it, so knowledge of Scripture precedes knowledge of the Church.",
+  "wWpoi1-e22395-d1e1803": {
+    "summary": "Stapleton accuses Calvin of a double equivocation. 'Foundation' means the preaching of the prophets and apostles, not their written teaching; and 'Church' means the faithful as the body of the Church, not its teachers and prelates.",
     "claims": [
-      "Eph 2:20 lays the foundation of the whole Church, pastors included.",
-      "Pastors have no foundation other than prophetic and apostolic doctrine.",
-      "Acceptance and approval of Scripture are the same, so Stapleton's distinction fails.",
-      "Good pastors can be recognized only from Scripture, which defines their office.",
-      "Knowledge of Scripture must precede knowledge of the Church."
+      "Stapleton holds that 'foundation' in Eph 2:20 means preaching, and 'Church' only the faithful."
     ],
     "concepts": [
+      "equivocation",
       "foundation of the Church",
-      "pastors",
-      "quoad se / quoad nos",
-      "knowledge of the Church",
-      "petitio principii",
-      "confused knowledge"
+      "preaching",
+      "Church"
     ],
     "_metadata": {
       "level": "paragraph",
@@ -473,74 +1388,438 @@
       ]
     }
   },
-  "wWpoi1-e22395-d1e1966": {
-    "summary": "Sixteenth argument (apparently Musculus's): in religious doctrine Scripture has the place of a principle; its sayings are axioms that neither can nor should be proved from anything else, while all else is proved from them, as in the human sciences and much more where the Spirit of truth is author. Stapleton distinguishes: principles are indemonstrable in themselves, but can be demonstrated to us a posteriori. Whitaker grants that Scripture can be shown a posteriori and that the Church's voice helps us here, but denies that Scripture needs it: we accept axioms first on teachers' authority, but believe them more once we see their evident truth, and axioms demonstrate each other. Against Stapleton's claim that the Church's voice is prior, he answers that the Church's voice arises from Scripture, and what is taught precedes the teacher. Stapleton's reason that Scripture is one of the things believed while the Church is the rule of all things believed involves two contradictions: he earlier denied that Scripture is believed in the Creed, and the Church too is believed in the Creed. The Church is not the rule but the ruled: it is an effect of faith, the multitude of the faithful, and its voice is a human act posterior to it, while the rule of faith is God's voice.",
+  "wWpoi1-e22395-d1e1823": {
+    "summary": "First of four replies on 'foundation': even if it means preaching, nothing is gained, since prophetic and apostolic preaching was the same in content as Scripture. Paul said nothing beyond the prophets and Moses (Acts 26:22), and the Beroeans could test the preaching by Scripture (Acts 17:11) only because it did not go beyond it.",
     "claims": [
-      "Scripture is the first principle of theology, to be proved by nothing prior.",
-      "Scripture can be shown a posteriori, and the Church's voice helps, but Scripture does not need it.",
-      "As axioms are finally believed for their evident truth, not the teacher's word, so Scripture is believed for itself.",
-      "The Church's voice arises from Scripture and is therefore posterior to it.",
-      "If being believed disqualified Scripture as rule of faith, it would disqualify the Church too.",
-      "The Church is an effect of faith and the ruled, not the rule; the rule of faith is God's voice."
+      "Apostolic preaching had the same content as Scripture.",
+      "The apostles taught nothing beyond Moses and the prophets."
     ],
     "concepts": [
-      "first principles",
-      "axioms",
-      "a posteriori demonstration",
-      "rule of faith",
-      "Church as effect of faith",
-      "Creed",
-      "scientific theology"
+      "preaching",
+      "apostolic doctrine",
+      "Scripture",
+      "Beroeans",
+      "sufficiency of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1803",
+        "wWpoi1-e22395-d1e1292"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1866": {
+    "summary": "Second reply: 'foundation' here does mean Scripture, since Paul joins prophets with apostles, and the prophets were no longer preaching but only their writings survived. Stapleton foresaw this and took the prophets to be those of the New Testament, contemporaries of the apostles (Eph 4:11; 1 Cor 12:28).",
+    "claims": [
+      "The prophets of Eph 2:20 are present only through their writings, so the foundation is Scripture.",
+      "Stapleton takes them as prophets of the New Testament."
+    ],
+    "concepts": [
+      "foundation of the Church",
+      "prophets",
+      "exegesis",
+      "Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1823"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1894": {
+    "summary": "Against Stapleton's New Testament prophets: in Scripture 'prophetic teaching' usually means the whole teaching of the Old Testament (2 Pet 1:19; Heb 1:1; Rom 1:2; Luke 1:70), so the ancient prophets are meant here too. The Greek quotations are garbled.",
+    "claims": [
+      "In biblical usage the prophets stand for the teaching of the Old Testament."
+    ],
+    "concepts": [
+      "prophets",
+      "Old Testament",
+      "biblical usage",
+      "exegesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1866"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1938": {
+    "summary": "Two further reasons: if Paul had meant New Testament prophets, he would also have named the evangelists, pastors and teachers who preached with them; and Chrysostom takes them as the ancient prophets, noting that the apostles are put first though later in time.",
+    "claims": [
+      "Paul's silence about evangelists, pastors and teachers shows that he means the ancient prophets.",
+      "Chrysostom reads the verse of the ancient prophets."
+    ],
+    "concepts": [
+      "prophets",
+      "exegesis",
+      "patristic testimony",
+      "foundation of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1894"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1962": {
+    "summary": "Third reply: preaching as an act lasted only a short time, but the apostle speaks of a perpetual foundation on which the Church of every age rests. That is the teaching which the apostles gave first by voice and then in books that would last.",
+    "claims": [
+      "The Church's foundation must be perpetual, so it is doctrine committed to writing, not the passing act of preaching."
+    ],
+    "concepts": [
+      "foundation of the Church",
+      "preaching",
+      "written word",
+      "perpetuity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1938",
+        "wWpoi1-e22395-d1e1803"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1978": {
+    "summary": "Fourth reply, from authorities: Ambrose takes the foundation as the Old and New Testaments and distinguishes these prophets from those of Eph 4:11 and 1 Cor 12:28. Thomas Aquinas, Denis the Carthusian and other Catholics agree, so Stapleton is at odds with his own side. This ends the reply on the first equivocation.",
+    "claims": [
+      "Ambrose, Thomas Aquinas and Denis the Carthusian take the foundation as the two Testaments."
+    ],
+    "concepts": [
+      "foundation of the Church",
+      "patristic testimony",
+      "Catholic concession",
+      "exegesis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1962",
+        "wWpoi1-e22395-d1e1866"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1431": {
+    "summary": "The second alleged equivocation: Stapleton takes 'Church' in Eph 2:20 as the people, not the pastors. Whitaker answers that the apostle lays the foundation of the whole Church, and so of the pastors too, unless they are not members of it.",
+    "claims": [
+      "The foundation in Eph 2:20 is that of the whole Church, pastors included."
+    ],
+    "concepts": [
+      "Church",
+      "pastors",
+      "equivocation",
+      "foundation of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1978",
+        "wWpoi1-e22395-d1e1803"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2036": {
+    "summary": "It is absurd to exempt teachers and prelates, as though they had another foundation than prophetic and apostolic teaching, when all the faithful stand on this one, whose cornerstone is Christ. Calvin's argument therefore holds: Scripture is the Church's foundation, so Scripture and its approval come before the Church.",
+    "claims": [
+      "Prelates have no foundation other than the prophetic and apostolic doctrine.",
+      "Scripture and its approval are prior to the Church."
+    ],
+    "concepts": [
+      "foundation of the Church",
+      "prelates",
+      "priority of Scripture",
+      "Christ as cornerstone"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e22395-d1e1431",
-        "wWpoi1-e18902-d1e1125"
+        "wWpoi1-e22395-d1e1292"
       ]
     }
   },
-  "wWpoi1-e22395-d1e1674": {
-    "summary": "Seventeenth argument: the Church is subject to Scripture, so it may not judge Scripture, at least with an 'authoritative' judgement as the Catholics intend. Augustine says Scripture is enthroned so that every faithful intellect serves it (Contra Faustum 11.5) and that pure minds may know God's eternal law but not judge it (De vera religione 31). Stapleton distinguishes the Church as body of the faithful, which is subject, from the pastors, who judge Scripture not yet accepted. Whitaker answers that Augustine means the whole Church and especially those who expound Scripture; that Scripture has long since been accepted, so such judging must cease; and that Augustine's analogy of civil laws, judged when made but afterwards judged by, applies with the difference that only God makes divine laws, so they are laws without the Church's judgement and all, prelates included, must judge by them, not of them.",
+  "wWpoi1-e22395-d1e2065": {
+    "summary": "Stapleton defends himself with his usual distinction: Scripture is later than the Church in its acceptance with regard to us. Whitaker finds this ridiculous, since Calvin had concluded that the approval of Scripture is prior, and approval and acceptance are the same thing.",
     "claims": [
-      "The Church is subject to Scripture and may not exercise authoritative judgement over it.",
-      "Augustine subjects every faithful intellect, pastors included, to Scripture.",
-      "Since Scripture has long been accepted, any judgement of 'unaccepted Scripture' has ceased.",
-      "Divine laws are made by God alone, so they are valid without the Church's judgement.",
-      "All, including the highest prelates, must judge according to Scripture, not of it."
+      "Acceptance and approval of Scripture are the same, so the distinction does not escape Calvin's argument."
     ],
     "concepts": [
-      "subjection of the Church to Scripture",
-      "authoritative judgement",
-      "law of God",
-      "pastors",
-      "Augustine",
-      "judging by and of the law"
+      "acceptance of Scripture",
+      "approbation of Scripture",
+      "quoad se / quoad nos",
+      "priority of Scripture"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e1966",
-        "wWpoi1-e22395-d1e2290",
+        "wWpoi1-e22395-d1e2036",
+        "wWpoi1-e22395-d1e1292"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2092": {
+    "summary": "Stapleton's claim that pastors are known before Scripture is false and begs the question. To recognise good pastors we must first know how they should feed the flock, and only Scripture describes their office, as a helmsman, commander or craftsman is known from the matter of his art. At most there is a confused prior knowledge, such as Aristotle mentions in the Physics, which is conjecture rather than certainty.",
+    "claims": [
+      "Good pastors can be recognised only from Scripture's description of their office.",
+      "A confused knowledge of pastors before Scripture is conjecture, not certain knowledge."
+    ],
+    "concepts": [
+      "pastors",
+      "knowledge of Scripture",
+      "petitio principii",
+      "confused and distinct knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2065"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2119": {
+    "summary": "Whitaker grants that the Church, that is its pastors and teachers, is sometimes compared to a foundation and a gate, as by Augustine on Psalm 88. The reason is that their steadfastness supports the weaker and their preaching in a way opens heaven, so that no one comes to salvation without the ministry of the word.",
+    "claims": [
+      "Pastors can be called foundation and gate because their steadfastness and preaching serve others' salvation.",
+      "The ministry of the word is needed for salvation."
+    ],
+    "concepts": [
+      "pastors",
+      "foundation",
+      "ministry of the word",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2092"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2144": {
+    "summary": "The point still holds that pastors are themselves founded on the word and can be judged true only by it. The approval of Scripture comes before the judgement about pastors, since Scripture made them pastors and taught both their duty and ours. Likewise the Church depends on Scripture, so knowledge of Scripture must come before knowledge of the Church.",
+    "claims": [
+      "The approval of Scripture precedes the judgement about who is a true pastor.",
+      "Knowledge of Scripture precedes knowledge of the Church."
+    ],
+    "concepts": [
+      "pastors",
+      "priority of Scripture",
+      "knowledge of the Church",
+      "approbation of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2119",
+        "wWpoi1-e22395-d1e2092"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1966": {
+    "summary": "Sixteenth argument, which Whitaker thinks is Musculus's: Scripture has the place of a principle in religion, and principles cannot and need not be proved from other things, but all else from them. If this holds in human sciences, it holds more in Scripture, whose author is the Spirit of truth. Stapleton distinguishes: principles are indemonstrable in themselves but, because of our slowness, can be demonstrated for us by a demonstration 'that' (quia), and so can Scripture.",
+    "claims": [
+      "Scripture is the first principle of religion and cannot be proved from anything else.",
+      "Stapleton holds that principles can be demonstrated for us by a demonstration quia."
+    ],
+    "concepts": [
+      "first principles",
+      "Scripture as principle",
+      "demonstration quia",
+      "quoad se / quoad nos"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2144"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2203": {
+    "summary": "Whitaker's reply: Scripture can indeed be shown by an a posteriori argument, useful to us because of our weak understanding, and the Church's voice helps us greatly in this. But he denies that Scripture needs the Church's testimony or is authentic for us in no other way.",
+    "claims": [
+      "Scripture can be shown a posteriori, and the Church's voice helps in this.",
+      "Scripture does not need the Church's testimony to be authentic for us."
+    ],
+    "concepts": [
+      "a posteriori demonstration",
+      "testimony of the Church",
+      "authenticity of Scripture"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1966"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2217": {
+    "summary": "The analogy with the sciences worked out: we first accept axioms on our teachers' word, but once we grasp their ground we believe them more because of their own evident and necessary truth. So the Church's voice can illustrate and commend Scripture, but Scripture is a most certain principle, proved by God's own authority and by its own mutual testimony.",
+    "claims": [
+      "Axioms accepted at first on a teacher's word are later believed for their own evident truth.",
+      "Scripture is proved by God's authority and its own mutual testimony, though the Church may commend it."
+    ],
+    "concepts": [
+      "axioms",
+      "first principles",
+      "occasion and ground of belief",
+      "mutual testimony of the Testaments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2203"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2241": {
+    "summary": "Stapleton says that Scripture is a principle in religion, but that the Church's voice is prior. Whitaker denies it on two grounds: the Church's voice arises from Scripture, and what is taught is prior to the one who teaches it, as Scripture is to the Church that teaches it.",
+    "claims": [
+      "The Church's voice arises from Scripture.",
+      "What is taught is prior to the teacher, so Scripture is prior to the Church."
+    ],
+    "concepts": [
+      "priority of Scripture",
+      "voice of the Church",
+      "teaching"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2217"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2262": {
+    "summary": "Stapleton argues that the Church is prior and of greater authority, because Scripture is one of the things believed while the Church is the rule of all that is believed. Whitaker finds two errors. The first is a contradiction: Stapleton had denied that Scripture is believed in the Creed, and now counts it among the things believed.",
+    "claims": [
+      "Stapleton contradicts himself on whether Scripture is an object of belief in the Creed."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Creed",
+      "object of faith",
+      "inconsistency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2241",
+        "wWpoi1-e18902-d1e1362"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2285": {
+    "summary": "The second error: if being one of the things believed prevents Scripture from being the rule of faith, the same holds of the Church, since in the Creed we profess belief in the catholic Church.",
+    "claims": [
+      "If objects of belief cannot be the rule of faith, neither can the Church."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Creed",
+      "object of faith",
+      "retorsion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2262"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2303": {
+    "summary": "Whitaker asks which is the rule of the other. The Catholics themselves say that the Church's testimony is fitted to Scripture, since it cannot do other than declare canonical Scripture to be such; so the Church is not the rule but the thing ruled.",
+    "claims": [
+      "The Church's testimony conforms to Scripture, so Scripture is the rule and the Church what is ruled."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Scripture as rule",
+      "declaration of the canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2285"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2316": {
+    "summary": "Conclusion of the sixteenth argument: Scripture is the rule of faith. The Church, as the multitude of the faithful, is an effect of faith and must be ruled by it, so neither the Church nor its voice, which is its act and a human voice, can be faith's rule. The rule of faith is God's voice.",
+    "claims": [
+      "Scripture is the rule of faith.",
+      "The Church is an effect of faith and so cannot be its rule.",
+      "The rule of faith is the voice of God, not of men."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Church as effect of faith",
+      "voice of God",
+      "human testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2303"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1674": {
+    "summary": "Seventeenth argument: the Church is subject to Scripture and so must not judge it with an authoritative judgement. The premise rests on two texts of Augustine: that every faithful understanding should serve Scripture on its high seat (Contra Faustum 11.5), and that pure minds may know God's eternal law but not judge it (De vera religione 31). Stapleton answers that the Church is subject as the body of the faithful, but not as its pastors, who judge Scripture not yet accepted.",
+    "claims": [
+      "The Church is subject to Scripture and may not judge it authoritatively.",
+      "Stapleton exempts pastors and prelates from this subjection."
+    ],
+    "concepts": [
+      "authoritative judgement",
+      "subjection to Scripture",
+      "eternal law",
+      "pastors",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2316",
         "wWpoi1-e20350-d1e477"
       ]
     }
   },
-  "wWpoi1-e22395-d1e2290": {
-    "summary": "Whitaker answers Stapleton's boast that he will stop the heretics' mouths with Calvin's own words. Calvin (Institutes 1.9) argued against the enthusiasts that the Spirit suffers no wrong in being tested by Scripture, since he is compared with himself and is always consistent. Stapleton infers that Scripture likewise suffers no wrong in being tested by the Church's voice. Whitaker replies that this requires the Church to stand to Scripture as Scripture stands to the Spirit: but all Scripture is inspired and always agrees with the Spirit, while not all churches agree with Scripture. Stapleton is bold in words but weak in argument, and Whitaker now dismisses him.",
+  "wWpoi1-e22395-d1e2402": {
+    "summary": "Reply on Augustine's first text: he speaks of the whole body of the Church, since 'every faithful understanding' includes prelates, and there he speaks chiefly of those whose task is to expound Scripture, the pastors. Not even they may judge Scripture authoritatively; they must serve it.",
     "claims": [
-      "The Spirit can be tested by Scripture without wrong because Scripture is his own consistent word.",
-      "The Church does not stand to Scripture as Scripture stands to the Spirit, because churches can disagree with Scripture.",
-      "Every spirit that disagrees with Scripture is to be rejected."
+      "Augustine's 'every faithful understanding' includes pastors and prelates.",
+      "Pastors must serve Scripture, not judge it authoritatively."
     ],
     "concepts": [
-      "enthusiasm",
-      "testing of spirits",
-      "Calvin",
-      "inspiration",
-      "Scripture as rule"
+      "Augustine",
+      "pastors",
+      "subjection to Scripture",
+      "authoritative judgement"
     ],
     "_metadata": {
       "level": "paragraph",
@@ -550,55 +1829,440 @@
       ]
     }
   },
-  "wWpoi1-e22395-d1e1826": {
-    "summary": "Eighteenth argument: if we believe Scripture on the Church's voice, is that faith acquired (gained by study and human persuasion) or infused (implanted by the Spirit)? It must be acquired, since the Church's authority is an external persuasion; but acquired faith cannot give certainty, and firm belief needs the Spirit's infusion. Israel saw the miracles but had no heart to understand (Deut 29:4); Peter, who had heard John and Christ and seen the miracles, believed by the Father's revelation (Matt 16:17); God opened Lydia's heart (Acts 16:14); no one can say 'Jesus is Lord' but by the Spirit, and justifying faith is a gift of the Spirit (1 Cor 12:3, 9). If they say we believe Scripture by infused faith, they say what Protestants say, for infused faith is the Spirit's testimony sealing Scripture's saving truth in our hearts.",
+  "wWpoi1-e22395-d1e2426": {
+    "summary": "Reply to the claim that pastors judge Scripture not yet accepted: Scripture was accepted long ago, as the Catholics cannot deny, so this judgement of the Church must by now have ceased.",
     "claims": [
-      "Faith produced by the Church's external persuasion is acquired faith.",
-      "Acquired faith cannot give firm and certain belief.",
-      "Even manifest miracles do not produce faith without the Spirit's gift.",
-      "Faith in Scripture is infused, and infused faith is the testimony of the Holy Spirit."
+      "Since Scripture was accepted long ago, the Church no longer has any judgement to pass on it."
     ],
     "concepts": [
-      "infused faith",
-      "acquired faith",
-      "internal testimony of the Holy Spirit",
+      "acceptance of Scripture",
+      "judgement of the Church",
+      "closed canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2402",
+        "wWpoi1-e22395-d1e1674"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2435": {
+    "summary": "Reply on Augustine's second text: the Church judges not Scripture but according to Scripture, as judges may judge temporal laws when they are made but, once established, only according to them. God alone makes the divine laws, so they need no judgement or acceptance by the Church. All mortals, prelates included, must receive and obey them and judge everything else by them.",
+    "claims": [
+      "The Church judges according to Scripture, not of Scripture.",
+      "God alone makes the divine laws, which need no human acceptance.",
+      "Prelates too are subject to Scripture."
+    ],
+    "concepts": [
+      "eternal law",
+      "civil law",
+      "judgement according to the law",
+      "divine legislation",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2426",
+        "wWpoi1-e22395-d1e1674"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2290": {
+    "summary": "Stapleton claims to stop the heretics' mouths with Calvin's own words. Against the Enthusiasts, Calvin (Institutes 1.9) says that it is no insult to the Spirit to be tested by Scripture, since he is compared with himself and always agrees with himself; Whitaker approves. Stapleton infers that it is likewise no insult to Scripture to be tested by the Church's voice.",
+    "claims": [
+      "Testing the Spirit by Scripture does him no wrong, since he is compared with himself.",
+      "Stapleton argues that testing Scripture by the Church likewise does it no wrong."
+    ],
+    "concepts": [
+      "enthusiasm",
+      "discernment of spirits",
+      "Word and Spirit",
+      "analogy",
+      "Calvin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2435"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2527": {
+    "summary": "Whitaker rejects the parallel: it would hold only if the Church stood to Scripture as Scripture does to the Spirit. All Scripture is inspired and always agrees with the Spirit, so a spirit that disagrees with it must be rejected; but not all churches agree with Scripture. With this Whitaker takes leave of Stapleton, bold in words and weak in arguments.",
+    "claims": [
+      "Scripture always agrees with the Spirit, but churches do not always agree with Scripture.",
+      "The analogy between the Church and Scripture fails."
+    ],
+    "concepts": [
+      "analogy",
+      "inspiration",
+      "fallibility of the Church",
+      "Word and Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2290"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1826": {
+    "summary": "Eighteenth argument: is the faith by which the Catholics believe Scripture on the Church's voice acquired or infused? Acquired faith comes from our effort and human persuasion, infused faith from the Holy Spirit. They must say acquired, since the Church's authority is a kind of external persuasion, but this cannot persuade us with certainty: firm belief needs the Spirit's inward infusion.",
+    "claims": [
+      "Faith resting on the Church's authority is acquired, not infused.",
+      "Firm belief requires faith infused by the Holy Spirit."
+    ],
+    "concepts": [
+      "infused and acquired faith",
+      "external persuasion",
+      "certainty of faith",
+      "Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2527"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2586": {
+    "summary": "Biblical proof that nothing is rightly believed without infused faith. The Israelites saw the miracles but were not given a mind to understand them (Deut 29:4); Peter heard John and Christ and saw miracles, yet believed only by the Father's revelation (Matt 16:17); God opened Lydia's heart (Acts 16:14); and no one can call Jesus Lord except by the Spirit, among whose gifts faith is counted (1 Cor 12:3, 9), which Whitaker takes as justifying and not miraculous faith.",
+    "claims": [
+      "Even evident miracles do not produce faith without the Spirit's gift.",
+      "Peter's faith came from divine revelation, not from what he saw and heard."
+    ],
+    "concepts": [
+      "infused and acquired faith",
+      "miracles",
       "revelation",
       "justifying faith",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e1826"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2642": {
+    "summary": "Conclusion of the eighteenth argument: the faith on which we rest is infused, not acquired. If the Catholics agree that Scripture is believed by infused faith, they say what Protestants say, since infused faith is nothing other than the Spirit's testimony that seals Scripture's saving truth in our hearts.",
+    "claims": [
+      "The faith by which Scripture is believed is infused.",
+      "Infused faith is the same as the inward testimony of the Holy Spirit."
+    ],
+    "concepts": [
+      "infused and acquired faith",
+      "internal testimony of the Holy Spirit",
+      "sealing of the Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2586"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e1896": {
+    "summary": "Nineteenth and last argument, from the authority of the Fathers, who testify that Scripture and its truth are known with certainty and confirmed in our minds only by the Holy Spirit's testimony.",
+    "claims": [
+      "The Fathers teach that Scripture's truth is confirmed in us only by the Holy Spirit's testimony."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "internal testimony of the Holy Spirit",
       "certainty"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e1087",
-        "wWpoi1-e22395-d1e1896"
+        "wWpoi1-e22395-d1e2642"
       ]
     }
   },
-  "wWpoi1-e22395-d1e1896": {
-    "summary": "Nineteenth argument, from the Fathers and the Catholics themselves. Augustine (Confessions 11.3) says that even if Moses stood before him and spoke, he could know that Moses spoke truly only if Truth said within him 'he speaks truly'; so if Moses and the prophets themselves could not suffice without the Spirit, the Church cannot. Augustine also says God must strengthen and illumine the mind within (Contra ep. fund. 14) and that the eternal law may be known but not judged (De vera religione 31). Basil says faith draws the soul to assent not by logical necessity but by the Spirit's working; Ambrose tells the Arian to believe divine things where human ones are not found; Salvian says God's word is its own witness. Among Catholics, Biel says Catholic truths are immutably true without the Church's approval; Hosius that we believe the Gospel because of God's voice speaking within; Cano that nothing is necessarily believed without infused faith; Canisius that we believe Scripture for the testimony of the divine Spirit speaking in it; Stapleton that Scripture has a greater testimony from the Spirit than from the Church; and Bellarmine's lectures that we believe for God's revelation, not the Church. The Protestant view is thus true even by the adversaries' judgement, and the third question ends.",
+  "wWpoi1-e22395-d1e2666": {
+    "summary": "The chief patristic text, quoted at length: Augustine (Confessions 11.3) says that if Moses were present and spoke Latin he would understand him, but would still not know from him whether he spoke the truth. Truth itself, within the mind and without any human language, would tell him so; therefore he asks God, who gave Moses the words, to give him understanding.",
     "claims": [
-      "Even the living word of Moses could not produce faith without the inward witness of Truth.",
-      "The Church's external judgement has less force to produce faith than the prophets' own testimony.",
-      "Faith arises not from logical necessity but from the working of the Spirit.",
-      "God's word is its own witness.",
-      "Leading Catholic theologians concede that Scripture is believed for God speaking within, not for the Church.",
-      "Stapleton contradicts himself in admitting the Spirit's testimony is greater than the Church's."
+      "Even Moses in person could not assure us that his words are true.",
+      "Truth speaking within the mind gives certainty of the truth of Scripture."
     ],
     "concepts": [
-      "patristic consensus",
-      "internal testimony of the Holy Spirit",
+      "inner truth",
+      "illumination",
       "Augustine",
-      "infused faith",
-      "concessions of adversaries",
-      "illumination"
+      "certainty",
+      "inward teacher"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22395-d1e1826",
-        "wWpoi1-e22395-d1e1087"
+        "wWpoi1-e22395-d1e1896"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2706": {
+    "summary": "Whitaker applies the text: Augustine finds the Church's external judgement insufficient to produce faith. No one will give the Church more than Moses and the prophets; if even their presence and word would not be enough without the Spirit's inward testimony, neither is the Church's testimony.",
+    "claims": [
+      "The Church's external testimony is not enough to produce faith.",
+      "If the testimony of Moses and the prophets needs the Spirit's, so does the Church's."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "testimony of the Church",
+      "faith",
+      "argument from the greater"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2666"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2733": {
+    "summary": "Two more texts of Augustine: to understand what we believe, our minds must be strengthened and illuminated within by God himself (Contra epistolam fundamenti 14); and pure minds may know God's eternal law but not judge it (De vera religione 31). Whitaker turns the second against those who claim a judicial power over Scripture.",
+    "claims": [
+      "Understanding what we believe requires God's inward illumination.",
+      "No one has judicial power over Scripture."
+    ],
+    "concepts": [
+      "illumination",
+      "faith and understanding",
+      "authoritative judgement",
+      "eternal law",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2706",
+        "wWpoi1-e21435-d1e270",
+        "wWpoi1-e22395-d1e1674"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2760": {
+    "summary": "Basil on Psalm 115 says, in a Greek quotation garbled here, that faith draws the soul to assent not by proofs such as those of geometry but by the workings of the Spirit. Whitaker concludes that we believe only when the Spirit, not the Church, has inspired faith in us.",
+    "claims": [
+      "Faith arises from the working of the Holy Spirit, not from demonstration.",
+      "The Holy Spirit, not the Church, inspires faith."
+    ],
+    "concepts": [
+      "faith",
+      "Holy Spirit",
+      "demonstration",
+      "assent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2733"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2774": {
+    "summary": "Ambrose (De fide 1.5) tells the Arian not to judge divine things by human ones but to believe the divine. Whitaker takes it to mean that divine things are proved and believed from themselves.",
+    "claims": [
+      "Divine things are proved and believed from themselves, not from human words."
+    ],
+    "concepts": [
+      "autopistia",
+      "divine and human",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2760"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2788": {
+    "summary": "Salvian (On Providence) says that human words need arguments and witnesses, but God's word is its own witness, since whatever incorrupt truth says is an incorrupt testimony to truth. Whitaker quotes it as a plain statement of Scripture's self-authentication.",
+    "claims": [
+      "God's word is its own witness and needs no other."
+    ],
+    "concepts": [
+      "autopistia",
+      "self-testimony of Scripture",
+      "truth",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2774"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2805": {
+    "summary": "Whitaker adds Catholic witnesses, beginning with Gabriel Biel (on the Sentences, book 3, d. 25): Catholic truths are by their nature immutably true and to be held catholic without any approval by the Church. That Scripture is divine is such a truth, so it is to be held without the Church's approval.",
+    "claims": [
+      "Catholic truths are immutably true apart from the Church's approval.",
+      "That Scripture is divine is such a truth."
+    ],
+    "concepts": [
+      "Catholic truth",
+      "immutability",
+      "approbation of Scripture",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2788"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2832": {
+    "summary": "Second Catholic witness: Hosius, in his Petrikau confession, says more than once that we believe the Gospel only because of God's voice speaking and teaching within us, though he later tries to correct and excuse himself.",
+    "claims": [
+      "Hosius admits that the Gospel is believed because of God's inward voice."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "inward teacher",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2805",
+        "wWpoi1-e22395-d1e1654"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2845": {
+    "summary": "Third Catholic witness: Cano differs in words but agrees in substance, since he says that without infused faith nothing is believed necessarily or with certainty. The faith that comes from the Church's judgement is acquired; infused faith comes from the Holy Spirit.",
+    "claims": [
+      "Cano holds that certainty of belief requires infused faith.",
+      "Faith arising from the Church's judgement is only acquired."
+    ],
+    "concepts": [
+      "infused and acquired faith",
+      "certainty of faith",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2832",
+        "wWpoi1-e22395-d1e1826"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2869": {
+    "summary": "Interim conclusion from the Catholic witnesses: by their own confession Scripture is Scripture for us because of God's authority, and certain belief in what it contains needs the Spirit's inward testimony.",
+    "claims": [
+      "By the Catholics' own admission Scripture is Scripture for us by God's authority.",
+      "Certain belief in Scripture's contents needs the Spirit's inward testimony."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "internal testimony of the Holy Spirit",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2845"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2878": {
+    "summary": "Fourth Catholic witness: Canisius's catechism says that we believe Scripture and give it the highest authority because of the testimony of the divine Spirit speaking in it. Whitaker draws two points: the Spirit speaks in Scripture, and speaking there he persuades us to believe it and give it the highest authority.",
+    "claims": [
+      "The Holy Spirit speaks in Scripture.",
+      "The Spirit speaking in Scripture persuades us to believe it."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "word and Spirit",
+      "authority of Scripture",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2869"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2903": {
+    "summary": "Fifth Catholic witness: Stapleton himself says that Scripture loses nothing by receiving testimony from the Church, though it has a greater one from God's Spirit, its author. Whitaker asks why he then argued so sharply against that testimony, after admitting it to be greater than the Church's.",
+    "claims": [
+      "Stapleton admits that the Spirit's testimony to Scripture is greater than the Church's.",
+      "Stapleton's attack on the Spirit's testimony contradicts his own admission."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "testimony of the Church",
+      "inconsistency",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2878"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2925": {
+    "summary": "Sixth Catholic witness: Bellarmine, in manuscript lectures on Thomas's Secunda secundae, teaches that we believe not because of the Church but because of God's revelation, and refutes the opposite views. The reference is garbled.",
+    "claims": [
+      "Bellarmine teaches that we believe because of God's revelation, not because of the Church."
+    ],
+    "concepts": [
+      "revelation",
+      "formal ground of faith",
+      "authority of the Church",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2903",
+        "wWpoi1-e21435-d1e375"
+      ]
+    }
+  },
+  "wWpoi1-e22395-d1e2939": {
+    "summary": "Conclusion of the chapter and of the whole third question: the Protestant position is true not only in itself but also by its opponents' own judgement.",
+    "claims": [
+      "The Protestant view of Scripture's authority is confirmed by its opponents' own admissions."
+    ],
+    "concepts": [
+      "authority of Scripture",
+      "Catholic concession"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22395-d1e2925"
       ]
     }
   }

@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e20865": {
@@ -32,9 +32,21 @@
       "input_ids": [
         "wWpoi1-e20865-d1e109",
         "wWpoi1-e20865-d1e116",
+        "wWpoi1-e20865-d1e142",
+        "wWpoi1-e20865-d1e177",
+        "wWpoi1-e20865-d1e204",
+        "wWpoi1-e20865-d1e220",
         "wWpoi1-e20865-d1e238",
-        "wWpoi1-e20865-d1e321"
-      ]
+        "wWpoi1-e20865-d1e273",
+        "wWpoi1-e20865-d1e291",
+        "wWpoi1-e20865-d1e317",
+        "wWpoi1-e20865-d1e321",
+        "wWpoi1-e20865-d1e347",
+        "wWpoi1-e20865-d1e373",
+        "wWpoi1-e20865-d1e386",
+        "wWpoi1-e20865-d1e410"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20865-d1e109": {
@@ -47,84 +59,278 @@
       "context_ids": [
         "wWpoi1-e20865-Hd1e106",
         "wWpoi1-e20865-d1e116"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20865-d1e116": {
-    "summary": "After a stray word from the title ('respondetur'), Whitaker states Stapleton's fourth argument (book 9, ch. 7): the 'apocrypha of the second kind', published by heretics or philosophers under apostles' names (the Apocalypse of Paul, the gospels of Judas, Thomas, Matthias, Andrew and Peter, listed by Innocent I), are not held divine because the Church never approved them; so the matter depends on the Church. He gives three replies. First, he has already granted that distinguishing genuine from spurious books belongs to the Church, which has the Spirit by which they were written, though not always in the same measure; but it does not follow that there is no other criterion, and whatever arguments moved the Church can move us too. Second, the Church's authority and consensus is a strong argument against heretics and others who would accept forgeries or reject canonical books, since the catholic Church has more of the Spirit and judgement than any private person; but the Fathers never made it the only or chief argument. Third, those Fathers rejected these books not by bare external judgement but for reasons drawn from the books, which contained open errors and false dogmas, as Eusebius and Augustine show.",
+    "summary": "Stapleton's fourth argument: apocrypha of the second kind, books issued by heretics or philosophers under apostles' names (Gospels of Judas, Thomas, Matthias, Andrew and Peter, the Apocalypse of Paul), are not held divine because the Church never approved them; so the whole matter of receiving and rejecting books depends on the Church's authority. The first word, 'respondetur', belongs to the chapter title.",
     "claims": [
-      "The Spirit by which Scripture was written still resides in the Church, though not always in the same measure.",
-      "Whatever arguments led the Church to reject spurious books can lead us to the same judgement.",
-      "The consensus of the whole Church is a powerful argument against heretics.",
-      "The Fathers never held that the canon depends wholly on the Church's authority.",
-      "Spurious books were rejected because of the errors and false doctrines they contained."
+      "Stapleton argues from the Church's rejection of spurious apostolic books that canonicity depends on its judgement."
     ],
     "concepts": [
-      "apocrypha",
       "pseudepigrapha",
-      "authority of the Church",
-      "consensus of the Church",
-      "criteria of canonicity",
-      "Holy Spirit in the Church"
+      "canon",
+      "judgement of the Church"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20865-d1e109",
-        "wWpoi1-e18576-d1e335",
-        "wWpoi1-e20865-d1e238",
-        "wWpoi1-e20865-d1e321"
+        "wWpoi1-e20865-d1e109"
       ]
     }
   },
-  "wWpoi1-e20865-d1e238": {
-    "summary": "Whitaker shows from Eusebius (Church History 3.25) that the second-kind apocrypha were rejected for internal reasons: their diction and character are not apostolic, and their thought and purpose depart from orthodox doctrine, so they are heretical fictions. He accuses Stapleton of bad faith in citing only the preceding sentence (no ecclesiastical writer deigned to mention them) and suppressing the words that follow. Eusebius thus gives two criteria besides the Church's testimony, style and doctrine, so that phrasing too is an index of canonical books. Likewise Eusebius rejects the disputation of Peter with Apion because it lacks the pure mark of apostolic orthodoxy.",
+  "wWpoi1-e20865-d1e142": {
+    "summary": "First of three reasons why the argument proves nothing: it belongs to the Church to distinguish genuine from spurious books, since it has the Spirit by whom they were written. But it does not follow that we have no other criterion than the Church's verdict. If Catholics say what arguments led the Church to reject these books, the same arguments can lead us.",
     "claims": [
-      "Eusebius rejects the apocryphal gospels because their style and doctrine are not apostolic.",
-      "Stapleton suppressed the part of Eusebius's text that contradicts him.",
-      "Style and phrasing are indices of canonical books.",
-      "A writing that disagrees with apostolic doctrine is falsely attributed to an apostle."
+      "The Church has the office of distinguishing genuine from spurious books through the Spirit.",
+      "The arguments that moved the Church to reject spurious books can move us too."
     ],
     "concepts": [
-      "Eusebius",
+      "discernment of books",
       "criteria of canonicity",
-      "style of Scripture",
-      "orthodoxy",
-      "pseudepigrapha",
-      "selective quotation"
+      "Holy Spirit",
+      "offices of the Church"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e20865-d1e116",
-        "wWpoi1-e20865-d1e321"
+        "wWpoi1-e18576-d1e384"
       ]
     }
   },
-  "wWpoi1-e20865-d1e321": {
-    "summary": "Whitaker turns to Augustine, who, he says, never wrote what Stapleton claims. In Tractate 98 on John Augustine says the Apocalypse of Paul was not received because vain men forged it and it was full of fables, which is a reason binding on us too. In Contra Faustum he says the Manichees read books written by 'cobblers of fables', meaning the apocryphal gospels. In De consensu evangelistarum 1.1 he explains why only four gospels and Acts were received: the other writers were not men whom the Church judged trustworthy, lacking the Spirit's extraordinary gifts, and they wrote things contrary to the catholic faith and apostolic rule; Luke alone wrote Acts with the requisite faith. So the Fathers admit other arguments besides the Church's authority: books contrary to the rule and analogy of faith could not be received, and we would reject them for the same reason if they survived.",
+  "wWpoi1-e20865-d1e177": {
+    "summary": "Second reason: against heretics the Church's consent is a good argument. The catholic Church has examined these books and judges better than any private person, having a fuller measure of the Spirit, so we should not keep what it has rejected with such deliberation. The argument has great force against heretics and others who accept spurious or reject canonical books.",
     "claims": [
-      "Augustine rejected the Apocalypse of Paul because it was forged and full of fables, not merely because the Church rejected it.",
-      "Writers of Scripture must be endowed with extraordinary gifts of the Spirit.",
-      "The apocryphal gospels were rejected because they contradict the catholic faith and apostolic rule.",
-      "Books contrary to the analogy of faith could not be received by the Church.",
-      "We would reject such books for the same reasons the Church did."
+      "The Church's consent is a strong argument against heretics about the canon.",
+      "The Church judges books better than any private person."
     ],
     "concepts": [
-      "Augustine",
-      "apocrypha",
-      "analogy of faith",
-      "rule of faith",
-      "extraordinary gifts of the Spirit",
+      "consent of the Church",
+      "heretics",
+      "private judgement",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e142",
+        "wWpoi1-e20865-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e204": {
+    "summary": "The limit of this argument: the Fathers often used it, but never said that the whole matter depends on the Church's authority or that this is the only or greatest argument. They allow that others are weightier, and some of those whom Stapleton cites use them.",
+    "claims": [
+      "The Fathers did not regard the Church's authority as the only or strongest argument about the canon."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "consent of the Church",
       "criteria of canonicity"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20865-d1e238",
+        "wWpoi1-e20865-d1e177",
+        "wWpoi1-e20865-d1e291"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e220": {
+    "summary": "Third reason: the Fathers who argued from the Church's authority did not reject these books only because of an external verdict, but for arguments drawn from the books themselves, whose evident errors and false doctrines showed the Church that they were spurious. Eusebius and Augustine, Stapleton's own witnesses, prove this.",
+    "claims": [
+      "Spurious books were rejected because of errors found in them, not only because of the Church's verdict."
+    ],
+    "concepts": [
+      "pseudepigrapha",
+      "internal criteria",
+      "doctrine",
+      "patristic testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e204",
+        "wWpoi1-e20865-d1e291",
+        "wWpoi1-e20865-d1e321"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e238": {
+    "summary": "The testimony of Eusebius (Church History 3.25) on the Gospels of Thomas, Peter and Matthias: their diction and character are not apostolic and their teaching is far from orthodox, so they are rightly rejected as forgeries of heretics. Whitaker quotes the Greek, badly garbled in the transcription.",
+    "claims": [
+      "Eusebius rejects the spurious Gospels because of their style and their doctrine."
+    ],
+    "concepts": [
+      "Eusebius",
+      "pseudepigrapha",
+      "style of Scripture",
+      "internal criteria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e220"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e273": {
+    "summary": "Whitaker accuses Stapleton of truncating Eusebius: he quotes the preceding words, that no ecclesiastical writer deigned to mention these books, and stops before the sentences that give other reasons, because they told against him.",
+    "claims": [
+      "Stapleton suppresses the part of Eusebius that contradicts him."
+    ],
+    "concepts": [
+      "Eusebius",
+      "citation of the Fathers",
+      "misrepresentation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e238"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e291": {
+    "summary": "The two marks that Eusebius adds to the Church's testimony: the diction and character, since the apostles never wrote or spoke so, and the purpose and doctrine, which are far from orthodox religion. So phrasing too is an index of canonical books, against Stapleton's claim that these books were rejected only because the Church rejected them.",
+    "claims": [
+      "Style is an index of canonical books.",
+      "A book's doctrine shows whether it is canonical."
+    ],
+    "concepts": [
+      "internal criteria",
+      "style of Scripture",
+      "doctrine",
+      "Eusebius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e273"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e317": {
+    "summary": "A further example from Eusebius: he rejects the disputation of Peter with Appion because it does not keep the pure mark of apostolic orthodoxy, so it cannot be Peter's.",
+    "claims": [
+      "Eusebius rejects a work ascribed to Peter because its doctrine is not apostolic."
+    ],
+    "concepts": [
+      "pseudepigrapha",
+      "apostolic doctrine",
+      "internal criteria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e291"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e321": {
+    "summary": "Passing from Eusebius to Augustine, Whitaker states his thesis: Augustine says that these books were held apocryphal not only because the Church judged so, but because they were full of lies and contained much that was impious and false.",
+    "claims": [
+      "Augustine held the spurious books apocryphal because of their falsehoods, not only the Church's verdict."
+    ],
+    "concepts": [
+      "Augustine",
+      "pseudepigrapha",
+      "internal criteria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e317"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e347": {
+    "summary": "First text: Augustine (on John, tractate 98) says that the Church did not receive the Apocalypse of Paul because it was invented by vain men and full of fables. We reject such a book for the same cause, not only because of the Church's testimony.",
+    "claims": [
+      "The Church rejected the Apocalypse of Paul because it was a fabrication full of fables.",
+      "We should reject such books for the cause that moved the Church."
+    ],
+    "concepts": [
+      "Augustine",
+      "Apocalypse of Paul",
+      "pseudepigrapha",
+      "internal criteria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e321"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e373": {
+    "summary": "Second text: Augustine (Contra Faustum 22.79) says that the Manichees read books written by stitchers of fables, which Whitaker takes to be the Gospels of Matthias, Andrew, Peter and the like. The Church did not receive them because they were full of fables.",
+    "claims": [
+      "The apocryphal Gospels were not received because they were full of fables."
+    ],
+    "concepts": [
+      "Augustine",
+      "Manichees",
+      "pseudepigrapha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e347"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e386": {
+    "summary": "Third text: Augustine (De consensu evangelistarum 1.1) gives two reasons why only four Gospels and Acts were received. The other authors lacked the extraordinary gifts of the Spirit that made them worthy of belief, and they wrote things that disagree with the catholic faith and the apostolic rule.",
+    "claims": [
+      "A sacred author must have extraordinary gifts of the Holy Spirit.",
+      "Books at odds with the apostolic rule of doctrine are not canonical."
+    ],
+    "concepts": [
+      "Augustine",
+      "four Gospels",
+      "sacred authors",
+      "rule of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e373"
+      ]
+    }
+  },
+  "wWpoi1-e20865-d1e410": {
+    "summary": "Conclusion from the Fathers: they allow other arguments for rejecting these books besides the Church's authority. The books fought against the rule and analogy of faith, so the Church could do nothing but condemn them, and we would reject them today on the same ground. This ends the reply to the fourth argument.",
+    "claims": [
+      "The Church was bound to reject books that contradict the rule of faith.",
+      "We would reject such books today for the same reason."
+    ],
+    "concepts": [
+      "analogy of faith",
+      "rule of faith",
+      "pseudepigrapha",
+      "judgement of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20865-d1e386",
         "wWpoi1-e20865-d1e116"
       ]
     }

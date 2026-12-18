@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e21177": {
@@ -33,8 +33,20 @@
         "wWpoi1-e21177-d1e109",
         "wWpoi1-e21177-d1e116",
         "wWpoi1-e21177-d1e141",
-        "wWpoi1-e21177-d1e272"
-      ]
+        "wWpoi1-e21177-d1e14a",
+        "wWpoi1-e21177-d1e166",
+        "wWpoi1-e21177-d1e184",
+        "wWpoi1-e21177-d1e208",
+        "wWpoi1-e21177-d1e245",
+        "wWpoi1-e21177-d1e263",
+        "wWpoi1-e21177-d1e272",
+        "wWpoi1-e21177-d1e290",
+        "wWpoi1-e21177-d1e312",
+        "wWpoi1-e21177-d1e332",
+        "wWpoi1-e21177-d1e348",
+        "wWpoi1-e21177-d1e357"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e21177-d1e109": {
@@ -46,7 +58,8 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e21177-Hd1e106"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e21177-d1e116": {
@@ -66,60 +79,251 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e21177-d1e141"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e21177-d1e141": {
-    "summary": "Whitaker replies that the inference 'heretics are refuted by the Church's authority, therefore there is no firmer argument for the canon' is a fallacy of the consequent. Atheists too are refuted by the Church's constant confession of one God, yet creation proclaims God more surely (Ps 19:1), and surest of all is the Spirit's testimony, without which all other arguments are vain. The Fathers rightly used the Church's authority against heretics, who lack the Spirit and are moved more by human testimony than by God or Scripture. But compelling people to acknowledge Scripture differs from persuading them of its truth: the Church's authority, Scripture's phrasing and the agreement of the Testaments can compel, but only the Spirit speaking in the heart persuades, just as natural arguments can force a man to admit God exists without persuading his conscience. The Spirit's testimony persuades ourselves and is not used to refute others, whom Protestants answer with common arguments from the books and the Church's judgement. Protestants do not abolish the argument from the Church, as the Catholics claim, but hold that there are surer ones.",
+    "summary": "Whitaker denies Stapleton's inference: that heretics are refuted by the Church's authority does not mean that no firmer argument can confirm the canon.",
     "claims": [
-      "To infer that an argument is the only argument is a fallacy of the consequent.",
-      "Creation proves God more surely than the Church's testimony, and the Spirit's testimony most surely.",
-      "Heretics, lacking the Spirit, are moved most by human authority.",
-      "To compel acknowledgement of Scripture is different from persuading of its truth.",
-      "Only the voice of the Spirit speaking inwardly persuades the heart of Scripture's truth.",
-      "The Spirit's private testimony is not used to refute others; common arguments from the books and the Church serve that purpose.",
-      "Protestants accept the argument from the Church's authority as good but not the strongest."
+      "The use of the Church's authority against heretics does not exclude firmer arguments for the canon."
+    ],
+    "concepts": [
+      "fallacious inference",
+      "refutation of heretics",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e14a": {
+    "summary": "A parallel with atheists: they are refuted by the Church's constant confession of one God, but it does not follow that there is no other argument. Creation itself proclaims God (Ps 19:1), and the most certain argument is the testimony of the Spirit, without which all others are used in vain.",
+    "claims": [
+      "Creation proves God's existence more certainly than the Church's testimony.",
+      "Without the Spirit's testimony all other arguments are ineffective."
+    ],
+    "concepts": [
+      "atheism",
+      "existence of God",
+      "testimony of creation",
+      "internal testimony of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e141"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e166": {
+    "summary": "Whitaker names the error, a fallacy of the consequent: 'this is an argument, so it is the only one'. A second parallel: philosophers can be brought by their own arguments to admit that Christianity is true, yet other arguments against them exist besides philosophical ones.",
+    "claims": [
+      "To infer from one argument that there is no other is a fallacy of the consequent."
     ],
     "concepts": [
       "fallacy of the consequent",
+      "refutation",
+      "philosophy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e14a"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e184": {
+    "summary": "A fuller statement: the Fathers used the argument from the Church against heretics, and we may too, because heretics lack the Spirit and are moved more by human authority than by God's or Scripture's. The Church's constant judgement that these books are canonical carries great weight with all people, and only the shameless resist it.",
+    "claims": [
+      "The Church's authority is an apt argument against heretics, who are moved more by human than by divine testimony."
+    ],
+    "concepts": [
+      "refutation of heretics",
+      "human testimony",
+      "consent of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e166"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e208": {
+    "summary": "The key distinction between compelling and persuading. Heretics can be compelled to acknowledge Scripture by the Church's authority, by its style and by the harmony of the Testaments, but only the voice of the Spirit within persuades. Likewise arguments from nature can force a man to admit that God exists, but his conscience is not persuaded until the Spirit gives him faith.",
+    "claims": [
+      "Arguments can compel people to acknowledge Scripture, but only the Spirit persuades them of its truth.",
+      "Arguments from nature compel the admission that God exists without producing faith."
+    ],
+    "concepts": [
       "compulsion and persuasion",
       "internal testimony of the Holy Spirit",
-      "natural knowledge of God",
-      "heretics",
-      "authority of the Church",
+      "natural theology",
       "assent"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e21177-d1e116",
-        "wWpoi1-e21177-d1e272"
+        "wWpoi1-e21177-d1e184"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e245": {
+    "summary": "The proper use of each argument: the Spirit's testimony persuades ourselves and is not used against others, since it is private and inward. Others are refuted by common arguments, from the books themselves and the Church's judgement. For ourselves it is not enough that our judgement be compelled; the Spirit must move the whole mind to assent.",
+    "claims": [
+      "The Spirit's testimony serves our own persuasion, not the refutation of others.",
+      "Opponents are to be met with common arguments from Scripture and the Church's judgement."
+    ],
+    "concepts": [
+      "internal testimony of the Holy Spirit",
+      "private testimony",
+      "common arguments",
+      "assent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e208"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e263": {
+    "summary": "Conclusion: the Fathers' frequent use of this argument does not abolish others, as Stapleton and the Catholics wrongly suppose. Protestants do not abolish it either; they call it good and use it, but hold others to be surer.",
+    "claims": [
+      "The argument from the Church is good, but there are surer ones."
+    ],
+    "concepts": [
+      "patristic testimony",
+      "authority of the Church",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e245"
       ]
     }
   },
   "wWpoi1-e21177-d1e272": {
-    "summary": "Whitaker grants the truth of Stapleton's testimonies and takes up the strongest: Augustine's statement, in Contra epistolam fundamenti 5, that he must believe Acts (which the Manichees rejected) if he believes the Gospel, since catholic authority commends both. Stapleton infers that we believe the canonical books only on the Church's authority. Whitaker answers that the Church's authority compels belief, especially of obstinate heretics, but the honest and teachable can be persuaded by many other reasons, as Augustine himself shows in De utilitate credendi: the order of things, the reasons for words and deeds, and the agreement of the two Testaments to the last letter. Augustine says he could easily persuade a fair-minded person of a book's canonicity, and explains that he used the Church's authority because Scripture can be attacked popularly but not popularly defended: the Manichees stirred popular hatred of the Old Testament over David's adultery and Jacob's marriages, and Augustine answered with the equally popular argument from the Church's common authority.",
+    "summary": "Whitaker sees no need to answer each of Stapleton's patristic testimonies, since he accepts them all as true.",
+    "claims": [],
+    "concepts": [
+      "patristic testimony",
+      "method"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e263"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e290": {
+    "summary": "Stapleton's clearest testimony: Augustine (Contra epistolam fundamenti 5), about to cite Acts, which the Manichees rejected, says that he must believe this book if he believes the Gospel, since catholic authority commends both alike. Stapleton infers that we believe the canonical books only on the Church's authority.",
     "claims": [
-      "Augustine's appeal to catholic authority for Acts is directed against obstinate Manichees.",
-      "The teachable can be persuaded of Scripture by the order of things, the reasons of words and deeds, and the agreement of the Testaments.",
-      "Augustine relied on the Church's authority because Scripture can be attacked but not defended in popular terms.",
-      "The argument from the Church's authority is a popular argument suited to popular controversy."
+      "Stapleton infers from Augustine that the canonical books are believed only on the Church's authority."
     ],
     "concepts": [
       "Augustine",
+      "Acts of the Apostles",
       "Manichees",
-      "authority of the Church",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e272",
+        "wWpoi1-e21435-d1e116"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e312": {
+    "summary": "Whitaker replies with his distinction: the Church's authority does compel us to acknowledge the books, but we do not rest on it alone. It is most useful against obstinate heretics; honest seekers of truth can be persuaded by many other reasons.",
+    "claims": [
+      "The Church's authority compels but is not the only ground of belief.",
+      "Honest seekers of truth can be persuaded by other arguments than the Church's authority."
+    ],
+    "concepts": [
+      "compulsion and persuasion",
+      "obstinate heretics",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e290",
+        "wWpoi1-e21177-d1e208"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e332": {
+    "summary": "Proof from Augustine himself (De utilitate credendi 3): he names other arguments, the order of events, the causes of what is said and done, and the complete agreement of the Testaments. They have great force, but heretics pay little attention to them and so must be pressed with the Church's authority.",
+    "claims": [
+      "Augustine recognises internal arguments for Scripture, such as the perfect agreement of the Testaments."
+    ],
+    "concepts": [
+      "Augustine",
+      "internal criteria",
       "agreement of the Testaments",
-      "popular apologetics",
       "heretics"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e21177-d1e141",
-        "wWpoi1-e21435-d1e116"
+        "wWpoi1-e21177-d1e312"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e348": {
+    "summary": "A second text from the same work: Augustine says that he could easily persuade someone that a given book is canonical if he met a fair and unobstinate mind. The chapter number cited is impossible.",
+    "claims": [
+      "A fair mind can be persuaded of a book's canonicity by arguments."
+    ],
+    "concepts": [
+      "Augustine",
+      "canonicity",
+      "disposition of the inquirer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e332"
+      ]
+    }
+  },
+  "wWpoi1-e21177-d1e357": {
+    "summary": "Why Augustine argued so often from the Church's authority: Scripture can be attacked before the people but not defended before them. The Manichees made the Old Testament hated by pointing to David's adultery or Jacob's marriages, so he used an equally popular argument, the Church's common authority. This ends the reply to the fifth argument.",
+    "claims": [
+      "Augustine used the Church's authority as a popular argument suited to the Manichees' popular attacks."
+    ],
+    "concepts": [
+      "Augustine",
+      "Manichees",
+      "popular argument",
+      "Old Testament",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e21177-d1e348"
       ]
     }
   }

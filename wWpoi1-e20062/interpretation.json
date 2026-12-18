@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e20062": {
@@ -36,11 +36,22 @@
         "wWpoi1-e20062-d1e140",
         "wWpoi1-e20062-d1e153",
         "wWpoi1-e20062-d1e172",
+        "wWpoi1-e20062-d1e17a",
         "wWpoi1-e20062-d1e194",
+        "wWpoi1-e20062-d1e211",
+        "wWpoi1-e20062-d1e224",
         "wWpoi1-e20062-d1e234",
+        "wWpoi1-e20062-d1e241",
+        "wWpoi1-e20062-d1e264",
+        "wWpoi1-e20062-d1e277",
+        "wWpoi1-e20062-d1e303",
         "wWpoi1-e20062-d1e295",
+        "wWpoi1-e20062-d1e328",
+        "wWpoi1-e20062-d1e347",
+        "wWpoi1-e20062-d1e371",
         "wWpoi1-e20062-d1e360"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20062-d1e109": {
@@ -52,7 +63,8 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e20062-Hd1e106"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20062-d1e118": {
@@ -70,8 +82,9 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e20062-d1e140",
-        "wWpoi1-e18902-d1e1125"
-      ]
+        "wWpoi1-e18902-d1e1423"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20062-d1e140": {
@@ -91,7 +104,8 @@
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e20062-d1e118"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20062-d1e153": {
@@ -113,98 +127,270 @@
       "context_ids": [
         "wWpoi1-e20062-d1e118",
         "wWpoi1-e20062-d1e140"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e20062-d1e172": {
-    "summary": "Whitaker's third reply: no public prophetic or apostolic writing can be produced that the Church has not received. Stapleton tries to prove the contrary by listing prophetic writings never received, beginning with the acts of David written by Samuel, Nathan and Gad (1 Chron 29:29), which are not canonical now; hence, he says, it lies in the Church's choice to receive books as canonical or reject them as apocryphal.",
+    "summary": "Third reply to Stapleton's second argument: no public prophetic or apostolic writing can be produced that the Church has not received into the canon.",
     "claims": [
-      "No public prophetic or apostolic writing exists outside the canon.",
-      "Stapleton infers from the acts of David recorded by Samuel, Nathan and Gad that the canon depends on the Church's choice."
+      "Every public prophetic or apostolic writing has been received into the canon."
     ],
     "concepts": [
-      "canon of Scripture",
-      "lost books",
-      "prophetic histories",
-      "apocrypha"
+      "canon",
+      "prophetic writings",
+      "apostolic writings"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20062-d1e118",
-        "wWpoi1-e20062-d1e194"
+        "wWpoi1-e20062-d1e153",
+        "wWpoi1-e20062-d1e118"
       ]
     }
   },
-  "wWpoi1-e20062-d1e194": {
-    "summary": "Whitaker answers Stapleton's examples of lost prophetic books. The history of David by Samuel, Nathan and Gad is the canonical books of Samuel, composed by the three (Samuel died before the end of the first book), which the Church always received; Stapleton supposes another history without proof. The acts of Solomon by Nathan, Ahijah and Iddo (2 Chron 9:29) are the history in Kings, and if another were meant Stapleton cannot show it lacked canonical authority. The paragraph ends by stating Stapleton's third example, the history of Abijah by Iddo (2 Chron 13:22), not in the canon; the answer follows in the next paragraph.",
+  "wWpoi1-e20062-d1e17a": {
+    "summary": "Stapleton tries to show that many such writings existed and were never received, beginning with the prophets: the deeds of David written by Samuel, Nathan and Gad (1 Chr 29:29) are not canonical, so it lies in the Church's discretion to accept sacred books or reject them as apocryphal.",
     "claims": [
-      "The books of Samuel were written by Samuel, Nathan and Gad and have always been canonical.",
-      "The acts of Solomon recorded by Nathan, Ahijah and Iddo are the history contained in Kings.",
-      "Stapleton cannot prove that any such prophetic history, if it existed, lacked canonical authority."
+      "Stapleton argues from lost prophetic books that the Church decides at its discretion which sacred books are canonical."
     ],
     "concepts": [
-      "prophetic histories",
-      "books of Samuel",
-      "books of Kings",
-      "canon of Scripture",
-      "authorship"
+      "canon",
+      "lost books",
+      "prophetic writings",
+      "authority of the Church"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
         "wWpoi1-e20062-d1e172",
+        "wWpoi1-e20062-d1e118"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e194": {
+    "summary": "Whitaker answers the first case: the history meant is that of 1 and 2 Samuel, composed by Samuel, Nathan and Gad together, since Samuel died before the end of the first book. The Church has always held it canonical, and Stapleton has no proof that another history is meant.",
+    "claims": [
+      "The history by Samuel, Nathan and Gad is the canonical books of Samuel."
+    ],
+    "concepts": [
+      "books of Samuel",
+      "canon",
+      "authorship",
+      "lost books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e17a"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e211": {
+    "summary": "Second case: the acts of Solomon written by Nathan, Ahijah and Iddo (2 Chr 9:29). Whitaker identifies them with the history in 1 Kings; and if another is meant, Stapleton cannot prove that it lacked canonical authority while it existed.",
+    "claims": [
+      "The acts of Solomon by the prophets are those in 1 Kings.",
+      "That a book is lost does not prove that it was not canonical."
+    ],
+    "concepts": [
+      "books of Kings",
+      "lost books",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e194"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e224": {
+    "summary": "Third case, stated only: Stapleton cites 2 Chr 13:22 for a history of Abijah by the prophet Iddo that is not in the canon. The reply opens the next paragraph.",
+    "claims": [
+      "Stapleton cites the prophet Iddo's history of Abijah as a prophetic book outside the canon."
+    ],
+    "concepts": [
+      "lost books",
+      "canon",
+      "prophetic writings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e211",
         "wWpoi1-e20062-d1e234"
       ]
     }
   },
   "wWpoi1-e20062-d1e234": {
-    "summary": "Whitaker answers the remaining examples: Iddo's history of Abijah and Jehu's history of Jehoshaphat are the accounts in Kings, since the histories of Judges, Ruth, Samuel and Kings were composed by several prophets (Matthew's 'spoken by the prophets', citing Judges, implies multiple authors). That some writings of Solomon are not in the canon is no wonder, since they perished; some canonical writings have been lost, and if they survived Stapleton would still have to prove that their canonicity depended on the Church. Augustine's remark (City of God 17) that few of the many prophets wrote canonical works means that few prophets wrote at all, not that prophets wrote non-canonical books, which shows how carelessly Stapleton cites the Fathers.",
+    "summary": "Reply to the third case: the history by Iddo is the one found in 1 Kings 15 about king Abijah.",
     "claims": [
-      "The histories cited in Chronicles are the extant historical books, composed by several prophets.",
-      "Some canonical writings have perished, which does not show the Church controls the canon.",
-      "Augustine meant that few prophets wrote anything, not that prophets wrote non-canonical books.",
-      "Stapleton misreads the Fathers he cites."
+      "Iddo's history of Abijah is contained in 1 Kings 15."
     ],
     "concepts": [
-      "prophetic histories",
-      "lost books",
-      "canon of Scripture",
-      "patristic citation",
-      "authorship"
+      "books of Kings",
+      "canon"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20062-d1e194",
-        "wWpoi1-e20062-d1e295"
+        "wWpoi1-e20062-d1e224"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e241": {
+    "summary": "Fourth case: the history of Jehoshaphat by Jehu (2 Chr 20:34) is, Whitaker says, the one in Kings (he cites 1 Kings 16). Judges, Ruth, Samuel and Kings were written by several prophets, as Matthew shows when he cites something 'said by the prophets' that he takes to come from Judges (Matt 2:23).",
+    "claims": [
+      "The historical books from Judges to Kings were composed by several prophets.",
+      "The history of Jehoshaphat by Jehu is contained in Kings."
+    ],
+    "concepts": [
+      "historical books",
+      "authorship",
+      "canon",
+      "prophetic writings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e234"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e264": {
+    "summary": "Fifth case: many writings of Solomon are not in the canon. Whitaker is not surprised, since they perished long ago; some canonical books have been lost. Stapleton would have to prove that, if they still existed, the Church's authority would decide whether they belonged to the canon.",
+    "claims": [
+      "Some canonical books have perished.",
+      "The loss of a book does not show that the Church decides on canonicity."
+    ],
+    "concepts": [
+      "lost books",
+      "canon",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e241",
+        "wWpoi1-e20062-d1e211"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e277": {
+    "summary": "Stapleton cites Augustine (City of God 17) that few of the many prophets wrote things with canonical authority. Whitaker reads the text otherwise: it says not that prophets wrote uncanonical books but that few of them wrote at all, most teaching by voice. He takes this as a sign of Stapleton's unreliability in citing the Fathers.",
+    "claims": [
+      "Augustine says that few prophets wrote, not that their writings lacked canonical authority.",
+      "Stapleton misrepresents Augustine."
+    ],
+    "concepts": [
+      "Augustine",
+      "prophets",
+      "oral teaching",
+      "citation of the Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e264"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e303": {
+    "summary": "Transition from the writings of the prophets to those of the apostles that Stapleton says were not received into the canon.",
+    "claims": [],
+    "concepts": [
+      "canon",
+      "apostolic writings"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e277"
       ]
     }
   },
   "wWpoi1-e20062-d1e295": {
-    "summary": "Turning to the apostles, Whitaker answers Stapleton's claim that Paul wrote an epistle to the Laodiceans (Col 4:16) which is not in the canon. The Greek says 'from Laodicea', not 'to Laodicea'; the error comes from the Vulgate. An epistle by that name once circulated and was mentioned by Epiphanius and others; Faber Stapulensis counted it Pauline and was rebuked by Erasmus; others more plausibly think such a letter existed and perished. Whitaker's own view, following Oecumenius (from Chrysostom) and conceded even by Catharinus, is that the Laodiceans had written to Paul, and he wanted their letter read alongside Colossians. Jerome says the epistle was rejected by all, the Second Council of Nicaea condemned it as spurious, Theophylact took the verse to mean 1 Timothy, and Tertullian Ephesians.",
+    "summary": "The first apostolic case: a letter of Paul to the Laodiceans, which Stapleton infers from Col 4:16. Whitaker replies that the Greek speaks of a letter from Laodicea, not to the Laodiceans; the error comes from the Latin Vulgate.",
     "claims": [
-      "Col 4:16 refers to a letter from Laodicea, not one written to the Laodiceans.",
-      "The Vulgate reading 'epistolam Laodicensium' gave rise to the error.",
-      "The most likely meaning is a letter the Laodiceans wrote to Paul.",
-      "The circulating Epistle to the Laodiceans was rejected as spurious by Jerome and the Second Council of Nicaea."
+      "Col 4:16 speaks of a letter from Laodicea, not one of Paul's to the Laodiceans.",
+      "The error comes from the Vulgate translation."
     ],
     "concepts": [
       "Epistle to the Laodiceans",
-      "Vulgate",
       "Greek text",
-      "apocrypha",
-      "canon of Scripture",
-      "patristic exegesis"
+      "Vulgate",
+      "canon"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20062-d1e360"
+        "wWpoi1-e20062-d1e303"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e328": {
+    "summary": "The later history of the supposed letter: a letter of that name circulated and was mentioned by ancient writers, and Lefèvre d'Étaples counted it among Paul's, for which Erasmus criticised him. The view that a true one existed and perished is more reasonable, but this passage does not prove even that.",
+    "claims": [
+      "Col 4:16 does not prove that a letter of Paul to the Laodiceans ever existed."
+    ],
+    "concepts": [
+      "Epistle to the Laodiceans",
+      "pseudepigrapha",
+      "lost books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e295"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e347": {
+    "summary": "Whitaker's own explanation: the Laodiceans had written to Paul, and he wanted their letter read with his because it contained matters that concerned the Colossians. He finds support in Oecumenius, who followed Chrysostom, and even in the Catholic Catharinus.",
+    "claims": [
+      "The letter in Col 4:16 was probably written by the Laodiceans to Paul."
+    ],
+    "concepts": [
+      "Epistle to the Laodiceans",
+      "exegesis",
+      "Greek Fathers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e328"
+      ]
+    }
+  },
+  "wWpoi1-e20062-d1e371": {
+    "summary": "Further witnesses on the Laodicean letter: Jerome says that it is rejected by all, and the Second Council of Nicaea condemned it as spurious. Others identify the letter of Col 4:16 with a known one, Theophylact with 1 Timothy and Tertullian with Ephesians.",
+    "claims": [
+      "The letter that circulated under the name 'to the Laodiceans' was rejected as spurious by the ancient Church."
+    ],
+    "concepts": [
+      "Epistle to the Laodiceans",
+      "pseudepigrapha",
+      "council",
+      "canon"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e20062-d1e347"
       ]
     }
   },
@@ -226,9 +412,10 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20062-d1e295",
+        "wWpoi1-e20062-d1e303",
         "wWpoi1-e20062-d1e118"
-      ]
+      ],
+      "revalidated": true
     }
   }
 }

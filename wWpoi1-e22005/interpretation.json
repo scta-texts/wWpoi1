@@ -2,10 +2,10 @@
   "_metadata": {
     "schema_version": "2.0",
     "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
-    "generated_at": "2026-12-03T00:45:00Z",
+    "generated_at": "2026-12-18T17:36:05Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "28ffb931b303a4de4e49a5d88d818351467671ae",
+    "source_commit": "fca6b24d7c56cc2379dc4ed1ed563e3de7047e2c",
     "generation_method": "hierarchical"
   },
   "wWpoi1-e22005": {
@@ -34,33 +34,59 @@
       "generation_method": "descendant_summaries",
       "input_ids": [
         "wWpoi1-e22005-d1e109",
+        "wWpoi1-e22005-d1e10a",
         "wWpoi1-e22005-d1e132",
         "wWpoi1-e22005-d1e150",
+        "wWpoi1-e22005-d1e169",
+        "wWpoi1-e22005-d1e189",
         "wWpoi1-e22005-d1e202",
         "wWpoi1-e22005-d1e221",
         "wWpoi1-e22005-d1e237",
+        "wWpoi1-e22005-d1e274",
         "wWpoi1-e22005-d1e276",
+        "wWpoi1-e22005-d1e295",
+        "wWpoi1-e22005-d1e308",
         "wWpoi1-e22005-d1e314",
-        "wWpoi1-e22005-d1e434"
-      ]
+        "wWpoi1-e22005-d1e357",
+        "wWpoi1-e22005-d1e371",
+        "wWpoi1-e22005-d1e402",
+        "wWpoi1-e22005-d1e422",
+        "wWpoi1-e22005-d1e438",
+        "wWpoi1-e22005-d1e434",
+        "wWpoi1-e22005-d1e484",
+        "wWpoi1-e22005-d1e502"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22005-d1e109": {
-    "summary": "A garbled chapter title ('CAPUTTI' followed by unreadable letters) run together with the opening of the chapter. Whitaker introduces Stapleton's eighth and last argument, which Stapleton thinks the weightiest (book 9, ch. 9 [sic]), drawn from the rule of faith: the rule of faith, held and handed down by the Church, is the means by which the Church's teachers and pastors discern true Scriptures from false; therefore the Church alone must decide on the canonical books.",
+    "summary": "The printed chapter title, encoded as a paragraph and garbled by OCR ('CAPUTTI Zyeuωυρagaautu adeosaiuua'); only 'Caput' is legible.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-Hd1e106"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e10a": {
+    "summary": "Stapleton's eighth and last argument, which he thinks the weightiest: the rule of faith, which the Church holds and hands down, is the means by which its teachers distinguish true Scriptures from false, so the Church alone must decide on the canonical books.",
     "claims": [
-      "Stapleton argues that the rule of faith held by the Church is the means of discerning the canon, so the Church alone decides it."
+      "Stapleton argues that because the Church holds the rule of faith, it alone decides the canon."
     ],
     "concepts": [
       "rule of faith",
-      "canon of Scripture",
-      "authority of the Church",
-      "pastors"
+      "canon",
+      "discernment of books",
+      "authority of the Church"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-Hd1e106",
+        "wWpoi1-e22005-d1e109",
         "wWpoi1-e22005-d1e132"
       ]
     }
@@ -83,34 +109,67 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e109",
+        "wWpoi1-e22005-d1e10a",
         "wWpoi1-e22005-d1e150"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22005-d1e150": {
-    "summary": "After a stray running head ('CAPUTTTTTTII'), Whitaker states that the rule of faith is Scripture itself, so that if the canon is sealed by the rule of faith, Scripture is confirmed by Scripture. Stapleton denies this: the rule of faith is not Scripture but the Church's prior, presupposed faith, which is neither contained in nor convertible with Scripture. Whitaker calls this impious: the revealed and written word of God is the only rule of faith and is prior to the Church's faith, since faith comes by hearing and hearing by the word of God (Rom 10:17), and an object is prior to the faculty that perceives it. Any other rule besides the written word he rejects, referring the whole rule of catholic faith to Scripture alone. He then cites Stapleton's conclusion that the rule of faith handed down and received by the Church is the one most certain means by which pastors discern true Scriptures, and announces four observations.",
+    "summary": "Whitaker's counter-definition: the rule of faith is Scripture itself, so if it seals the canon, Scripture is confirmed by Scripture. Stapleton says instead that it is a faith of the Church that precedes Scripture and is not contained in it, which Whitaker calls impious and blasphemous. A stray running head opens the paragraph.",
     "claims": [
       "The rule of faith is Scripture itself.",
-      "If the rule of faith seals the canon, Scripture is confirmed by Scripture.",
-      "The revealed and written word of God is the only rule of faith.",
-      "The word of God is prior to the faith of the Church, as an object is prior to the faculty that perceives it.",
-      "Protestants acknowledge no rule of faith besides the written word of God."
+      "If the canon is sealed by the rule of faith, Scripture is confirmed by Scripture."
     ],
     "concepts": [
       "rule of faith",
-      "sola Scriptura",
-      "word of God",
-      "priority of the word over the Church",
-      "faith from hearing",
-      "unwritten tradition"
+      "Scripture",
+      "priority of the Church",
+      "blasphemy"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e132",
-        "wWpoi1-e22005-d1e202"
+        "wWpoi1-e22005-d1e132"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e169": {
+    "summary": "Proof that the written word is the only rule of faith and prior to the Church's faith: faith comes from hearing, and hearing from the word (Rom 10:17), and an object is prior to the sense that perceives it. Whitaker rejects any other rule and refers the whole rule of catholic faith to Scripture alone.",
+    "claims": [
+      "The written word of God is the only rule of faith.",
+      "God's word is prior to faith, as an object is prior to the sense."
+    ],
+    "concepts": [
+      "rule of faith",
+      "word of God",
+      "priority",
+      "faith from hearing"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e150"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e189": {
+    "summary": "Whitaker asks whether the Church distinguishes Scriptures without this rule or by it, and quotes Stapleton's answer: the rule handed down by the Church is the one most certain means, so without it genuine books cannot be told from false ones. He will draw four observations from this.",
+    "claims": [
+      "Stapleton admits that the Church needs the rule of faith to distinguish Scriptures."
+    ],
+    "concepts": [
+      "rule of faith",
+      "discernment of books",
+      "criteria of canonicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e169"
       ]
     }
   },
@@ -131,8 +190,9 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e150"
-      ]
+        "wWpoi1-e22005-d1e189"
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22005-d1e221": {
@@ -150,106 +210,283 @@
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e150",
+        "wWpoi1-e22005-d1e189",
         "wWpoi1-e22005-d1e202"
-      ]
+      ],
+      "revalidated": true
     }
   },
   "wWpoi1-e22005-d1e237": {
-    "summary": "Third observation: Stapleton's position is incoherent. Since by 'Church' he means only pastors, he says that pastors discern Scripture by a rule handed down by and received from pastors, that is, from themselves. Pastors have not always agreed about canonical books, and do not now; so the rule would be varied and uncertain, and they would have to refer everything to the pope as supreme pastor and make him the Church. The middle of the paragraph is garbled by OCR.",
+    "summary": "Third observation: Stapleton's statements do not hold together. If pastors judge by a rule received from the Church, and 'Church' means the pastors, then pastors judge by a rule handed down to pastors. But pastors do not agree about the canonical books, so the rule would be varying and uncertain, and Catholics would have to fall back on the pope alone and make him the Church. Part of the text is garbled.",
     "claims": [
-      "Pastors cannot receive the means of discerning Scripture from themselves.",
-      "Bishops and doctors have disagreed about the canon in antiquity and still do.",
-      "A rule handed down by pastors would be uncertain and would finally reduce the Church to the pope."
+      "A rule of faith handed down by pastors would be as uncertain as their disagreements.",
+      "Stapleton's view reduces the Church to the pope."
     ],
     "concepts": [
-      "pastors",
       "rule of faith",
-      "papal authority",
-      "disagreement on the canon",
-      "circular reasoning"
+      "pastors",
+      "papacy",
+      "inconsistency"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e150",
-        "wWpoi1-e22005-d1e221"
+        "wWpoi1-e22005-d1e221",
+        "wWpoi1-e22005-d1e189"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e274": {
+    "summary": "A second absurdity: pastors would receive from pastors, that is from themselves, the most certain means of distinguishing the Scriptures. Whitaker says that these claims cannot be reconciled.",
+    "claims": [
+      "It is absurd for pastors to receive the criterion of Scripture from themselves."
+    ],
+    "concepts": [
+      "circularity",
+      "pastors",
+      "discernment of books"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e237"
       ]
     }
   },
   "wWpoi1-e22005-d1e276": {
-    "summary": "Fourth observation: what is this rule, and where is the one that contains a definite number of books? If written, where? If unwritten, it counts for nothing, since Protestants pay no heed to unwritten 'little traditions'. Stapleton says it is written in the hearts of the faithful, citing Jeremiah and Isaiah on the law written in the heart. Whitaker accepts the texts but points out that Stapleton earlier rejected the Spirit's testimony as internal rather than external; a rule written in believers' hearts is no surer than, and indeed no different from, the Spirit's testimony, since faith is the Spirit's work in the heart, conceived from the word. So Stapleton has come over wholly to the Protestant view.",
+    "summary": "Fourth observation, as questions: what is this rule, and where is it found, that contains a fixed number of books? Is it written or not? If written, where? If unwritten, it is easily dismissed as having no credit, since Protestants care nothing for unwritten traditions.",
     "claims": [
-      "No unwritten rule fixes the number of canonical books.",
-      "Unwritten traditions have no weight.",
-      "A rule of faith written in believers' hearts cannot be distinguished from the testimony of the Holy Spirit.",
-      "Faith is the work of the Spirit in the heart, conceived from the word of God.",
-      "Stapleton's appeal to the rule written in hearts concedes the Protestant position."
+      "An unwritten rule of faith has no authority."
     ],
     "concepts": [
       "rule of faith",
       "unwritten tradition",
-      "law written in the heart",
-      "internal testimony of the Holy Spirit",
-      "faith as work of the Spirit"
+      "canon"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e150",
-        "wWpoi1-e18902-d1e966"
+        "wWpoi1-e22005-d1e274",
+        "wWpoi1-e22005-d1e189"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e295": {
+    "summary": "Stapleton answers that the rule is written in the hearts of the faithful, citing Jeremiah and Isaiah. Whitaker accepts this but points out that it overturns Stapleton's own earlier argument, which rejected the Spirit's testimony because it was internal and not external.",
+    "claims": [
+      "The law written in the hearts of the faithful is an internal witness, like the Spirit's testimony that Stapleton rejects."
+    ],
+    "concepts": [
+      "rule of faith",
+      "law written in the heart",
+      "internal testimony of the Holy Spirit",
+      "inconsistency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e276",
+        "wWpoi1-e18902-d1e997"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e308": {
+    "summary": "If the rule is written in believers' hearts, it is no more certain than the Spirit's testimony and does not differ from it, since faith is the Spirit's work in believers' hearts, conceived from God's word. Stapleton has in the end come over to the Protestant view.",
+    "claims": [
+      "A rule of faith written in the heart is the same as the testimony of the Spirit.",
+      "Faith is the Holy Spirit's work, conceived from God's word."
+    ],
+    "concepts": [
+      "faith",
+      "internal testimony of the Holy Spirit",
+      "rule of faith",
+      "retorsion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e295"
       ]
     }
   },
   "wWpoi1-e22005-d1e314": {
-    "summary": "Whitaker notes two further claims at the end of Stapleton's book. First, that not only the apostolic but the present Church can seal the canon, on which Stapleton contends with Durandus and Driedo, who reserve it to the apostolic Church; Whitaker will watch rather than take part. Second, that the present Church could add books to the canon, such as Hermas and the Apostolic Constitutions of Clement, books once doubted but never condemned. Whitaker calls this impudent: Hermas is unworthy of such authority, the Constitutions have no trace of the apostolic spirit and were condemned by councils, and Stapleton contradicts Thomas Netter and others and himself, having cited Augustine to show the apostles sealed the canon. If the canon was fixed, it cannot be changed or enlarged; it would be absurd for a canonical book to lie unreceived for centuries and be received so late. The Church cannot make canonical books out of non-canonical ones; and Augustine (sermon 129 de tempore) anathematized anyone venerating Scriptures beyond those the Church received, so a Church adding books would act against the faith.",
+    "summary": "Whitaker reports the first of two further claims that end Stapleton's book: not only the apostolic Church but the present one can seal and constitute the canon. Durandus and Driedo, learned Catholics, oppose him here, leaving the present Church only the duty of receiving the canon already sealed. Whitaker will watch this quarrel as a spectator.",
     "claims": [
-      "Hermas and the Apostolic Constitutions are unworthy of canonical authority.",
-      "Once the canon was fixed by the apostles it cannot be changed or enlarged.",
-      "It would be absurd for a truly canonical book to remain unreceived for centuries.",
-      "The Church cannot make non-canonical books canonical; it only receives those that are canonical in themselves.",
-      "A Church that added new books to the canon would act against the faith."
+      "Durandus and Driedo hold that only the apostolic Church could seal the canon.",
+      "Stapleton gives the present Church the same power."
     ],
     "concepts": [
-      "closed canon",
-      "Shepherd of Hermas",
-      "Apostolic Constitutions",
-      "authority of the present Church",
-      "apostolic authority",
-      "canon of Scripture"
+      "canon",
+      "apostolic Church",
+      "present Church",
+      "disagreement"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e20350-d1e477",
+        "wWpoi1-e22005-d1e308"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e357": {
+    "summary": "Stapleton's second claim: the Church even now can add other books to the canon, such as the Shepherd, the Apostolic Constitutions and others once doubted but never condemned. Whitaker calls it absurd.",
+    "claims": [
+      "Stapleton holds that the present Church can add books to the canon."
+    ],
+    "concepts": [
+      "closed canon",
+      "authority of the Church",
+      "apocrypha"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e314"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e371": {
+    "summary": "Whitaker's indignant reply: the Shepherd is unworthy of such authority and the Clementine Constitutions have not a crumb of the apostolic spirit, so the Church neither can nor should receive them. Stapleton contradicts many Catholics, such as Netter, and himself, having cited Augustine for the view that the apostles sealed the canon, and they left these books out.",
+    "claims": [
+      "The Shepherd and the Apostolic Constitutions do not deserve to be canonical.",
+      "Stapleton contradicts his own claim that the apostles sealed the canon."
+    ],
+    "concepts": [
+      "apocrypha",
+      "closed canon",
+      "apostolic confirmation of the canon",
+      "inconsistency"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e357",
+        "wWpoi1-e20350-d1e477"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e402": {
+    "summary": "A dilemma about the canon's fixity: Stapleton must admit that it was constituted before, and if so, it cannot be changed or receive another book. It would be absurd for a book canonical in itself to have gone unreceived for centuries, or to be received only now in the last age of the world.",
+    "claims": [
+      "Once sealed, the canon cannot be changed or enlarged.",
+      "It is absurd that a canonical book should first be received after many centuries."
+    ],
+    "concepts": [
+      "closed canon",
+      "canonicity",
+      "dilemma"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e371"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e422": {
+    "summary": "Further reply on the Clementine Constitutions: some councils condemned them, so they can never be canonical. The Church cannot make canonical books out of uncanonical ones, but only brings it about that books canonical in themselves are received as such.",
+    "claims": [
+      "The Church cannot make an uncanonical book canonical."
+    ],
+    "concepts": [
+      "Apostolic Constitutions",
+      "canonicity",
+      "declaration of the canon",
+      "councils"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e402",
+        "wWpoi1-e22005-d1e371"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e438": {
+    "summary": "Augustine is cited for the unchangeable canon: he anathematises those who give authority to Scriptures other than those the Church has received (sermon 129 de tempore). A Church that received new books would therefore act against the faith and deserve execration, so Stapleton wrongs the Church by claiming this power for it. This ends the replies to his arguments.",
+    "claims": [
+      "A Church that added new books to the canon would act against the faith."
+    ],
+    "concepts": [
+      "Augustine",
+      "closed canon",
+      "anathema",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e422",
         "wWpoi1-e21707-d1e315"
       ]
     }
   },
   "wWpoi1-e22005-d1e434": {
-    "summary": "Whitaker adds an argument Stapleton did not use but other Catholics love (Eck, Hosius, Lindanus, Andrada, the Jesuit Schreck): the Church is older than Scripture, so it must have more authority. He grants there was a time when God's word was unwritten and the Church existed, but denies that the Church was older than the word: the unwritten doctrine was the same as the written, and the word is the seed of the Church, which must be older than its offspring. Nor is everything later of less authority: Christ came after John but is not therefore inferior. The chronological labours of those who show the word was unwritten for over two thousand years, and the Gospel preached some thirty years before being written, prove nothing.",
+    "summary": "An argument that Stapleton does not use but other Catholics love: the Church is older than Scripture, so it must have greater authority. Whitaker names Eck, Hosius, Lindanus, Andrada, Schrechius and others who use it.",
     "claims": [
-      "The word of God, though once unwritten, was always the same doctrine as the written word.",
-      "The word of God is the seed of the Church and therefore older than the Church.",
-      "Being later in time does not entail having less authority.",
-      "The argument from the Church's antiquity relative to Scripture is worthless."
+      "Many Catholics argue that the Church is older than Scripture and therefore has greater authority."
     ],
     "concepts": [
-      "priority of the word over the Church",
-      "antiquity of the Church",
-      "unwritten word",
-      "seed of the Church",
+      "priority of the Church",
+      "authority of the Church",
       "authority of Scripture"
     ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
       "context_ids": [
-        "wWpoi1-e22005-d1e314",
-        "wWpoi1-e18191-d1e125"
+        "wWpoi1-e22005-d1e438",
+        "wWpoi1-e18191-d1e183"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e484": {
+    "summary": "First reply: there was a time when God's word was not written and the Church existed, but the Church was not older than the word. The unwritten teaching was the same as what is now written. God's word is the seed of the Church, and seed comes before offspring.",
+    "claims": [
+      "The word of God, unwritten and written, is one and the same teaching.",
+      "God's word is the seed of the Church and therefore older than it."
+    ],
+    "concepts": [
+      "word of God",
+      "seed of the Church",
+      "priority",
+      "unwritten word"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e434"
+      ]
+    }
+  },
+  "wWpoi1-e22005-d1e502": {
+    "summary": "Second reply: it is not true that the more recent always has less authority. Christ was later in time than John the Baptist, yet no one ranks John above him. The argument is trivial, though some Catholics have laboured like chronographers over how long the word was unwritten.",
+    "claims": [
+      "Later origin does not imply lesser authority."
+    ],
+    "concepts": [
+      "priority",
+      "authority",
+      "John the Baptist",
+      "fallacious inference"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "wWpoi1-e22005-d1e484"
       ]
     }
   }
